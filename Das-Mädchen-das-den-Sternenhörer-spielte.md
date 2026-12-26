@@ -4459,6 +4459,404 @@ Und in die Spalte *Bemerkungen*:
 
 ---
 
+# Kapitel 14: Das verbotene Hören
+
+## I. Anna
+
+Am Morgen des 1. September 1939 stand Anna Brenner im Lesesaal des Geheimen Staatsarchivs in Dahlem, zwischen den hohen Fenstern und den langen Tischen mit den grünen Lampen, und hörte, wie der Krieg begann.
+
+Er begann aus einem Volksempfänger. Einem kleinen, schwarzen Kasten aus Bakelit mit einem runden Lautsprecher und einem Adler darüber, den der Archivdirektor auf ein Pult am Kopfende des Saals hatte stellen lassen, damit alle Mitarbeiter die Rede hören konnten. Sie standen in Reihen, die Archivräte und die Inspektoren und die Sekretärinnen und die Magazinarbeiter in ihren grauen Kitteln, und hörten eine Stimme, die Anna kannte wie das Bellen eines Hundes im Hinterhof. Laut. Heiser. Sich überschlagend.
+
+*Seit fünf Uhr fünfundvierzig wird jetzt zurückgeschossen.*
+
+Anna stand in der letzten Reihe. Sie hielt eine Mappe in der Hand, die sie gerade aus dem Magazin geholt hatte, ein Konvolut mit Grenzverträgen zwischen Preußen und Polen aus dem achtzehnten Jahrhundert. Sie hielt sie so fest, dass sich der Karton unter ihren Fingern verbog.
+
+Als die Rede zu Ende war, applaudierte der Archivdirektor. Die anderen applaudierten mit. Anna applaudierte mit. Sie wusste, dass jemand zusah, wer nicht applaudierte.
+
+Am Abend, auf dem Weg nach Hause, kaufte sie am Bahnhof Dahlem-Dorf eine Zeitung. Auf der zweiten Seite, unter den Siegesmeldungen aus Polen, stand eine Verordnung.
+
+*Verordnung über außerordentliche Rundfunkmaßnahmen.*
+
+Sie las sie in der S-Bahn, zwischen Männern in Uniform und Frauen mit Einkaufsnetzen, die sich über die Lebensmittelkarten unterhielten, die es seit ein paar Tagen gab. Sie las sie zweimal. Dann faltete sie die Zeitung zusammen und sah aus dem Fenster auf die vorbeiziehenden Gärten von Schmargendorf.
+
+*Das absichtliche Abhören ausländischer Sender ist verboten. Zuwiderhandlungen werden mit Zuchthaus bestraft.*
+
+*Wer Nachrichten ausländischer Sender, die geeignet sind, die Widerstandskraft des deutschen Volkes zu gefährden, vorsätzlich verbreitet, wird mit Zuchthaus, in besonders schweren Fällen mit dem Tode bestraft.*
+
+Mit dem Tode.
+
+Anna sah aus dem Fenster. Die Gärten. Die Villen. Ein Junge auf einem Fahrrad, der neben der S-Bahn herfuhr und winkte. Und sie dachte an den Dachboden in der Kastanienallee, an Pauls Sender hinter dem Bretterverschlag, an die Mappen im Koffer, an das Findbuch, das aussah wie eine Steuerliste aus dem achtzehnten Jahrhundert, an die siebenhundertzwölf Einträge darin.
+
+Siebenhundertzwölf Menschen. Siebenhundertzwölf Geschichten aus ausländischen Sendern.
+
+In besonders schweren Fällen mit dem Tode.
+
+---
+
+In dieser Nacht ging sie nicht auf den Dachboden. Und in der nächsten auch nicht.
+
+Sie lag wach in ihrem Bett, in der kleinen Kammer neben der Küche, und lauschte. Auf die Schritte im Treppenhaus. Auf die Stimmen der Nachbarn. Auf Frau Krause im zweiten Stock, die seit 1933 Blockwartin war und die jeden Abend von Tür zu Tür ging, um zu kontrollieren, ob die Verdunkelung richtig angebracht war. Frau Krause hatte eine Stimme wie eine Kreissäge und Augen wie eine Elster, und sie wusste von jedem im Haus, wann er kam und wann er ging.
+
+Am dritten Abend hörte Anna Frau Krause im Treppenhaus mit jemandem reden. Mit einem Mann. Sie hörte nicht, was sie sagten. Nur ihren Namen. *Brenner.* Und das Wort *Dachboden*.
+
+Anna stand auf. Sie zog sich an, im Dunkeln, ohne Licht. Sie wartete, bis die Stimmen im Treppenhaus verstummt waren und Frau Krause ihre Tür im zweiten Stock geschlossen hatte. Dann schlich sie die Treppe hinauf, an der Wohnung der Großmutter vorbei, die seit dem Frühjahr kaum noch aus dem Bett kam, bis unter das Dach.
+
+Sie baute den Sender ab. Röhre für Röhre. Spule für Spule. Sie wickelte jedes Teil in ein Stück Stoff, so wie Paul es ihr gezeigt hatte. Sie legte alles in den Koffer, zu den Mappen. Den Koffer stellte sie hinter den Sessel mit der herausquellenden Polsterung. Die Antenne zwischen den Schornsteinen ließ sie hängen. Eine Wäscheleine war eine Wäscheleine.
+
+Dann setzte sie sich in den Sessel und wartete auf den Morgen.
+
+Die sieben Tauben in den Ecken des Dachbodens gurrten im Schlaf. Anna hatte ihnen vor drei Jahren Namen gegeben, nach Archiven. Dahlem. Potsdam. Merseburg. Koblenz. Marburg. Wolfenbüttel. Und eine kleine, graue, die immer etwas abseits saß, hatte sie Erfurt genannt.
+
+---
+
+Am nächsten Morgen nahm sie den Koffer mit ins Archiv.
+
+Niemand hielt sie auf. Eine Archivarin mit einem Koffer voller Papier war das Gewöhnlichste der Welt. Sie trug ihn durch das Hauptportal, an dem Pförtner vorbei, der ihr freundlich zunickte, durch die langen, kühlen Gänge, die nach Papier und Staub und Bohnerwachs rochen, die Treppe hinunter in den Keller. In die Abteilung für Siegelabdrücke.
+
+Der Raum war leer, seit Dr. Hirsch gegangen war. Niemand hatte seine Stelle übernommen. Niemand wollte in einem fensterlosen Keller zwischen Tausenden von Wachssiegeln sitzen, eine Arbeit für Jahrzehnte, bei der man niemandem begegnete. Die Glühbirne hing noch von der Decke. Der lange Tisch stand noch zwischen den flachen Schubladen. Auf dem Tisch lag noch, unter einer Staubschicht, der Bleistift, mit dem er seine Einträge gemacht hatte.
+
+Anna hatte den Schlüssel. Er hatte ihn ihr gegeben, im Januar, an der Tür des Archivs, bevor er in den Schnee hinausging, mit einem Pappkarton unter dem Arm und einer schwarzen Klappe über dem Auge, auf dem Weg nach Genua und von dort nach Shanghai.
+
+*Sie sind jetzt die Archivarin, Fräulein Brenner.*
+
+Sie öffnete die unterste Schublade im hintersten Regal. Darin lagen Siegel aus dem vierzehnten Jahrhundert, Wachsabdrücke von Klöstern in der Mark Brandenburg, die es seit der Reformation nicht mehr gab. Niemand hatte diese Schublade seit Jahrzehnten geöffnet. Niemand würde sie in den nächsten Jahrzehnten öffnen.
+
+Anna nahm die Siegel heraus, eines nach dem anderen, sorgfältig, und legte sie in die Schublade darüber. Dann legte sie die Teile von Pauls Sender hinein, in ihre Stofftücher gewickelt. Dann die Mappen. Dann das Findbuch.
+
+Dann legte sie die Siegel wieder darauf.
+
+Sie schloss die Schublade. Sie stand lange davor, im schwachen Licht der Glühbirne, und sah auf das kleine Messingschild am Griff, auf dem in Dr. Hirschs Sütterlinschrift stand: *Klöster der Mark. Säkularisiert.*
+
+Ein Archiv, das nur an einem Ort ist, ist ein Scheiterhaufen.
+
+Aber manchmal, dachte Anna, muss man den Scheiterhaufen dort verstecken, wo niemand ein Streichholz vermutet.
+
+---
+
+Zwei Tage später kamen sie in die Kastanienallee.
+
+Anna war im Archiv. Die Großmutter erzählte es ihr am Abend, mit zitternder Stimme, im Bett, die Decke bis zum Kinn gezogen. Zwei Männer in Zivil und Frau Krause. Sie waren auf den Dachboden gegangen. Sie hatten den Bretterverschlag aufgebrochen, hinter dem Pauls Tisch stand. Sie hatten den Tisch umgedreht und die Dielen abgeklopft und den Sessel mit der herausquellenden Polsterung aufgeschlitzt.
+
+Sie hatten Taubendreck gefunden. Und eine Wäscheleine zwischen den Schornsteinen.
+
+«Sie haben nach Paul gefragt», flüsterte die Großmutter. «Ob er geschrieben hat. Ob er Besuch bekommt. Ob du...» Sie brach ab. «Ich habe gesagt, ich bin schwerhörig. Ich habe gesagt, ich verstehe nichts.»
+
+Anna nahm ihre Hand. Sie war dünn und trocken wie Papier.
+
+«Das hast du gut gemacht, Oma.»
+
+«Anna.» Die Großmutter sah sie an, mit ihren wässrigen blauen Augen, in denen etwas lag, das Anna noch nie darin gesehen hatte. «Ich bin nicht schwerhörig.»
+
+Anna erstarrte.
+
+«Ich war es nie», sagte die alte Frau leise. «Ich habe es nur gesagt. Damals, 1933, als die SA kam und nach Paul fragte. Und seitdem.» Sie drückte Annas Hand. «Ich höre dich jede Nacht. Wie du die Treppe hinaufgehst. Wie die Taste klappert. Ich höre die Stimmen aus dem Kopfhörer, wenn es still ist im Haus. Ich verstehe sie nicht. Aber ich höre sie.»
+
+Sie schloss die Augen.
+
+«Pass auf dich auf, Kind», sagte sie. «Und hör nicht auf.»
+
+---
+
+Anna sendete wieder im Oktober.
+
+Nicht vom Dachboden. Nicht aus dem Archiv. Aus einer Laube in einer Kleingartenkolonie in Pankow, die einer Kollegin gehörte, einer stillen, älteren Sekretärin namens Fräulein Tietz, die nie über Politik sprach und die Anna eines Tages beim Mittagessen in der Kantine, ohne aufzusehen, einen Schlüssel über den Tisch geschoben hatte.
+
+«Für die Laube», hatte Fräulein Tietz gesagt. «Ich gehe im Winter nie hin. Es ist zu kalt.» Sie hatte in ihre Suppe gesehen. «Mein Verlobter ist 1934 in Oranienburg gestorben. Herzversagen, haben sie geschrieben. Er war achtundzwanzig.»
+
+Mehr hatte sie nie gesagt.
+
+Anna holte die Teile von Pauls Sender aus der Schublade mit den säkularisierten Klöstern, nur für eine Nacht, und baute ihn in der Laube zusammen, zwischen Gartenschläuchen und Blumentöpfen und einem Stapel Kartoffelsäcke. Sie spannte die Antenne zwischen einem Apfelbaum und dem Dach der Laube. Sie schloss den Sender an eine Autobatterie an, die sie von einem Fahrradhändler in der Schönhauser Allee gekauft hatte, der keine Fragen stellte.
+
+Sie sendete zwei Minuten. Nur Morsezeichen. Nur das Nötigste.
+
+*Je vous entends. Ich bin noch da. Warschau schweigt. Prag schweigt seit März. Ich habe ihre Mappen geschlossen. Nicht vernichtet. Geschlossen.*
+
+Dann baute sie den Sender wieder ab, wickelte die Teile in ihre Tücher, fuhr mit der S-Bahn zurück nach Dahlem und legte sie zurück in die Schublade, unter die Siegel.
+
+So machte sie es von da an. Jeden ersten Sonntag im Monat. Um elf Uhr nachts. Zwei Minuten.
+
+Auf der Frequenz, auf der Paul ihr einmal versprochen hatte zu antworten.
+
+---
+
+## II. Lucien
+
+Die Einberufung kam am 2. September 1939, einen Tag nach der Rede aus dem Volksempfänger.
+
+Lucien stand im Hof einer Kaserne in Marseille, mit Tausenden anderen Männern zwischen zwanzig und vierzig, Dockern und Fischern und Lehrern und Bäckern, und bekam eine Uniform, die nach Mottenpulver roch, und ein Gewehr, das älter war als er selbst. Er wurde einem Regiment der Gebirgsjäger zugeteilt. Den Alpenjägern. Wegen seiner Größe, sagte der Sergeant. Und weil er aussehe, als könne er auf Berge steigen.
+
+Lucien hatte noch nie einen Berg bestiegen. Außer dem Hügel, auf dem das Panier lag.
+
+Serafina brachte ihn zum Bahnhof.
+
+Sie standen oben an der großen Treppe, an derselben Stelle, an der sie vor zehn Monaten gestanden hatte, mit nassen Schuhen und einem Schal, der nach Schnee roch. Nur dass jetzt er derjenige war, der gehen musste. Unter ihnen lag Marseille, die Dächer, der Hafen, das Meer. Hinter ihnen, auf den Bahnsteigen, drängten sich die Soldaten, und die Frauen, die sie verabschiedeten, und die Kinder, die nicht verstanden, warum ihre Väter Gewehre trugen.
+
+«Es wird nicht lange dauern», sagte Lucien. «Das sagen alle. Sie werden an der Maginot-Linie stehen bleiben, und wir werden an der Maginot-Linie stehen bleiben, und irgendwann werden sich alle langweilen und nach Hause gehen.»
+
+Serafina sah ihn an. Sie sagte nichts.
+
+«Du glaubst es nicht», sagte er.
+
+«Ich höre es», sagte Serafina leise. «Ich höre, dass du es selbst nicht glaubst.»
+
+Er schwieg. Dann griff er in die Innentasche seiner Uniformjacke und holte eine Zigarettenschachtel heraus. Er gab sie ihr.
+
+Sie öffnete sie. Auf der Innenseite stand:
+
+*Ich zähle weiter. Von dort, wo ich bin. Zähl du von hier.*
+
+Serafina klappte die Schachtel zu. Sie öffnete die Taschenuhr ihres Großvaters und legte die Schachtel hinein, zu dem Zettel ihres Vaters und Annas Brief und dem Zugbillet aus Elvas und dem Foto von zwei jungen Männern auf einer Kaimauer. Es war kaum noch Platz. Sie drückte den Deckel zu, und er schloss sich mit einem leisen Klicken.
+
+Dann zog sie die Uhr auf. Siebzehn Umdrehungen. Und gab sie ihm.
+
+Lucien starrte auf die Uhr in seiner Hand.
+
+«Das kann ich nicht annehmen.»
+
+«Doch», sagte Serafina. «Bring sie mir zurück. Aufgezogen. Jeden Abend. Siebzehn Mal.» Sie schloss seine Finger um die Uhr. «Dann weiß ich, dass du noch zählst.»
+
+---
+
+Er fand Paul Brenner im Oktober.
+
+Er hatte nicht nach ihm gesucht. Er wusste nur, was Anna erzählt hatte, in den vielen Nächten auf der Frequenz der Häuser: dass sie einen Bruder hatte, der 1933 nach Prag gegangen war, der Funker gewesen war, der ihr das Morsealphabet beigebracht hatte, und der seit sechs Jahren nicht mehr gesendet hatte. Jeden ersten Sonntag im Monat, um elf Uhr nachts, hatte Anna auf ihn gewartet.
+
+Doch Luciens Regiment lag in den ersten Kriegswochen nicht in den Alpen, sondern in einem Depot bei Aix-en-Provence, zwanzig Kilometer nördlich von Marseille, wo es ausgebildet wurde und darauf wartete, an die Front geschickt zu werden. Und neben dem Depot, an der Straße nach Les Milles, lag eine alte Ziegelei.
+
+In der Ziegelei hatten die französischen Behörden ein Lager eingerichtet. Für feindliche Ausländer. Für alle Deutschen und Österreicher zwischen siebzehn und fünfundsechzig, die in Südfrankreich lebten. Dass die meisten von ihnen Flüchtlinge waren, die vor Hitler geflohen waren, Juden, Kommunisten, Sozialisten, Schriftsteller, Maler, spielte keine Rolle. Sie hatten einen deutschen Pass. Also waren sie Feinde.
+
+Lucien hatte Wache am Tor.
+
+Er stand dort in seiner nach Mottenpulver riechenden Uniform, mit dem Gewehr, das älter war als er, und sah die Männer an, die in der Ziegelei hin und her liefen. Zwischen den Brennöfen. Zwischen den Stapeln aus rotem Backstein. In einem Staub, der so dicht war, dass man ihn auf der Zunge schmeckte. Sie sahen nicht aus wie Feinde. Sie sahen aus wie Menschen, die schon einmal alles verloren hatten und jetzt merkten, dass es noch mehr zu verlieren gab.
+
+Am dritten Tag sah er einen Mann, der in einer Ecke des Hofs saß, auf einem umgedrehten Ziegelstapel, und etwas in den Händen hielt. Ein kleines, selbstgebautes Gerät aus Draht und einem Stück Kristall und einer leeren Konservendose. Einen Detektorempfänger. Wie der, den Joaquim als Kind im Ribatejo aus einer Sardinendose gebaut hatte.
+
+Der Mann hielt das Gerät ans Ohr. Er hatte die Augen geschlossen.
+
+Lucien trat näher. Der Mann öffnete die Augen und versteckte das Gerät hastig unter seiner Jacke.
+
+«Keine Angst», sagte Lucien auf Französisch. «Ich sage nichts.»
+
+Der Mann sah ihn misstrauisch an. Er war Anfang dreißig, mit einem schmalen, scharf geschnittenen Gesicht und hellen Augen und einem Haarschnitt, der schief war, als hätte ihn jemand mit einer Schere geschnitten, die nicht dafür gemacht war. Er hatte Hände wie ein Elektriker. Schwielig an den Fingerkuppen. Mit kleinen, weißen Brandnarben von einem Lötkolben.
+
+Und er hatte Annas Augen.
+
+Lucien wusste nicht, woher er es wusste. Er hatte Anna nie gesehen. Er kannte nur ihre Hand auf der Taste, ruhig, gleichmäßig, mit der winzigen Pause nach jedem dritten Zeichen. Er kannte ihre Farbe, so wie Serafina sie beschrieben hatte. Bernstein. Mit einem Insekt darin.
+
+Und doch wusste er es.
+
+«Sie heißen Paul», sagte er langsam. «Paul Brenner. Sie haben einen Sender auf einem Dachboden in der Kastanienallee gebaut. Und Ihrer Schwester das Morsealphabet beigebracht. Sie hat es in drei Wochen gelernt. Sie haben drei Monate gebraucht.»
+
+Der Mann starrte ihn an. Er wurde weiß wie die Wand eines Brennofens.
+
+«Wer sind Sie?», flüsterte er auf Deutsch.
+
+«Ein Freund von Anna», sagte Lucien. «Sie wartet auf Sie. Seit sechs Jahren. Jeden ersten Sonntag im Monat. Um elf Uhr nachts.»
+
+---
+
+Paul Brenner erzählte ihm alles, in den Nächten am Tor, durch den Zaun, flüsternd, auf einem Gemisch aus Deutsch und Französisch.
+
+Er hatte in Prag gesendet. Ein einziges Mal. Im Mai 1933, zwei Monate nach seiner Flucht, aus der Wohnung eines tschechischen Genossen in Žižkov. Er hatte Anna geantwortet. *Ich höre. Ich bin noch hier.* Doch zwei Tage später hatte die tschechische Polizei die Wohnung durchsucht, weil der Genosse ohne Lizenz sendete, und das Gerät beschlagnahmt. Paul hatte keinen neuen Sender bauen können. Er hatte kein Geld, keine Teile, keine Wohnung. Er hatte als Hilfsarbeiter in einer Fabrik in Kladno gearbeitet und nachts in einer Kammer geschlafen, die er mit vier anderen Flüchtlingen teilte.
+
+Und jeden ersten Sonntag im Monat, um elf Uhr nachts, hatte er einen kleinen Detektorempfänger aus einer Konservendose ans Ohr gehalten und gelauscht. Auf seine eigene Frequenz. Auf die Frequenz, die er Anna gegeben hatte.
+
+Er hatte nie etwas gehört. Ein Detektorempfänger reichte nicht bis Berlin.
+
+«Ich dachte, sie hat aufgegeben», sagte er. «Ich dachte, sie hat es vergessen. Oder dass sie sie geholt haben. Ich habe nie gewagt, jemandem zu schreiben. Sie lesen die Post.» Er sah auf den Detektorempfänger in seinen Händen. «Im März, als die Deutschen nach Prag kamen, bin ich über Polen nach Frankreich. Ich wollte zur tschechischen Exilarmee. Sie haben mich nicht genommen. Ich bin kein Tscheche.» Er lachte bitter. «Und jetzt sitze ich hier. Als Deutscher. Als Feind.»
+
+Lucien schwieg lange.
+
+«Sie hat nicht aufgegeben», sagte er schließlich. «Sie hat nie aufgegeben. Sie hat ein Archiv angefangen. Mit siebenhundert Geschichten. Sie hat Menschen auf der ganzen Welt miteinander verbunden. Sie hat in der Nacht, als die Synagogen brannten, die Bücher eines alten Mannes von der Straße aufgesammelt.» Er holte Luft. «Und sie hat jeden ersten Sonntag im Monat auf Sie gewartet.»
+
+Paul Brenner saß auf dem umgedrehten Ziegelstapel in der Ziegelei von Les Milles und weinte, mit dem Detektorempfänger aus einer Konservendose in den Händen.
+
+---
+
+In der ersten Nacht, in der Lucien Ausgang hatte, fuhr er nach Marseille. In den Panier. Auf den Dachboden.
+
+Joaquim war da. Und Núria. Und Serafina.
+
+Er erzählte es ihnen. Dann setzte sich Joaquim an Enzos Sender, unter Enzos Brille, und Núria an den achtzehnten Knoten, und sie warteten auf den ersten Sonntag im November.
+
+Um elf Uhr nachts sendete Anna. Zwei Minuten. Aus einer Laube in Pankow.
+
+*Je vous entends. Ich bin noch da.*
+
+Joaquim antwortete. Auf Französisch. Langsam. Damit sie es richtig verstand.
+
+*Wir haben Paul gefunden. Er lebt. Er ist in Frankreich. In einem Lager bei Aix. Es geht ihm gut. Er hat jeden ersten Sonntag im Monat auf dich gewartet. Wie du auf ihn.*
+
+Dann wartete er.
+
+Es kam keine Antwort.
+
+Eine Minute. Zwei. Drei.
+
+Serafina saß neben Lucien auf dem Sessel mit dem Loch in der Polsterung. Sie hielt seine Hand. Und sie hörte, durch das Rauschen hindurch, durch tausend Kilometer Dunkelheit, eine Laube in einer Kleingartenkolonie in Pankow, zwischen Gartenschläuchen und Blumentöpfen und einem Stapel Kartoffelsäcke. Sie hörte eine junge Frau, die mit dem Kopfhörer auf den Ohren auf einem umgedrehten Eimer saß und sich die Hand vor den Mund presste, damit niemand in der stillen Kolonie sie weinen hörte.
+
+Dann, nach fünf Minuten, kamen drei Zeichen.
+
+Nicht auf Französisch. Auf Deutsch.
+
+*Danke.*
+
+Und dann, nach einer langen, langen Pause, in der die winzige Pause nach jedem dritten Zeichen verschwunden war, als hätte die Hand vergessen, dass sie nachdenken musste:
+
+*Sagt ihm: Ich war da. Jeden Sonntag.*
+
+---
+
+## III. Lucien
+
+Der Krieg kam im Mai 1940, und er kam nicht zur Maginot-Linie.
+
+Er kam durch die Ardennen, durch Belgien, durch Holland. Er kam mit Panzern und Sturzkampfbombern und einer Geschwindigkeit, die niemand für möglich gehalten hatte. In sechs Wochen war alles vorbei. Die Armee, die die stärkste der Welt sein sollte, löste sich auf wie Zucker im Regen. Paris fiel am 14. Juni. Die Regierung floh nach Bordeaux. Und auf den Straßen nach Süden schoben sich Millionen Menschen, mit Karren und Fahrrädern und Kinderwagen, wie die Spanier im Februar 1939 über die Pyrenäen.
+
+Lucien stand in den Alpen. Oberhalb von Menton, in einem Bunker aus Beton, der in einen Felsen gehauen war, mit Blick auf das Meer und auf Italien.
+
+Am 10. Juni erklärte Mussolini Frankreich den Krieg. Am 20. Juni griffen die Italiener an.
+
+Lucien hatte noch nie auf einen Menschen geschossen. Er schoss auch jetzt nicht. Er war Funker. Der Sergeant hatte es am ersten Tag in der Kaserne herausgefunden, als Lucien einen kaputten Feldfernsprecher repariert hatte, den niemand sonst reparieren konnte. Seitdem saß Lucien in einem Bunker in den Alpen, mit einem Kopfhörer auf den Ohren, und gab Meldungen weiter.
+
+Er hörte die Italiener. Sie sendeten auf Frequenzen, die nur ein paar Kilometer entfernt waren. Er hörte ihre Befehle und ihre Flüche und, nachts, wenn die Funker müde waren, ihre Gespräche. Er hörte einen Funker aus Turin, der einem anderen erzählte, dass er nicht verstehe, warum er auf Franzosen schießen solle, wo doch seine Tante in Nizza lebe.
+
+Er dachte an Enzo. An die Lautsprecher bei Guadalajara.
+
+In der Nacht des 22. Juni, als die Nachricht kam, dass Frankreich in Compiègne einen Waffenstillstand unterzeichnet hatte, saß Lucien im Bunker und hielt die Taschenuhr in der Hand, die Serafina ihm gegeben hatte. Er zog sie auf. Siebzehn Umdrehungen. Er hielt sie ans Ohr.
+
+Sie tickte.
+
+Er öffnete den Deckel. Darin lagen die Dinge, die Serafina dort aufbewahrte. Der Zettel ihres Vaters. Annas Brief. Das Zugbillet aus Elvas. Das Foto von ihm und Enzo auf der Kaimauer. Und seine eigene Zigarettenschachtel. *Ich zähle weiter. Von dort, wo ich bin.*
+
+Er schaltete den Feldsender ein, den er für das Regiment betreute. Er stellte ihn auf eine Frequenz ein, die nicht für das Regiment bestimmt war. Er legte die Finger auf die Taste.
+
+*Hier Lucien. Ich bin noch da. Ich zähle.*
+
+Er wusste nicht, ob sie ihn hörte.
+
+Die Antwort kam nach einer Minute. Türkis, hätte Serafina gesagt, wenn es seine eigene gewesen wäre. Doch es war nicht seine. Es war ihre. Bernstein. Wie die Sonne über Lissabon am Abend.
+
+*Ich höre dich. Ich zähle mit. Komm zurück.*
+
+---
+
+Er kam im Juli zurück.
+
+Marseille war nicht mehr dieselbe Stadt. Es lag jetzt in einem Land, das es nicht mehr gab und doch noch gab. Die Deutschen hielten den Norden und die Küste am Atlantik. Der Süden war frei. So hieß es. Die *zone libre*. Regiert von einem alten Marschall in einem Kurort namens Vichy, der den Franzosen versprach, dass alles gut werde, wenn sie nur gehorchten. An den Hauswänden hingen Plakate mit seinem Gesicht. In den Kinos zeigte man Wochenschauen, in denen er Kindern die Wangen tätschelte. Und in den Cafés am Vieux-Port sprach man leise.
+
+Und die Stadt war voll. Voller Menschen, die aus dem Norden geflohen waren, aus Paris, aus Belgien, aus Holland, aus Deutschland. Voller Schriftsteller und Maler und Musiker und Professoren und Gewerkschafter und Juden, die alle dasselbe suchten. Ein Schiff. Ein Visum. Einen Weg hinaus. Nach Lissabon, das jetzt das letzte offene Tor Europas war. Nach Amerika. Nach irgendwo.
+
+Lucien kam am Bahnhof Saint-Charles an, in einer Uniform, die nicht mehr nach Mottenpulver roch, sondern nach Staub und Schweiß und Niederlage. Er stieg die große Treppe hinunter. Hundertvier Stufen.
+
+Am Fuß der Treppe, auf dem Boulevard d'Athènes, stand Serafina.
+
+Er blieb stehen, zwei Stufen über ihr. Er griff in die Brusttasche seiner Uniformjacke und holte die Taschenuhr heraus. Er hielt sie ihr hin.
+
+Sie nahm sie. Sie hielt sie ans Ohr.
+
+Sie tickte.
+
+«Siebzehn», sagte Lucien. «Jeden Abend. Auch in der Nacht vom 22. Juni.»
+
+Serafina sah ihn an. Dann lachte sie, laut, unvorsichtig, wie ein Kind, mitten auf dem Boulevard d'Athènes, so wie sie vor zwanzig Monaten gelacht hatte. Und die Leute drehten sich nach ihr um.
+
+Und diesmal wartete Lucien nicht, bis sie die letzte Stufe herunterkam.
+
+---
+
+Es gab eine Klausel im Waffenstillstandsvertrag.
+
+Lucien las sie in einer Zeitung, die Haddad ihm im Laden in der Rue d'Aubagne zeigte. Artikel 19. Die französische Regierung verpflichtete sich, alle deutschen Staatsangehörigen, die sich auf französischem Gebiet befanden und von der deutschen Regierung benannt wurden, auf Verlangen auszuliefern.
+
+Auf Verlangen.
+
+Alle Deutschen. Auch die, die vor Hitler geflohen waren. Auch die in der Ziegelei von Les Milles.
+
+Lucien las es dreimal. Dann ging er zum Dachboden.
+
+---
+
+Sie holten Paul Brenner im August aus Les Milles.
+
+Es war nicht schwer. Das war das Seltsame. Die Wachen am Tor waren müde und demoralisiert, und viele von ihnen schämten sich. Die Lagerverwaltung war im Chaos. Ein Offizier, dem Zé eine Kiste Madeirawein und Haddad einen Umschlag gebracht hatten, unterschrieb einen Entlassungsschein, auf dem stand, dass ein gewisser Paul Brenner zur Arbeit in einer Ziegelei in Aubagne abkommandiert sei. Die Ziegelei in Aubagne gehörte einer Cousine von Luciens Mutter.
+
+Paul kam in einem Lastwagen voller Backsteine nach Marseille.
+
+Er stieg die Treppe zum Dachboden im Panier hinauf, an einem Abend Ende August, mit einem Bündel unter dem Arm und dem Detektorempfänger aus einer Konservendose in der Jackentasche. Er blieb in der Tür stehen.
+
+Er sah die Wäscheleinen. Die Taubenschläge. Den Sessel mit dem Loch in der Polsterung, so ähnlich wie der, den er vor zehn Jahren in die Kastanienallee hinaufgetragen hatte. Den Tisch mit den Röhren und Spulen. Enzos Sender. Den Lederkoffer. Den achtzehnten Knoten. Die Karte an der Wand, mit den Stecknadeln und den roten Wollfäden und dem einen weißen.
+
+Und er sah die Brille. Die mit dem gesprungenen linken Glas. Oben auf dem Sender, in der Mitte, die Bügel ausgeklappt.
+
+«Wem gehört die?», fragte er leise.
+
+«Einem Freund», sagte Lucien. «Er sieht zu.»
+
+Paul nickte. Er fragte nicht weiter. Er trat an den Tisch und legte die Hand auf Enzos Sender, so wie Joaquim es getan hatte, an seinem ersten Abend in Marseille. Wie ein Vater, der ein Kind betrachtet, das nicht seines ist.
+
+«Er hat gut gebaut», sagte er.
+
+---
+
+Am ersten Sonntag im September 1940, um elf Uhr nachts, setzte sich Paul Brenner an Enzos Sender.
+
+Lucien saß neben ihm. Und Serafina. Und Joaquim. Und Núria. Niemand sprach. Paul hatte Joaquim gebeten, die Frequenz einzustellen. Seine eigenen Hände zitterten zu sehr.
+
+Die Röhren glommen auf.
+
+Paul legte die Finger auf die Taste. Er saß lange so da. Sehr lange. Dann begann er zu morsen. Langsam. Ungeschickt. Mit Fehlern, die er korrigieren musste. Er hatte seit sieben Jahren nicht mehr gesendet.
+
+Er morste denselben Satz, den er im Mai 1933 aus einer Wohnung in Žižkov gemorst hatte. Den Satz, den Anna nie gehört hatte.
+
+*Ich höre. Ich bin noch hier.*
+
+Und dann, nach einer Pause:
+
+*Anna.*
+
+Er nahm die Finger von der Taste. Er legte die Hände flach auf den Tisch, neben Enzos Brille, und schloss die Augen.
+
+Eine Minute. Zwei.
+
+Dann kam die Antwort. Und Serafina, die neben ihm saß und den zweiten Hörer am Ohr hatte, hörte die Farbe.
+
+Es war Bernstein. Reines, warmes, goldenes Bernstein. Ohne Insekt. Ohne Asche. Wie die Sonne über Lissabon am Abend, wenn sie durch das Fenster in der Rua da Prata fällt und die Uhren an den Wänden zum Leuchten bringt.
+
+Die Hand war ruhig. Gleichmäßig. Und die winzige Pause nach jedem dritten Zeichen war wieder da.
+
+*Ich weiß, Paul. Ich habe dich gehört. Ich habe dich immer gehört.*
+
+---
+
+## IV. Anna
+
+In der Laube in Pankow, zwischen Gartenschläuchen und Blumentöpfen und einem Stapel Kartoffelsäcke, saß Anna Brenner auf einem umgedrehten Eimer und nahm den Kopfhörer ab.
+
+Draußen war es dunkel. Die Kleingartenkolonie lag still unter einem Himmel ohne Mond, verdunkelt, wie die ganze Stadt. Irgendwo bellte ein Hund. In der Ferne, über dem Zentrum, suchten Scheinwerfer den Himmel nach englischen Flugzeugen ab.
+
+Sie baute den Sender ab. Röhre für Röhre. Spule für Spule. Sie wickelte jedes Teil in ein Stück Stoff. Sie legte alles in die Aktentasche, die sie morgen früh mit ins Archiv nehmen würde, in den Keller, in die Schublade mit den säkularisierten Klöstern.
+
+Dann holte sie ein Blatt Papier aus der Tasche und einen Bleistift. Dr. Hirschs Bleistift. Sie hatte ihn vom Tisch im Keller genommen, unter der Staubschicht hervor.
+
+Sie schrieb, in ihrer klaren, aufrechten Schrift, im Licht einer abgedunkelten Taschenlampe:
+
+*Bestand: Stimmen.*
+
+*Laufende Nummer 713.*
+
+*Marseille, 1. September 1940. Paul Brenner, Elektriker.*
+
+Und in die Spalte *Bemerkungen*:
+
+*Er hat geantwortet.*
+
+Sie sah lange auf das Blatt. Dann strich sie das Wort *geantwortet* durch, mit einem einzigen geraden Strich, und schrieb darüber:
+
+*Er war da.*
+
+---
+
 # Kapitel 15: Stimmen der Welt
 
 Der Höhepunkt kam, als das Netzwerk begann, sich über die ursprünglichen Grenzen Europas auszudehnen. Geschichten kamen aus fernen Ländern, aus Kontinenten, die Serafina und Joaquim nur aus Büchern kannten.
