@@ -47,28 +47,31 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 
 Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-400-seiten.md).
 
-| Nr. | Titel | Status |
-|---|---|---|
-| 1 | Der Bernstein-Herbst | ✅ ausgebaut |
-| 2 | Die stillen Uhren | ✅ ausgebaut |
-| 3 | Die Sprache der Wellen | ✅ ausgebaut |
-| 4 | Der Mann ohne Frequenz | ✅ ausgebaut |
-| 5 | Das Radio des Schweigens | ✅ ausgebaut |
-| 6 | Der erste Test | ✅ ausgebaut |
-| 7 | Der Dachboden in Berlin | ✅ ausgebaut |
-| 8 | Das Echo im Dunkel | ✅ ausgebaut |
-| 9 | Salz und Verse | ✅ ausgebaut |
-| 10 | Die Grenze bei Badajoz | ✅ ausgebaut |
-| 11 | Die Stimmen der Pyrenäen | ✅ ausgebaut |
-| 12 | Gewebe der Stimmen | ✅ ausgebaut |
-| 13 | Gewebe wächst | ✅ ausgebaut |
-| 14 | Das verbotene Hören | ✅ ausgebaut |
-| 15 | Stimmen der Welt | ✅ ausgebaut |
-| 16 | Die Stadt unter dem Hakenkreuz | ✅ ausgebaut |
-| 17 | Das Licht über Alexandria | ✅ ausgebaut |
-| 18 | Horizonte neuer Möglichkeiten | ✅ ausgebaut |
-| 19 | Die letzte Frequenz | ✅ ausgebaut |
-| 20 | Das Herz des Netzes | ✅ ausgebaut |
+| Nr. | Titel | Status | Wörter | Seiten* |
+|---|---|---|--:|--:|
+| 1 | Der Bernstein-Herbst | ✅ ausgebaut | 4.265 | 14 |
+| 2 | Die stillen Uhren | ✅ ausgebaut | 4.667 | 16 |
+| 3 | Die Sprache der Wellen | ✅ ausgebaut | 5.005 | 17 |
+| 4 | Der Mann ohne Frequenz | ✅ ausgebaut | 4.366 | 15 |
+| 5 | Das Radio des Schweigens | ✅ ausgebaut | 4.442 | 15 |
+| 6 | Der erste Test | ✅ ausgebaut | 4.574 | 15 |
+| 7 | Der Dachboden in Berlin | ✅ ausgebaut | 4.423 | 15 |
+| 8 | Das Echo im Dunkel | ✅ ausgebaut | 4.593 | 15 |
+| 9 | Salz und Verse | ✅ ausgebaut | 3.822 | 13 |
+| 10 | Die Grenze bei Badajoz | ✅ ausgebaut | 4.307 | 14 |
+| 11 | Die Stimmen der Pyrenäen | ✅ ausgebaut | 4.559 | 15 |
+| 12 | Gewebe der Stimmen | ✅ ausgebaut | 4.570 | 15 |
+| 13 | Gewebe wächst | ✅ ausgebaut | 4.539 | 15 |
+| 14 | Das verbotene Hören | ✅ ausgebaut | 4.502 | 15 |
+| 15 | Stimmen der Welt | ✅ ausgebaut | 4.407 | 15 |
+| 16 | Die Stadt unter dem Hakenkreuz | ✅ ausgebaut | 5.147 | 17 |
+| 17 | Das Licht über Alexandria | ✅ ausgebaut | 4.993 | 17 |
+| 18 | Horizonte neuer Möglichkeiten | ✅ ausgebaut | 4.215 | 14 |
+| 19 | Die letzte Frequenz | ✅ ausgebaut | 4.707 | 16 |
+| 20 | Das Herz des Netzes | ✅ ausgebaut | 4.590 | 15 |
+| | **Gesamt** | | **90.693** | **ca. 302** |
+
+\* Geschätzt bei ca. 300 Wörtern pro Seite (Taschenbuchsatz); bei 250 Wörtern pro Seite ca. 363 Seiten. Stand: 26.12.2026.
 
 ## 📚 Serie
 
