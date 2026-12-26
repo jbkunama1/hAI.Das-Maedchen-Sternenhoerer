@@ -39,6 +39,7 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 | 📁 Datei | 📝 Inhalt |
 |---|---|
 | [`Das-Mädchen-das-den-Sternenhörer-spielte.md`](Das-Mädchen-das-den-Sternenhörer-spielte.md) | Planung, Figurenprofile, Kapitelübersicht und Romantext |
+| [`notizen/alternative-fassungen.md`](notizen/alternative-fassungen.md) | Verworfene Fassung A der Kapitel 6–9 |
 | `README.md` | Diese Übersicht |
 | `LICENSE` | Lizenz |
 
@@ -51,9 +52,9 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 | 3 | Das Radio des Schweigens |
 | 4 | Der erste Test |
 | 5 | Das Echo im Dunkel |
-| 6 | Das Gewebe der Stimmen |
-| 7 | Das Gewebe wächst |
-| 8 | Die Stimmen der Welt |
+| 6 | Gewebe der Stimmen |
+| 7 | Gewebe wächst |
+| 8 | Stimmen der Welt |
 | 9 | Horizonte neuer Möglichkeiten |
 | 10 | Das Herz des Netzes |
 
