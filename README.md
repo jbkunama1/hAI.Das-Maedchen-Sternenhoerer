@@ -57,7 +57,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 6 | Der erste Test | ✅ ausgebaut |
 | 7 | Der Dachboden in Berlin | ✅ ausgebaut |
 | 8 | Das Echo im Dunkel | ✅ ausgebaut |
-| 9 | Salz und Verse | ⏳ geplant |
+| 9 | Salz und Verse | ✅ ausgebaut |
 | 10 | Die Grenze bei Badajoz | ⏳ geplant |
 | 11 | Die Stimmen der Pyrenäen | ⏳ geplant |
 | 12 | Gewebe der Stimmen | 📝 Rohfassung |

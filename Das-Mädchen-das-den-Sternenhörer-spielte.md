@@ -2767,6 +2767,310 @@ Doch an der spanischen Grenze, keine zweihundert Kilometer entfernt, sammelten s
 
 ---
 
+# Kapitel 9: Salz und Verse
+
+Lucien Ferrand hatte das Meer immer gehasst, und er hatte nie aufgehört, darüber zu schreiben.
+
+Er war am Vieux-Port geboren, im Jahr 1911, in einer Zweizimmerwohnung über einer Seilerei in der Rue de la Loge, so nah am Wasser, dass im Winter, wenn der Mistral die Wellen über die Kaimauer peitschte, die Gischt gegen seine Fensterscheibe schlug. Sein Vater war Fischer gewesen, wie dessen Vater und dessen Vater davor, eine Linie von Männern mit salzverkrusteten Händen und wettergegerbten Gesichtern, die jeden Morgen vor Sonnenaufgang mit ihren Booten hinausfuhren, an der Festung Saint-Jean vorbei, hinaus auf das offene Mittelmeer, und jeden Abend zurückkamen.
+
+Fast jeden Abend.
+
+Im Oktober 1919, als Lucien acht Jahre alt war, kam sein Vater nicht zurück. Ein Herbststurm, plötzlich und heftig, wie sie vor der Küste der Calanques manchmal kamen, ohne Warnung, aus einem blauen Himmel. Drei Boote fuhren hinaus. Zwei kamen zurück.
+
+Luciens Großvater stand an diesem Abend am Kai. Er war ein alter Mann mit einem weißen Schnurrbart und einem Holzbein, das er aus dem Krieg von 1870 mitgebracht hatte, und er stand am Quai du Port, an der Stelle, an der die Fischer ihre Boote vertäuten, und zählte. Er zählte die Boote, die hinausgefahren waren, jeden Morgen, seit vierzig Jahren. Und er zählte die, die zurückkamen.
+
+An diesem Abend fehlte eines. Und der alte Mann blieb am Kai stehen. Die ganze Nacht. Und den nächsten Morgen. Und den nächsten Abend. Die Nachbarn brachten ihm Suppe und eine Decke, und Luciens Mutter flehte ihn an, nach Hause zu kommen. Doch er blieb stehen, auf sein Holzbein gestützt, den Blick auf die Hafeneinfahrt gerichtet.
+
+Am dritten Tag fragte ihn der kleine Lucien, worauf er warte.
+
+«Ich warte nicht», sagte der Großvater. «Ich zähle. Solange einer zählt, ist niemand verloren.»
+
+Er stand elf Tage am Kai. Am zwölften brach er zusammen, und zwei Wochen später starb er, an einer Lungenentzündung, sagte der Arzt. Lucien wusste es besser. Er war an der Zahl gestorben, die nicht aufging.
+
+Das Boot seines Vaters wurde nie gefunden.
+
+Von da an hasste Lucien das Meer. Er hasste sein Blau, das so unschuldig tat. Er hasste sein Rauschen, das klang wie Atem. Er hasste den Geruch von Salz und Tang und Fisch, der über dem ganzen Viertel hing und sich in seine Kleider und sein Haar und seine Träume fraß. Er schwor sich, nie Fischer zu werden. Nie hinauszufahren.
+
+Und dann setzte er sich hin und schrieb sein erstes Gedicht. Es handelte vom Meer.
+
+---
+
+Mit fünfzehn verließ er die Schule und arbeitete am Hafen. Nicht auf den Booten, sondern auf den Docks, in der Joliette, wo die großen Dampfer aus Algier und Oran und Tunis anlegten, aus Beirut und Alexandria und Saigon, und wo Tausende Männer aus allen Ländern des Mittelmeers Säcke und Kisten und Fässer schleppten, Tag für Tag, für einen Lohn, der kaum zum Leben reichte.
+
+Er schleppte Säcke mit Erdnüssen aus dem Senegal und Kisten mit Datteln aus Tunesien und Fässer mit Wein aus Algerien. Er lernte Arabisch von den Kabylen, Italienisch von den Neapolitanern, ein paar Brocken Griechisch und Armenisch und Korsisch. Er lernte, dass das Mittelmeer kein Meer war, sondern eine Stadt. Eine riesige, zerstreute Stadt, deren Straßen aus Wasser waren und deren Viertel Marseille hießen und Algier und Genua und Piräus, und in der jeder irgendwann jedem begegnete.
+
+Und nachts schrieb er.
+
+Er schrieb in einer winzigen Kammer unter dem Dach eines Hauses im Panier, dem alten Viertel auf dem Hügel über dem Vieux-Port, mit seinen engen, steilen Gassen, in denen die Wäsche zwischen den Häusern hing und die Kinder barfuß spielten und die Frauen auf den Türschwellen saßen und in fünf Sprachen gleichzeitig tratschten. Er schrieb auf Papier, das er im Hafen fand, auf Packpapier, auf die Rückseiten von Frachtbriefen, auf die Innenseiten von Zigarettenschachteln. Er schrieb über das Meer und die Männer, die es fraß. Über die Docks und die Säcke und die Rücken, die unter ihnen krumm wurden. Über die Stadt aus Wasser.
+
+Mit einundzwanzig schickte er drei Gedichte an die *Cahiers du Sud*, die Literaturzeitschrift, die ein Mann namens Jean Ballard in einem Büro über dem Cours du Vieux-Port herausgab und in der Dichter aus ganz Frankreich veröffentlichten. Er erwartete keine Antwort.
+
+Zwei Wochen später kam ein Brief. Ballard wollte eines der Gedichte drucken. Er schrieb, es habe *den Geschmack von Salz auf der Zunge*.
+
+Lucien las den Brief vierzigmal. Dann ging er hinunter zum Quai du Port, an die Stelle, an der sein Großvater elf Tage lang gestanden hatte, und zählte die Fischerboote, die am Abend zurückkamen. Alle kamen zurück. Er weinte trotzdem.
+
+---
+
+Das Radio kam durch Enzo.
+
+Enzo Marchetti war ein Elektriker aus Turin, ein schmaler, nervöser Mann mit einer dicken Brille und einem Schnurrbart, der nie richtig wachsen wollte. Er war 1927 aus Italien geflohen, nachdem die Schwarzhemden die Druckerei überfallen hatten, in der er arbeitete, und seitdem lebte er im Panier, zwei Häuser von Lucien entfernt, mit Hunderten anderer italienischer Flüchtlinge, Sozialisten, Kommunisten, Anarchisten, Republikaner, die sich in den Cafés am Cours Belsunce trafen und sich gegenseitig vorwarfen, warum Mussolini immer noch an der Macht war.
+
+Enzo stritt nicht. Enzo baute.
+
+Er baute Radios. Auf dem Dachboden seines Hauses, zwischen Wäscheleinen und Taubenschlägen, hatte er eine kleine Werkstatt eingerichtet, in der er Empfänger zusammenbaute, für die italienischen Flüchtlinge, damit sie Radio Moskau hören konnten und Radio London und, wenn sie Glück hatten, die geheimen Sender der Antifaschisten in Italien selbst.
+
+Und er baute einen Sender.
+
+«Für die Genossen in Turin», sagte er, als Lucien ihn zum ersten Mal auf dem Dachboden besuchte, im Frühjahr 1934. «Damit sie wissen, dass wir sie nicht vergessen haben.» Er rückte seine dicke Brille zurecht. «Aber ich bin Elektriker. Kein Redner. Ich weiß nicht, was ich sagen soll.»
+
+Lucien sah sich auf dem Dachboden um. Die Röhren. Die Spulen. Das Mikrofon, das an einem Draht von einem Balken hing.
+
+«Ich wüsste vielleicht etwas», sagte er.
+
+Er sendete zum ersten Mal im Mai 1934. Nicht nach Turin. Ins Mittelmeer. Gedichte. Seine eigenen und die von anderen. Auf Französisch und manchmal, mit Enzos Hilfe, auf Italienisch. Er wusste nicht, ob ihn jemand hörte. Er stellte sich vor, wie seine Worte über das Wasser flogen, über die Calanques, an der Stelle vorbei, an der das Boot seines Vaters gesunken war, über Korsika und Sardinien und weiter, bis nach Genua, bis nach Neapel, bis nach Algier.
+
+Es war, dachte er, das Einzige, was er dem Meer zurückgeben konnte. Worte. Für jeden, den es gefressen hatte.
+
+---
+
+Im Dezember 1935, an einem Abend, an dem der Mistral so heftig wehte, dass die Dachziegel klapperten und Enzo die Antenne mit drei zusätzlichen Drähten am Schornstein festbinden musste, hörte Lucien zum ersten Mal eine Stimme aus Berlin.
+
+Es war keine Stimme. Es war eine Hand. Morsezeichen, ruhig und gleichmäßig, mit einer winzigen Pause nach jedem dritten Zeichen. Auf Französisch.
+
+*Ich habe euch gehört. Die Gedichte über das Meer. Gibt es mehr von euch?*
+
+Lucien starrte auf den Empfänger.
+
+«Berlin», sagte Enzo, der die Peilung abgelesen hatte. Er nahm die Brille ab und putzte sie, eine Geste, die er immer machte, wenn er nervös war. «Jemand in Berlin. Mitten in Hitlers Deutschland.»
+
+Lucien antwortete. Enzo zeigte ihm, wie man die Taste bediente. Er war langsam und ungeschickt, und die Hand in Berlin wartete geduldig, bis er fertig war.
+
+*Ich bin allein. Ich sende Gedichte. Warum?*
+
+Die Antwort kam nach einer langen Pause.
+
+*Weil es noch andere gibt. In Lissabon. Ein Mädchen, das Geschichten erzählt. Und ein Mann, der sich Niemand nennt. Ich gebe euch ihre Welle. Hört sie euch an.*
+
+Eine Frequenz. Eine Uhrzeit. Dann nichts mehr.
+
+---
+
+Lucien suchte die Stimme aus Lissabon drei Wochen lang. Jede Nacht, auf der Frequenz, die die Frau aus Berlin ihm gegeben hatte. Und jede Nacht hörte er nur Rauschen. Er wusste nicht, dass Lissabon die Frequenz nach einem Kalender wechselte, nach einem Rhythmus, den man kennen musste.
+
+Dann, in der Nacht vor Weihnachten, als er schon fast aufgegeben hatte, hörte er sie.
+
+Nur ein paar Sätze. Weniger als eine Minute. Dann verschluckte das Rauschen sie, als hätte eine Welle sie über Bord gerissen.
+
+Es war die Stimme eines Mädchens. Jung, hell, ein wenig rau, als hätte sie zu lange nicht geschlafen. Sie sprach Portugiesisch, und Lucien verstand kein Wort. Doch er verstand die Melodie. Sie war anders als alles, was er je gehört hatte. Nicht die schrille Begeisterung der Redner im Radio. Nicht die geübte Wärme der Ansager in Paris. Es war die Stimme von jemandem, der nicht zu einer Menge sprach, sondern zu einem einzigen Menschen. Zu dem einen, der gerade zuhörte. Als säße sie neben ihm auf dem Dachboden und flüsterte ihm etwas ins Ohr.
+
+Er saß lange regungslos, nachdem sie verstummt war.
+
+«Was hat sie gesagt?», fragte Enzo.
+
+«Ich weiß es nicht», sagte Lucien. «Ich habe es nur gehört.»
+
+Er verstand erst Monate später, wie seltsam das klang. Und wie genau.
+
+---
+
+Im Januar 1936 sprach er zum ersten Mal mit ihr.
+
+Die Frau aus Berlin, die Lucien inzwischen nur noch *Je vous entends* nannte, weil sie jede Nachricht so begann, hatte den Kontakt vermittelt. Sie hatte Lissabon seine Frequenz gegeben und eine Uhrzeit. Halb eins in der Nacht nach dem Dreikönigstag.
+
+Lucien hatte zwei Tage lang überlegt, was er senden sollte. Er hatte Dutzende Gedichte geschrieben und wieder verworfen. Am Ende entschied er sich für ein altes, eines der ersten, die er je geschrieben hatte. Eines über die Menschen, die an Küsten leben und träumen, und über die Geschichten, die sich an Felsen klammern wie Muscheln.
+
+Und danach erzählte er von seinem Großvater. Er hatte die Geschichte noch nie jemandem erzählt. Nicht Enzo. Nicht seiner Mutter, die seit Jahren in Aubagne bei ihrer Schwester lebte und nur noch selten in die Stadt kam. Er wusste nicht, warum er sie jetzt erzählte, in ein Mikrofon, das an einem Draht von einem Dachbalken hing, für eine Stimme in Lissabon, die er nie gesehen hatte.
+
+Er veränderte nur ein Detail. Er sagte nicht, dass es sein Großvater war. Er sagte: ein alter Mann. Und er sagte nicht, dass das Boot seines Vaters nie zurückgekommen war. Er sagte: An einem Abend fehlte einer.
+
+*Solange einer zählt, ist niemand verloren.*
+
+Dann wartete er.
+
+Und dann kam ihre Stimme. In einem Französisch, das so schlecht war, dass er lächeln musste. Jedes Wort holperte, als ginge es barfuß über Kieselsteine.
+
+«Nous vous entendons. Wir hören euch. Willkommen im Netz.»
+
+Und dann, auf Portugiesisch, eine Flut von Wörtern, die er nicht verstand, aber die er hörte. Er hörte, dass sie zu zweit waren. Er hörte, dass sie von etwas Altem sprach, das sich nicht mehr bewegte. Er hörte einen Namen. *Anna.*
+
+Anna, dachte er. So heißt sie also. Die Frau in Berlin.
+
+Er antwortete, auf Französisch, langsam und deutlich, damit sie es verstand. Er sagte, dass er Annas Signale gehört habe. Dass sie stark sei. Dass sie überlebt habe. Das letzte Wort war ein Raten, ein Gefühl, das er aus der ruhigen, gleichmäßigen Hand auf der Taste herausgehört hatte, aus der winzigen Pause nach jedem dritten Zeichen. Die Pause einer Frau, die gelernt hatte, jeden Schritt zu prüfen, bevor sie ihn tat.
+
+Das Mädchen aus Lissabon antwortete. Er verstand nur ein paar Wörter. *Raiz.* Wurzel. *Cada história.* Jede Geschichte.
+
+Und dann, bevor er darüber nachdenken konnte, bevor er sich daran erinnern konnte, dass Enzo ihm eingeschärft hatte, nie einen Namen zu nennen, nie, unter keinen Umständen, sagte er:
+
+«Lucien.»
+
+Und noch einmal, langsamer, weil er wollte, dass sie es richtig hörte:
+
+«Je m'appelle Lucien.»
+
+Enzo neben ihm stöhnte und vergrub das Gesicht in den Händen.
+
+Lucien hörte es nicht. Er hörte nur das Rauschen, nachdem die Stimme aus Lissabon verstummt war. Und er hörte, darunter, so leise, dass es vielleicht nur Einbildung war: ein Lachen. Ein kurzes, überraschtes Lachen, wie das eines Mädchens, dem jemand etwas an den Kopf geworfen hat.
+
+---
+
+«Du bist ein Idiot», sagte Enzo am nächsten Morgen, in dem kleinen Café an der Place de Lenche, wo sie jeden Tag ihren Kaffee tranken, schwarz und bitter, mit einem Schuss Marc. «Ein romantischer, verantwortungsloser, wunderbarer Idiot.»
+
+«Es ist nur ein Vorname. Es gibt tausend Luciens in Marseille.»
+
+«Es gibt tausend Luciens in Marseille, die Gedichte über das Meer schreiben und in den *Cahiers du Sud* veröffentlichen.» Enzo nahm die Brille ab und putzte sie. «Weißt du, wie viele Spitzel in diesem Viertel herumlaufen? Die Italiener haben welche. Die Deutschen haben welche. Die französische Polizei hat welche, und die sind die schlimmsten, weil sie nicht wissen, auf wessen Seite sie stehen.»
+
+Lucien antwortete nicht. Er rührte in seinem Kaffee.
+
+Enzo setzte die Brille wieder auf und sah ihn an. Dann seufzte er.
+
+«Wie klingt sie?», fragte er.
+
+Lucien sah auf.
+
+«Das Mädchen», sagte Enzo. «Wie klingt sie? Du hast seit gestern Nacht nicht aufgehört, aus dem Fenster zu starren wie ein Kater im März. Also. Wie klingt sie?»
+
+Lucien dachte lange nach. Draußen auf der Place de Lenche spielten Kinder mit einem Ball aus Lumpen. Eine alte Frau schüttelte einen Teppich aus dem Fenster. Von unten, vom Hafen, kam das Kreischen der Möwen und das Tuten eines Dampfers, der in die Joliette einlief.
+
+«Wie das andere Ufer», sagte er schließlich.
+
+Enzo sah ihn an. Dann lachte er, laut und lange, und schlug ihm auf die Schulter.
+
+«Idiot», sagte er. «Dichter. Dasselbe.»
+
+---
+
+Im Februar begann Lucien, Portugiesisch zu lernen.
+
+Er lernte es von Zé, einem Seemann aus Madeira, der auf einem Frachter fuhr, der alle drei Wochen zwischen Funchal und Marseille pendelte, beladen mit Wein und Bananen und Stickereien, die die Frauen auf der Insel in langen Winternächten fertigten. Zé war ein kleiner, drahtiger Mann mit einem Goldzahn und einer Tätowierung auf dem Unterarm, einem Anker mit einem Frauennamen, den er nie verriet. Er spielte Karten in einer Bar am Quai du Port, der Bar de la Marine, und er verlor fast immer, und wenn er verlor, sang er Fado, so schlecht und so laut, dass der Wirt ihm einen Schnaps spendierte, damit er aufhörte.
+
+Lucien spielte mit ihm Karten. Er verlor absichtlich, damit Zé ihm Wörter beibrachte. Für jede verlorene Partie ein Wort. Für jede verlorene Runde einen Satz.
+
+*Mar.* Meer. *Saudade.* Ein Wort, das Zé nicht übersetzen konnte und das er, als Lucien insistierte, erklärte, indem er auf seine Tätowierung zeigte, auf den Frauennamen unter dem Anker, und dann auf das Meer draußen vor dem Fenster, und dann auf sein Herz.
+
+*A outra margem.* Das andere Ufer.
+
+Im März konnte Lucien einen einfachen Satz auf Portugiesisch sagen. Im April konnte er ein kurzes Gedicht übersetzen. Und im Mai, in einer Nacht, in der die Kurzwelle besonders klar war, sprach er zum ersten Mal ins Mikrofon, ohne vorher Französisch zu sprechen.
+
+Es war nur ein einziger Satz. Er hatte ihn eine Woche lang geübt, vor dem Spiegel, auf dem Weg zu den Docks, in der Bar de la Marine, bis Zé ihm schließlich versicherte, dass er klang wie ein echter Lissabonner, nur betrunkener.
+
+«O mar não é uma fronteira», sagte er. «É uma rua.»
+
+Das Meer ist keine Grenze. Es ist eine Straße.
+
+Die Antwort kam nicht sofort. Es dauerte eine Weile. Dann kam die Stimme des Mädchens, und sie sprach auf Französisch, und ihr Französisch war besser geworden. Viel besser. Es holperte nicht mehr über Kieselsteine. Es ging barfuß über nassen Sand.
+
+«Alors, nous habitons dans la même rue», sagte sie.
+
+Dann wohnen wir in derselben Straße.
+
+Enzo, der neben ihm saß, nahm die Brille ab und putzte sie, sehr lange, sehr gründlich, und tat so, als hätte er nichts gehört.
+
+---
+
+Es war der Frühling der Hoffnung, in Marseille wie in ganz Frankreich.
+
+Im Mai gewann die Volksfront die Wahlen. Im Juni streikten die Docker in der Joliette, und mit ihnen die Seeleute und die Arbeiter der Seifenfabriken und der Raffinerien, und ganz Marseille stand still, und auf den Kais wurde getanzt. Lucien tanzte mit. Er tanzte mit den Kabylen und den Neapolitanern und den Armeniern, zu Akkordeons und Mandolinen und einer Trommel, die jemand aus einem leeren Ölfass gebaut hatte. Die Regierung in Paris gab den Arbeitern zwei Wochen bezahlten Urlaub, zum ersten Mal in der Geschichte Frankreichs, und Tausende Familien aus den Arbeitervierteln fuhren zum ersten Mal in ihrem Leben ans Meer. In die Calanques. An die Strände von Cassis und La Ciotat. Und Lucien, der das Meer hasste, stand an einem Sonntag im Juli in der Calanque de Sormiou, inmitten von schreienden Kindern und Müttern mit Picknickkörben und Vätern, die zum ersten Mal ihre bleichen Bäuche in die Sonne hielten, und sah auf das Wasser hinaus, an die Stelle, an der irgendwo das Boot seines Vaters lag.
+
+Er hasste es nicht mehr.
+
+Er wusste nicht genau, wann es aufgehört hatte. Vielleicht in einer der Nächte auf dem Dachboden, als die Stimme aus Lissabon zum ersten Mal *la même rue* gesagt hatte. Vielleicht früher. Vielleicht später. Er wusste nur, dass er an diesem Sonntag in der Calanque de Sormiou stand und auf das Meer hinaussah und dachte: Irgendwo dort draußen, am anderen Ende dieser Straße aus Wasser, sitzt sie. Und hört.
+
+In dieser Nacht schrieb er ein Gedicht. Er nannte es *Salz und Verse*. Er schrieb es auf Französisch und übersetzte es, mit Zés Hilfe, ins Portugiesische. Es war das beste Gedicht, das er je geschrieben hatte. Er wusste es, als er den letzten Vers schrieb.
+
+Er sendete es nie. Noch nicht. Er steckte es in die Innentasche seiner Jacke, wo es blieb, zusammengefaltet, nah an seinem Herzen, und wartete.
+
+---
+
+Die Nachricht kam am 18. Juli 1936, kurz nach Mitternacht.
+
+Sie kam nicht aus Lissabon und nicht aus Berlin. Sie kam aus Spanien. Aus Asturien, von den Bergleuten, deren Station in einem stillgelegten Stollen lag und die seit dem Frühjahr jede dritte Nacht auf der Frequenz der Häuser gesendet hatten, von ihren Toten und ihren Gefangenen und ihren Hoffnungen nach dem Sieg der Volksfront in Madrid.
+
+Es war ein einziger Satz. Gemorst, schnell, hastig, mit vielen Fehlern, als zittere die Hand.
+
+*Die Armee in Afrika hat sich erhoben. Melilla. Ceuta. Tetuán. Sie kommen.*
+
+Dann Stille.
+
+Lucien saß wie erstarrt. Enzo neben ihm hatte sich nach vorn gebeugt, die Brille auf der Nasenspitze, und schrieb mit.
+
+«Ein Putsch», flüsterte er. «Die Generäle. In Marokko.» Er nahm die Brille ab und putzte sie nicht. Er hielt sie nur in der Hand. «Es ist wie in Italien. Genau wie in Italien. Erst die Generäle. Dann...»
+
+Er sprach nicht weiter.
+
+In den folgenden Stunden kamen mehr Nachrichten. Aus Madrid. Aus Barcelona. Aus Valencia. Aus Sevilla, wo die Putschisten die Stadt bereits in der Hand hatten. Funker, die Lucien nie gehört hatte, morsten in Panik, auf allen Frequenzen gleichzeitig, auf Spanisch und Katalanisch und gebrochenem Französisch. *Kämpfe in den Kasernen. Die Arbeiter bewaffnen sich. Wir brauchen Hilfe. Wir brauchen Waffen. Hört uns jemand?*
+
+Und Lucien hörte. Er hörte die ganze Nacht. Er schrieb mit, Seite um Seite, auf Packpapier und Frachtbriefe und die Innenseiten von Zigarettenschachteln. Und wo er konnte, gab er weiter. Nach Berlin, an Anna, die die Nachrichten in ihre Mappen legte und weitermorste, nach Prag, nach Brüssel, nach London. Und nach Lissabon.
+
+Gegen vier Uhr morgens kam die Stimme des Mädchens.
+
+Sie sprach Französisch. Schnell. Atemlos. Lucien hatte sie noch nie so gehört.
+
+«Lucien. Hörst du mich? Lucien.»
+
+Er griff nach dem Mikrofon, bevor Enzo ihn aufhalten konnte. «Ich höre dich.»
+
+«Die Zeitungen hier», sagte sie. «Das Radio. Sie feiern. Sie nennen die Generäle Retter. Sie sagen, Portugal steht an ihrer Seite.» Eine Pause. Rauschen. «Joaquim sagt, sie werden die Grenze öffnen. Für die Generäle. Und schließen. Für alle anderen. Er sagt, sie werden jeden suchen, der mit Spanien spricht.»
+
+Lucien schloss die Augen. Er dachte an die Bergleute in Asturien. An die Funker in Madrid. An die Stimmen, die in dieser Nacht auf allen Frequenzen gleichzeitig geschrien hatten.
+
+«Dann müsst ihr aufhören», sagte er. «Für eine Weile.»
+
+«Nein.»
+
+Er hätte es wissen müssen. Er hatte sie in all den Monaten nie *ja* sagen hören, wenn jemand ihr sagte, sie solle aufhören.
+
+«Die Leute in Spanien brauchen jemanden, der zuhört», sagte sie. «Jetzt mehr denn je. Und die Leute hier müssen wissen, was dort wirklich geschieht. Nicht das, was in den Zeitungen steht.»
+
+«Serafina...»
+
+Er hielt inne.
+
+Er hatte ihren Namen nie gehört. Niemand hatte ihn je ausgesprochen, nicht Anna, nicht der Mann, der sich Niemand nannte, nicht sie selbst. Sie war immer nur *das Mädchen aus Lissabon* gewesen. Die Stimme. Das andere Ufer. Und doch hatte er ihn gesagt. Als hätte er ihn immer gewusst.
+
+In Lissabon war es sehr still.
+
+Dann, leise, so leise, dass er sie kaum durch das Rauschen hörte:
+
+«Woher weißt du das?»
+
+Lucien öffnete die Augen. Neben ihm hatte Enzo die Brille wieder aufgesetzt und starrte ihn an.
+
+«Ich weiß es nicht», sagte Lucien. «Ich habe es nur gehört.»
+
+Eine lange Pause. Und dann hörte er es wieder. Dieses kurze, überraschte Lachen. Aber diesmal war es nicht das Lachen eines Mädchens, dem jemand etwas an den Kopf geworfen hatte. Es war das Lachen von jemandem, der in einer stürmischen Nacht am Kai steht und plötzlich, weit draußen, ein Licht sieht.
+
+«Wir senden weiter», sagte sie. «Morgen. Gleiche Zeit. Andere Welle. Anna gibt dir den Kalender.»
+
+«Sei vorsichtig.»
+
+«Du auch. Dichter sind gefährlicher als Peilwagen.»
+
+Er verstand nicht, was sie damit meinte. Er hörte nur, wie sie es sagte, mit einem Lächeln in der Stimme, das er durch zweitausend Kilometer Rauschen hindurch spürte.
+
+Dann war sie fort.
+
+---
+
+Am Morgen ging Lucien hinunter zum Vieux-Port.
+
+Es war ein klarer, heißer Julimorgen. Die Fischerboote fuhren hinaus, wie jeden Tag, an der Festung Saint-Jean vorbei, hinaus auf das offene Mittelmeer. In den Cafés am Quai du Port saßen Männer über Zeitungen gebeugt, auf deren Titelseiten in fetten Buchstaben das Wort *Espagne* stand. Am Cours Belsunce standen die Italiener in Gruppen zusammen und redeten aufgeregt durcheinander. Enzo war unter ihnen. Lucien sah, wie er die Brille abnahm und putzte, wieder und wieder, und wusste, ohne dass es ihm jemand sagen musste, dass Enzo nach Spanien gehen würde. In einer Woche. Vielleicht in zwei.
+
+Er ging weiter, zum Quai du Port, an die Stelle, an der sein Großvater elf Tage lang gestanden hatte.
+
+Er zählte die Fischerboote, die hinausfuhren. Elf.
+
+Dann zog er das zusammengefaltete Gedicht aus der Innentasche seiner Jacke. *Salz und Verse.* Er las es noch einmal, auf Französisch und auf Portugiesisch. Dann faltete er es wieder zusammen und steckte es zurück, nah an sein Herz.
+
+Noch nicht, dachte er.
+
+Am anderen Ende der Straße aus Wasser, in einer Stadt am Atlantik, die er nie gesehen hatte, saß eine junge Frau, deren Namen er gehört hatte, ohne dass ihn ihm jemand gesagt hatte. Und hinter den Pyrenäen begann ein Krieg, der sie alle verschlingen würde, wenn niemand zählte.
+
+Lucien Ferrand, der das Meer gehasst und nie aufgehört hatte, darüber zu schreiben, stand am Kai und zählte.
+
+Solange einer zählt, ist niemand verloren.
+
+---
+
 # Kapitel 12: Gewebe der Stimmen
 
 Die Expansion des Netzwerks geschah wie ein natürliches Wachstum – langsam, unaufhaltsam, organisch. Jede neue Stimme, die sich anschloss, färbte das Ganze ein wenig um, erweiterte die Palette der Geschichten, bereicherte das Gewebe, das Serafina und Joaquim begonnen hatten zu weben.
