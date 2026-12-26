@@ -5605,6 +5605,278 @@ Die Feder hielt.
 
 ---
 
+# Kapitel 17: Das Licht über Alexandria
+
+*Euböa – Çeşme – Alexandria – Athen, März bis Oktober 1942. Joaquim.*
+
+Das Kaiki hieß *Evangelistria*, und es stank nach Fisch, nach Teer und nach der Angst von elf Männern.
+
+Joaquim Mendes Lobo lag im Bauch des Bootes zwischen Netzen, die seit Jahren niemand mehr geflickt hatte, und zählte. Er hatte es von Lucien gelernt, ohne es zu wollen, in den Monaten in Marseille: Wenn du nichts tun kannst, zähl. Er zählte die Ruderschläge, solange der Motor aus war, weil Stavros, der Schiffer, ihn erst anwerfen wollte, wenn sie die Bucht von Chalkida hinter sich hatten. Dreihundertzwölf. Er hörte auf. Es war Serafinas Zahl, und er wollte sie nicht verbrauchen.
+
+Neben ihm lag ein junger Mann, fast noch ein Junge, ein Leutnant der Artillerie, der in Albanien gekämpft hatte und nach Ägypten wollte, um weiterzukämpfen. Er hieß Michalis. Er hatte die Hände um ein Bündel geklammert, in dem, wie Joaquim später erfuhr, nur ein Hemd, ein Foto seiner Mutter und eine Dose mit Erde aus seinem Dorf auf dem Peloponnes lagen.
+
+«Warum gehen Sie?», flüsterte Michalis auf Französisch. «Sie sind kein Grieche.»
+
+Joaquim dachte darüber nach. Es war eine gute Frage, und er hatte sie sich selbst nie so gestellt.
+
+«Ich bin Funker», sagte er schließlich. «Mir sind die Teile ausgegangen.»
+
+Michalis starrte ihn an. Dann begann er zu lachen, lautlos, mit bebenden Schultern, bis Stavros von oben zischte, und dann lag er still und lachte immer noch, und Joaquim lachte mit, zum ersten Mal seit Monaten, im Dunkeln, im Fischgestank, zwischen elf Männern, die vielleicht nicht ankommen würden.
+
+---
+
+Sie brauchten zwei Nächte über die Ägäis.
+
+Tagsüber lagen sie in einer Bucht auf Skyros, unter Tarnnetzen, die eigentlich Fischernetze waren, und hörten die italienischen Flugzeuge über sich hinwegziehen. In der zweiten Nacht kam Wind auf, aus Nordost, der Meltemi des Frühjahrs, wie Stavros sagte, obwohl es eigentlich zu früh dafür war. Das Boot stieg und fiel. Zwei Männer erbrachen sich. Michalis betete, leise, auf Griechisch, die Worte, die Joaquim aus den Nächten kannte, in denen Kyria Despina im Nachbarzimmer gebetet hatte.
+
+Joaquim betete nicht. Er hatte es im Aljube verlernt, 1928, in den achtzehn Monaten, in denen er nur die Wand und das Klopfen gehabt hatte. Stattdessen tat er, was er immer tat, wenn die Welt zu groß wurde: Er dachte an Frequenzen. An die Wellenlängen, auf denen er senden würde, wenn er Quarze hatte. An die Tabellen, die er für Serafina in Nikos' Schulhefte geschrieben hatte. An den Sender hinter der losen Wandverkleidung in der Plaka, der jetzt schwieg, weil die Funkpeilwagen durch die Gassen fuhren.
+
+An Serafina, die jetzt dort saß und wartete und die Uhr aufzog. Siebzehn Mal, und ein achtzehntes Mal für ihn.
+
+Er hatte sie nicht zum Abschied geweckt. Das war feige gewesen, und er wusste es. Aber er hatte nicht gewusst, wie man jemandem Lebewohl sagt, den man aus einer Werkstatt in der Rua da Prata mitgenommen hat, als sie sechzehn war, über Grenzen und Gebirge und Meere, und den man jetzt in einer hungernden Stadt zurücklässt, mit einem Sender, der sie das Leben kosten kann.
+
+Ich habe sie zu dem gemacht, was sie ist, dachte er. Und jetzt lasse ich sie damit allein.
+
+Nein, antwortete etwas in ihm, und es klang wie António Varela, wie die ruhige, trockene Stimme des Uhrmachers. Du hast sie zu nichts gemacht. Sie hat gehört. Du hast ihr nur gezeigt, wohin man das Gehörte schickt.
+
+Im Morgengrauen des dritten Tages tauchte die türkische Küste auf, braun und kahl, und dahinter eine kleine weiße Stadt mit einer Festung und einem Minarett. Çeşme.
+
+Michalis weinte. Joaquim gab ihm die Hand.
+
+---
+
+Die Türkei war neutral, und Neutralität, lernte Joaquim, hatte viele Gesichter.
+
+Sie hatte das Gesicht des türkischen Gendarmen, der sie am Strand in Empfang nahm, ihre Namen aufschrieb und dann, ohne ein Wort, jedem einen Becher heißen Tee in die Hand drückte. Sie hatte das Gesicht des britischen Vizekonsuls in Izmir, eines dünnen Mannes mit Schnurrbart, der Joaquim drei Stunden lang verhörte, weil ein Portugiese mit gefälschtem spanischem Pass unter griechischen Offizieren ihm nicht geheuer war. Und sie hatte das Gesicht des Mannes im hellen Anzug, der vor dem Konsulat an einer Laterne lehnte und Zeitung las, eine deutsche Zeitung, und der Joaquim zwei Tage später in Izmir noch einmal begegnete, auf dem Bahnhof, wieder mit Zeitung.
+
+«Gestapo», sagte der Vizekonsul, als Joaquim es ihm erzählte. «Oder Abwehr. Oder einer von ihren türkischen Freunden. Hier wimmelt es. Izmir ist ein Basar, Mr. Lobo. Hier wird alles verkauft, auch Namen.»
+
+«Dann verkaufen Sie mir eine Fahrkarte nach Süden.»
+
+Der Vizekonsul sah ihn lange an. Dann schob er ihm ein Papier über den Tisch.
+
+«Sie sagen, Sie haben in Athen ein Netz.»
+
+«Ich habe in Athen einen Sender, der schweigt, und sieben Leute, die darauf warten, dass er wieder spricht.»
+
+«Und davor in Marseille. Und davor in Spanien. Und davor in Lissabon.» Der Vizekonsul tippte auf das Papier. «Wir haben über Sie nachgefragt, Mr. Lobo. In Kairo kennt man Ihren Sender. Man nennt ihn ‹Niemand›. Sehr poetisch.» Er lächelte dünn. «In Kairo gibt es Leute, die sich sehr für Niemand interessieren würden.»
+
+Joaquim spürte, wie sich etwas in seiner Brust zusammenzog. Es war die alte Angst, die Angst von 1928, als Fernando gesagt hatte: Es gibt Leute, die sich für dich interessieren, Quim. Und am nächsten Morgen waren sie gekommen.
+
+«Ich arbeite für niemanden», sagte er.
+
+«Das ist mir klar», sagte der Vizekonsul. «Deshalb heißt der Sender ja so.»
+
+---
+
+Er fuhr mit dem Taurus-Express nach Süden, durch Anatolien, über die Berge, deren Gipfel noch Schnee trugen, nach Adana, nach Aleppo. Er saß in einem Abteil mit zwei griechischen Offizieren, einem armenischen Teppichhändler und einer Engländerin, die nach Bagdad wollte und ununterbrochen strickte. In Aleppo stieg er um. In Beirut sah er zum ersten Mal seit Jahren eine Stadt, in der abends Licht brannte, ohne Verdunkelung, und er stand eine Stunde lang am Fenster seines Pensionszimmers und konnte nicht aufhören, die erleuchteten Fenster zu zählen.
+
+In Haifa, bei der Hafenbehörde, sah er Menschen, die er kannte.
+
+Nicht ihre Gesichter. Ihre Geschichten. Er war kein Hörer wie Serafina, aber er hatte in acht Jahren gelernt, wie Flüchtlinge aussehen, wenn sie ankommen: die Art, wie sie ihre Koffer halten, wie sie auf jede Uniform reagieren, wie sie nach einem Namen suchen, auf einer Liste, an einer Wand, in einem Gesicht. Er sah eine Frau mit zwei Kindern, die Deutsch sprach, mit einem Akzent, der nach Wien klang. Er sah einen alten Mann, der ein Buch an die Brust presste. Er sah einen jungen Mann mit einer Geige.
+
+Ein paar davon, dachte er, sind vielleicht über Lucien gekommen. Über die Pyrenäen, über Lissabon, über Zés Schiffe. Durch das Netz.
+
+Er wusste es nicht. Er würde es nie wissen. Aber er stellte sich vor, dass es so war, und es half.
+
+---
+
+Alexandria empfing ihn am 9. Mai 1942 mit Wind, Staub und dem Geruch nach Jasmin und Benzin.
+
+Die Stadt war voller Soldaten. Briten, Australier, Neuseeländer, Inder, Südafrikaner, Freie Franzosen, Polen, Griechen. Die Griechen trugen britische Uniformen mit griechischen Abzeichen, und sie sangen in den Cafés an der Corniche, abends, die Lieder, die Joaquim aus der Plaka kannte. Er setzte sich zu ihnen, an einem der ersten Abende, und einer von ihnen, ein Unteroffizier aus Kreta, fragte ihn, woher er komme.
+
+«Aus Athen», sagte Joaquim.
+
+Der Kreter wurde still. «Wie ist es dort?»
+
+Joaquim erzählte. Vom Hunger. Von den Karren. Von den Namen. Er erzählte nicht vom Sender. Der Kreter hörte zu, ohne zu unterbrechen, und als Joaquim fertig war, stand er auf, ging zum Tresen, kam mit einem Glas Ouzo zurück und stellte es vor ihn hin.
+
+«Für die Namen», sagte er.
+
+Joaquim trank es. Es schmeckte nach Anis und nach Kapitän Andreou, nach der *Agia Eleni* und dem Torpedo südlich von Sardinien, nach allem, was er hinter sich gelassen hatte.
+
+---
+
+Die Apotheke in der Rue Fouad lag zwischen einem Juwelier und einer griechischen Konditorei, und über der Tür hing ein Schild auf Französisch, Griechisch und Arabisch: *Pharmacie Lambrou. Fondée 1898.*
+
+Der Apotheker war ein kleiner, runder Mann um die sechzig mit einer Glatze, die glänzte wie poliertes Messing, und einer Stimme, die Joaquim sofort erkannte, obwohl er sie nie gehört hatte, sondern immer nur gemorst. Man erkennt eine Faust, hatte Joaquim Serafina beigebracht, so wie man eine Handschrift erkennt. Lambrou morste mit einem leichten Zögern vor jedem langen Zeichen, als müsse er Anlauf nehmen. Und er sprach genauso: mit einem leichten Zögern vor jedem langen Wort.
+
+«Sie sind … Niemand», sagte Lambrou.
+
+«Ja.»
+
+Der Apotheker schloss die Tür ab, drehte das Schild um, *Fermé*, und führte ihn durch einen Vorhang aus Holzperlen in ein Hinterzimmer, das nach Kampfer und Rosenwasser roch. An der Wand standen Regale mit Porzellangefäßen, auf denen lateinische Namen standen. Lambrou nahm eines davon herunter, *Rad. Valerianae*, Baldrianwurzel, und öffnete es.
+
+Darin lagen, in Watte gebettet, achtzehn Quarzkristalle.
+
+Joaquim konnte nicht sprechen.
+
+«Die Briten haben mehr davon, als sie zählen können», sagte Lambrou. «Und sie haben Unteroffiziere, die gerne Zigaretten rauchen und gerne Geld haben und nicht so genau zählen. Ich sammle seit Januar.» Er lächelte. «Achtzehn. Für jeden Ihrer Knoten einen, hat Ihr Mädchen gesagt, im Dezember. Achtzehn Knoten.»
+
+«Es sind mehr geworden», sagte Joaquim heiser.
+
+«Dann sammle ich weiter.»
+
+Sie saßen bis spät in die Nacht im Hinterzimmer und tranken Kaffee, den Lambrou in einem kleinen Kupferkännchen auf einem Spirituskocher kochte, dick und süß, wie man ihn in Alexandria trank. Lambrou erzählte. Seine Familie war vor drei Generationen aus Chios gekommen. Er hatte in Paris studiert. Er hatte, als junger Mann, in der Rue Lepsius einem alten Dichter Medikamente gebracht, einem Mann mit traurigen Augen, der ihm einmal ein Gedicht vorgelesen hatte über einen Gott, der eine Stadt verlässt.
+
+«Kavafis», sagte Joaquim. «*Der Gott verlässt Antonius.*»
+
+Lambrou sah ihn überrascht an. «Sie kennen ihn?»
+
+«Ich habe in Coimbra Literatur studiert, bevor ich Funker wurde. Ein Freund hat ihn mir vorgelesen. Auf Französisch.» Er hielt inne. Der Freund war Fernando gewesen. «Ich habe vergessen, dass er aus Alexandria war.»
+
+«Er war Alexandria», sagte Lambrou. Und dann, leise, auf Griechisch, mit dem Zögern vor den langen Wörtern, sprach er die Zeilen, und Joaquim verstand sie nicht und verstand sie doch: dass man, wenn man um Mitternacht plötzlich die Musik hört, die unsichtbare Schar, die vorüberzieht, nicht weinen soll über das, was man verliert. Dass man ans Fenster treten soll und lauschen. Und Abschied nehmen von der Stadt, die man verliert.
+
+«Ich werde Athen nicht verlieren», sagte Joaquim.
+
+«Nein», sagte Lambrou. «Aber Sie werden lauschen müssen.»
+
+---
+
+Im Juni wurde Alexandria zur Front.
+
+Tobruk fiel am 21. Juni. Die Nachricht kam über die Radios in den Cafés, über die Zeitungen, über die Gesichter der Soldaten, die plötzlich nicht mehr sangen. Rommel, sagten die Leute, Rommel kommt. Die Italiener in der Stadt, die nicht interniert waren, begannen ihre Fahnen aus den Schränken zu holen. Die Juden in der Stadt begannen ihre Koffer zu packen. Die Briten begannen ihre Akten zu verbrennen.
+
+Am 1. Juli stand Joaquim in Kairo, wohin ihn der Vizekonsul aus Izmir weitergeschickt hatte, in einem Büro hinter dem Garden City, das keinen Namen trug, und sah durch das Fenster den Rauch aufsteigen. Überall in der Stadt brannten Papiere. Die Briten verbrannten ihre Geheimakten im Hof der Botschaft, im Hof des Hauptquartiers, in Ölfässern auf den Dächern. Halb verkohlte Blätter flogen über den Nil, und Kinder rannten ihnen nach und fingen sie auf, und auf dem Markt wurden Erdnüsse in Tüten verkauft, die aus geheimen Dokumenten gefaltet waren.
+
+«Aschermittwoch», sagte der Major, der ihn empfing, ein großer, müder Schotte namens Macrae. «So nennen die Jungs das hier. Wir verbrennen alles, was wir haben, weil wir nicht wissen, ob wir es nächste Woche noch haben.» Er wies auf einen Stuhl. «Setzen Sie sich, Mr. Lobo. Ich möchte Ihnen ein Angebot machen, und ich möchte, dass Sie es ablehnen, bevor ich es zu Ende gesprochen habe, damit wir beide Zeit sparen.»
+
+Joaquim setzte sich.
+
+Macrae machte sein Angebot. Ausbildung. Ein Sender, ein richtiger, britischer, mit einem Codebuch. Ein Platz in einer Organisation, die keinen Namen hatte und in Kairo jeder kannte. Geld. Ein Offiziersrang, vielleicht. Und als Gegenleistung: Das Netz, das Niemand-Netz, würde für sie senden. Nur für sie. Nach ihren Codes, nach ihren Plänen, nach ihren Befehlen.
+
+Joaquim lehnte ab, bevor Macrae zu Ende gesprochen hatte.
+
+Macrae nickte, als habe er nichts anderes erwartet. «Warum?»
+
+«Weil das Netz nicht mir gehört», sagte Joaquim. «Es gehört den Leuten, die zuhören. Einem Mädchen in Athen, einer Archivarin in Berlin, einem Fischer in Marseille, einem alten Arzt in Shanghai. Wenn ich es Ihnen gebe, gehört es Ihnen. Und dann sendet es nicht mehr Namen von Verhungerten. Dann sendet es Koordinaten.»
+
+«Koordinaten gewinnen Kriege.»
+
+«Ja», sagte Joaquim. «Und Namen sorgen dafür, dass man nach dem Krieg noch weiß, wofür.»
+
+Macrae schwieg lange. Draußen flog ein brennendes Blatt am Fenster vorbei.
+
+«Mein Vater war Lehrer in Inverness», sagte er dann. «Er hätte Ihnen recht gegeben. Er war ein Idiot.» Er stand auf, ging zu einem Schrank, holte einen Karton heraus und stellte ihn vor Joaquim auf den Tisch. «Röhren. Zwölf Stück. Und ein Empfänger, der klein genug ist, um ihn in einen Brotlaib zu stecken. Von Freund zu Freund, nicht von Dienststelle zu Netz. Und eine Frequenz in Kairo, auf der jede Nacht um zwei jemand zuhört. Wenn Sie uns etwas schicken wollen, schicken Sie es. Wenn nicht, nicht.» Er lächelte schief. «Nennen Sie es eine Brücke. Keine Leine.»
+
+Joaquim sah auf den Karton.
+
+«Brückenstein», sagte er leise.
+
+«Wie bitte?»
+
+«Nichts. Etwas, das ein Mädchen gesagt hat.»
+
+---
+
+Er blieb den Juli über in Alexandria, weil er nicht fort konnte. Die Front stand sechzig Meilen westlich, bei einem Bahnhof in der Wüste, den niemand gekannt hatte, bevor dort gekämpft wurde. El Alamein. Nachts hörte man von der Dachterrasse über Lambrous Apotheke das Grollen der Artillerie, wie ein Gewitter, das sich nicht entladen will. Tagsüber saß Joaquim im Hinterzimmer zwischen den Porzellangefäßen und baute.
+
+Er baute einen Sender, der in einen Koffer passte, mit den Quarzen aus dem Baldriangefäß und den Röhren von Macrae. Er baute einen zweiten, kleiner, für Andreou in Piräus. Er schrieb ein neues Frequenzheft, mit achtzehn Wellenlängen, eine für jede Nacht, und dann von vorn, ein Kalender aus Kristall. Er schrieb es in Portugiesisch, getarnt als Frachtbuch, wie alle seine Archive: *Ladung Nr. 1: Olivenöl, 7,23 Kisten.* Niemand außer ihm und Serafina würde wissen, dass 7,23 eine Frequenz war und keine Menge.
+
+Und er sendete. Jede Nacht, mit dem ersten Koffergerät, vom Dach der Apotheke, kurz, nie länger als drei Minuten. Nicht nach Athen, Athen schwieg, wie er es befohlen hatte. Sondern nach Marseille. Nach Lissabon, wo Zé auf einem Frachter im Tejo lag. Nach Shanghai. Nach Buenos Aires.
+
+Er sendete keine Nachrichten. Er sendete nur ein Zeichen: Niemand lebt. Niemand kommt zurück.
+
+In der dritten Nacht antwortete Lucien. Türkis, hätte Serafina gesagt. Joaquim hörte keine Farben, aber er erkannte Luciens Faust, schnell, ein wenig ungeduldig, immer einen Hauch zu früh beim nächsten Zeichen, wie ein Mann, der rennt.
+
+WIE GEHT ES IHR.
+
+Joaquim zögerte. Dann gab er: SIE ZÄHLT. WIE DU.
+
+Eine lange Pause. Dann: SIE SOLL DEN SCHAL TRAGEN. ES WIRD KALT IN ATHEN.
+
+Joaquim musste das Gerät für einen Moment loslassen.
+
+---
+
+Im August lag er mit Fieber in Lambrous Gästezimmer, und im Fieber kam Fernando.
+
+Er saß auf der Bettkante, jung, zweiundzwanzig, im schwarzen Umhang der Coimbra-Studenten, und er las aus einem Buch vor, wie damals, in der Mansarde in der Rua da Matemática. Kavafis. *Die Stadt.* Du sagtest: Ich gehe in ein anderes Land, an ein anderes Meer. Eine andere Stadt wird sich finden, besser als diese.
+
+«Du findest kein neues Land», sagte der Fernando im Fieber. «Du findest kein anderes Meer. Die Stadt wird dir folgen, Quim.»
+
+«Du hast mich verraten», sagte Joaquim.
+
+«Ja», sagte Fernando. «Und du hast mir vergeben. Damals, im Winter in Athen. Über Funk. Ich habe es gehört.»
+
+«Ich weiß nicht, ob ich es ernst gemeint habe.»
+
+Fernando lachte, das alte Coimbra-Lachen. «Natürlich nicht. Niemand meint so etwas ernst, wenn er es sagt. Man meint es erst ernst, wenn man es eine Weile mit sich herumgetragen hat. Wie eine Uhr, die man erst richtig stellen kann, wenn man sie lange genug mit sich selbst verglichen hat.»
+
+Das ist Antónios Satz, dachte Joaquim im Fieber. Du kannst Antónios Satz nicht kennen.
+
+Aber Fernando war schon fort, und auf der Bettkante saß Lambrou mit einem nassen Tuch, und draußen grollte die Artillerie.
+
+Als das Fieber brach, Ende August, hatten die Deutschen bei Alam Halfa angegriffen und waren zurückgeschlagen worden. Die Stadt atmete auf. Die Italiener stellten ihre Fahnen wieder in die Schränke. Die Juden packten ihre Koffer wieder aus.
+
+Und Joaquim wusste, dass er zurückmusste.
+
+---
+
+Der Weg zurück war kürzer und schlimmer.
+
+Macrae hatte ein Unterseeboot angeboten. Joaquim lehnte ab. Ein britisches U-Boot, das vor Euböa auftauchte, war ein britisches Unternehmen, und er wollte kein britisches Unternehmen sein. Stattdessen fuhr er mit einem Frachter nach Zypern, und von Zypern mit einem Kaiki, das Lambrou über einen Vetter in Limassol gefunden hatte, die türkische Küste hinauf bis nach Çeşme. Und von Çeşme, in einer Neumondnacht Mitte Oktober, auf einem Boot, das noch kleiner war als die *Evangelistria*, hinüber nach Euböa.
+
+Er hatte zwei Koffer. Einen mit Hemden, Seife und drei Dosen Corned Beef, die Lambrou ihm aufgedrängt hatte, für Serafina, für Nikos, für Kyria Despina. Einen mit dem Sender, den Quarzen, den Röhren und dem Frequenzheft, das ein Frachtbuch war.
+
+Sie wurden bei Kap Kafireas entdeckt.
+
+Ein italienisches Patrouillenboot, ein Scheinwerfer, der über das Wasser glitt wie ein suchender Finger. Der Schiffer, ein alter Mann aus Kymi, dessen Namen Joaquim nie erfuhr, stellte sofort den Motor ab. Sie lagen still auf dem schwarzen Wasser, und der Lichtfinger kam näher, und Joaquim hielt den Koffer mit dem Sender auf den Knien und dachte: Wenn sie kommen, werfe ich ihn ins Meer. Achtzehn Quarze. Fünf Monate. Ins Meer.
+
+Er dachte an Serafina. Er dachte an die Nacht in der Rua da Prata, als sie zum ersten Mal gesagt hatte, sie höre die Geschichten hinter den Menschen, und er hatte ihr nicht geglaubt.
+
+Was würdest du jetzt hören, Menina?
+
+Der Lichtfinger glitt über das Boot. Über die Bordwand, über den Schiffer, über Joaquims Hände auf dem Koffer. Und weiter.
+
+Er glitt weiter.
+
+Der alte Mann aus Kymi bekreuzigte sich dreimal. Joaquim begriff erst eine Minute später, dass er nicht mehr atmete, und fing wieder damit an.
+
+«Sie haben uns gesehen», flüsterte er.
+
+«Natürlich haben sie uns gesehen», sagte der alte Mann. «Das ist Tonio. Er ist aus Bari. Er hat eine Frau in Karystos. Er sieht nur, was er sehen will.» Er warf den Motor an. «Auch unter den Italienern gibt es Menschen, Kyrie. Nicht viele. Aber genug für eine Nacht.»
+
+---
+
+Am 23. Oktober 1942, auf den Tag acht Jahre nachdem der Mann mit der goldenen Brille António Varela aus der Werkstatt in der Rua da Prata geholt hatte, stieg Joaquim Mendes Lobo die Treppe zur Dachwohnung in der Plaka hinauf.
+
+Er wusste nicht, ob es Zufall war. Er hatte aufgehört, das zu wissen.
+
+Die Stadt war anders als im März. Sie war immer noch hungrig, aber nicht mehr so, dass die Menschen auf der Straße umfielen. Es gab Schiffe mit Weizen, sagte man, Schiffe aus Schweden, unter dem Roten Kreuz, die die Blockade passieren durften. Die Kinder in der Plaka waren immer noch dünn, aber sie spielten wieder. Und an den Hauswänden, unter den deutschen Plakaten, standen Buchstaben, mit Kreide geschrieben, über Nacht, immer wieder abgewaschen und immer wieder neu: drei Buchstaben, die Joaquim nicht kannte. ΕΑΜ.
+
+Er klopfte. Dreimal kurz, dreimal lang, dreimal kurz.
+
+Es dauerte lange. Dann ging die Tür auf.
+
+Serafina stand da. Sie war dünner als im März. Ihr Haar war kürzer. Um den Hals trug sie die Kette mit der Taschenuhr und das Lederband mit Haddads Schlüssel, und um die Schultern trug sie einen grünen Schal, den Joaquim nicht kannte, bis ihm einfiel, dass sie ihn Lucien gegeben hatte, am Kai in Marseille.
+
+«Lucien hat ihn zurückgeschickt», sagte sie, als sie seinen Blick sah. «Mit Zé, über Lissabon, über einen Kaufmann in Piräus. Im September. Er hat gesagt, es wird kalt in Athen.»
+
+«Ich weiß», sagte Joaquim. «Er hat es mir gesagt.»
+
+Sie sah ihn an, lange, und er wusste, dass sie hörte. Alles, was in den sieben Monaten gewesen war. Das Kaiki, Michalis und die Dose mit Erde, den Vizekonsul, den Mann mit der Zeitung, den Taurus-Express, Haifa, Lambrou und das Baldriangefäß, Macrae und den Aschermittwoch, das Fieber, Fernando, den Lichtfinger bei Kafireas, Tonio aus Bari.
+
+«Achtzehn», sagte sie schließlich.
+
+«Achtzehn Quarze», sagte er. «Und zwölf Röhren. Und eine Brücke nach Kairo. Keine Leine.»
+
+«Ich habe jeden Abend achtzehn Mal aufgezogen», sagte sie. «Die Feder hat gehalten.»
+
+Dann umarmte sie ihn, und er hielt sie, auf der Schwelle, und hinter ihr in der Küche stand Nikos, noch dünner, noch grauer, und hielt sich am Türrahmen fest, und Kyria Despina saß am Ofen und weinte, und auf dem Tisch lag Enzos Brille mit dem gesprungenen Glas.
+
+«Er ist zurück», sagte Nikos auf Griechisch, zu niemandem, zu der Stadt, zum Fels, der durch das Fenster zu sehen war. «Hos d'hot' an aspasios gē. Wie willkommen den Schwimmenden das Land erscheint.»
+
+In dieser Nacht schaltete Joaquim den Sender wieder ein. Neuer Quarz, neue Frequenz, die erste von achtzehn. Drei Minuten, nicht länger.
+
+Er gab Serafina das Mikrofon.
+
+«Hier spricht niemand», sagte sie. «Wer zuhört, ist nicht allein. Niemand ist zurück.»
+
+Und aus Marseille, nach sieben Minuten, türkis: ENFIN.
+
+---
+
 # Kapitel 18: Horizonte neuer Möglichkeiten
 
 Der Herbst kam spät nach Athen in jenem Jahr 1942, und als er kam, brachte er keinen Regen, sondern Stille. Die Stadt lag unter einer Decke aus Staub und Hunger. Auf den Straßen patrouillierten fremde Uniformen, an den Mauern klebten Verordnungen in einer Sprache, die nicht die der Stadt war, und in den Schlangen vor den Bäckereien sprach niemand mehr laut.
