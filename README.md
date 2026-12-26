@@ -28,6 +28,18 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 
 **Themen:** Geschichten als Widerstand · Verbindung über Grenzen hinweg · Erinnern und Weitergeben
 
+### 📘 Klappentext
+
+> **Lissabon, 1934.** In der Nacht, in der die politische Polizei ihren Vater aus der Uhrmacherwerkstatt in der Rua da Prata holt, bleibt der sechzehnjährigen Serafina Varela nur ein Zettel in der Taschenuhr ihres Großvaters: *7,23 – Mitternacht – Joaquim.*
+>
+> Die Zahl ist eine Frequenz. Und Serafina hat eine Gabe, die sie selbst kaum versteht: Sie hört die Geschichten hinter den Menschen. Gemeinsam mit Joaquim, einem gebrochenen Funker mit einer Narbe am Handgelenk, baut sie in einer verlassenen Windmühle einen Sender. Ihr erster Satz geht in die Nacht hinaus: *Hier spricht niemand. Wer zuhört, ist nicht allein.*
+>
+> Aus Berlin antwortet eine Archivarin, die die Namen der Verfolgten sammelt. Aus Marseille ein Fischer, der Gedichte in den Äther schickt und die Boote im Hafen zählt. Aus einer Stimme werden viele – ein unsichtbares Netz, das sich über die Grenze bei Badajoz und die Pyrenäen bis nach Marseille, Athen und Alexandria spannt, während Europa in Krieg und Hunger versinkt.
+>
+> Elf Jahre lang sendet Serafina gegen das Schweigen an: die Namen der Toten, die Suche nach verlorenen Kindern, die Wahrheit, die niemand hören soll. Und jede Nacht zieht sie die Uhr ihres Großvaters auf, siebzehn Mal, während sie auf ein Zeichen ihres Vaters wartet.
+>
+> **Ein großer historischer Roman über Mut, Erinnerung und die Kraft des Zuhörens – und darüber, dass eine Stimme genügt, damit niemand verloren ist.**
+
 ## 🎭 Figuren
 
 | | Figur | Herkunft | Rolle |
