@@ -5966,6 +5966,280 @@ Joaquim las ihn zweimal. Dann deckte er sie mit seinem Mantel zu, setzte sich an
 
 ---
 
+# Kapitel 19: Die letzte Frequenz
+
+*Marseille – Berlin – Athen, Januar 1943 bis Oktober 1944. Lucien, Anna, Joaquim, Serafina.*
+
+## I. Lucien – Marseille, Januar 1943
+
+In der Nacht vom 22. auf den 23. Januar 1943 zählte Lucien Ferrand keine Boote. Er zählte Menschen.
+
+Sie kamen die Treppen des Panier herunter, im Schein der Taschenlampen, die die Feldgendarmen ihnen ins Gesicht hielten, mit Bündeln, mit Kindern, mit Großmüttern, die man auf Stühlen trug. Zwanzigtausend, hieß es später. Lucien zählte bis dreihundertzwölf und hörte dann auf, weil es Serafinas Zahl war, und weil die Zahl nicht reichte.
+
+Die Deutschen waren im November gekommen, als die Alliierten in Nordafrika gelandet waren und es keine freie Zone mehr gab, nichts mehr, das man Vichy nennen konnte, ohne zu lügen. Und jetzt, im Januar, hatten sie beschlossen, dass das Viertel hinter dem Alten Hafen ein Geschwür war. Zu viele Gassen. Zu viele Keller. Zu viele Menschen, die nicht auf Listen standen. Man würde es räumen, und dann würde man es sprengen.
+
+Lucien stand in der Menge am Quai du Port und trug einen Koffer, der nicht ihm gehörte. Er gehörte Madame Orsoni aus dem dritten Stock, die achtzig war und nicht mehr allein gehen konnte. Und im Koffer, unter ihren Kleidern, unter dem Hochzeitsfoto und dem Rosenkranz, lag in Wachstuch gewickelt der Sender, der auf dem Dachboden in der Rue du Panier gestanden hatte, seit Serafina 1938 zum ersten Mal die Treppen hinaufgestiegen war.
+
+Enzos Brille lag nicht mehr darauf. Die war in Athen. Aber Lucien hatte das Gefühl, dass Enzo trotzdem zusah.
+
+«Papiere», sagte ein Feldgendarm.
+
+Lucien zeigte seine. Fischer, Vieux-Port, ledig, geboren 1911. Der Gendarm sah ihn an, dann den Koffer, dann Madame Orsoni, die sich an Luciens Arm festhielt und auf Korsisch vor sich hin murmelte.
+
+«Ihre Mutter?»
+
+«Meine Großmutter», log Lucien.
+
+Der Gendarm winkte sie weiter. Sie gingen zum Bahnhof, zu den Zügen, die die Menschen nach Fréjus brachten, in ein Lager, aus dem die meisten nach ein paar Tagen zurückkamen und die anderen nicht. Lucien setzte Madame Orsoni in den Zug. Den Koffer behielt er.
+
+«Mein Hochzeitsfoto», sagte sie.
+
+Er öffnete den Koffer, im Gedränge, zwischen Stiefeln und Geschrei, holte das Foto heraus und gab es ihr. Sie sah es an, dann ihn.
+
+«Was ist da noch drin, Lucien?»
+
+«Stimmen», sagte er.
+
+Sie nickte, als sei das eine vernünftige Antwort, und der Zug fuhr ab.
+
+Am 1. Februar sprengten die Pioniere das Viertel nördlich des Alten Hafens. Lucien sah es von Notre-Dame-de-la-Garde aus, vom Hügel gegenüber, wo er neben dem Sockel der Madonna stand und den Koffer zwischen den Füßen hatte. Die Häuser fielen nicht auf einmal. Sie fielen Reihe um Reihe, wie Dominosteine, mit einem Geräusch, das er bis in den Magen spürte. Der Staub stieg auf und legte sich über das Wasser, über die Boote, die sein Großvater gezählt hatte, elf Tage lang.
+
+Die Rue du Panier stand noch. Die Sprengung hatte weiter unten aufgehört, am Rand des Hügels. Aber er wusste, dass er nicht zurückkonnte. Der Dachboden war gesehen worden. Zu viele Gendarmen hatten zu viele Türen geöffnet.
+
+In dieser Nacht schlief er in Haddads Lager in der Rue d'Aubagne, zwischen kaputten Radios und den Frachtbüchern, die eigentlich Joaquims Archiv waren. Haddad brachte ihm Brot und Oliven und setzte sich zu ihm.
+
+«Du gehst in die Berge», sagte Haddad. Es war keine Frage.
+
+«Núria sagt, im Vercors gibt es Leute. Und in den Alpilles. Sie brauchen Funker.»
+
+«Und das Archiv?»
+
+Lucien sah auf die Frachtbücher. *Ladung Nr. 1, Ladung Nr. 2.* Jeder Name seit 1934. Serafina trug den Schlüssel zu dieser Tür um den Hals, in Athen.
+
+«Das Archiv bleibt hier», sagte er. «Du bewachst es. Und wenn sie kommen, zündest du es an.»
+
+Haddad sah ihn lange an. Dann holte er aus der Westentasche eine Streichholzschachtel und legte sie auf das oberste Frachtbuch.
+
+«Seit 1940», sagte er. «Jeden Tag in der Tasche. Meine Großmutter war Armenierin, Lucien. Meine Familie weiß, was mit Namen passiert, die die falschen Leute finden.»
+
+Im März ging Lucien in die Berge. Er nahm den Koffer mit, und die Fotos von Enzo, und ein einziges Buch: Serafinas Briefe, die über Zé gekommen waren, gebunden mit einer Schnur. Im Futter seiner Jacke war ein Zettel mit siebzehn Strichen, für jeden Abend, an dem sie die Uhr aufgezogen hatte, als er noch bei ihr war.
+
+Er hatte eine achtzehnte Linie dazugemacht. Für Joaquim. Weil sie es ihm gemorst hatte.
+
+---
+
+## II. Anna – Berlin, Februar bis November 1943
+
+Am 27. Februar 1943 stand Anna Brenner in der Rosenstraße und hörte zu, wie Frauen schrien.
+
+Sie war nicht hingegangen, um zu protestieren. Sie war auf dem Weg ins Archiv gewesen, mit der S-Bahn, und am Alexanderplatz hatte jemand im Wagen geflüstert, dass in der Rosenstraße die Männer seien. Die jüdischen Männer, die mit deutschen Frauen verheiratet waren. Man hatte sie am Morgen aus den Fabriken geholt, alle, in einer einzigen großen Aktion, die Lastwagen standen vor den Werkstoren. Und man hatte sie in das Gebäude der jüdischen Gemeinde in der Rosenstraße gebracht. Und vor dem Gebäude standen jetzt ihre Frauen.
+
+Anna stieg aus.
+
+Sie stand am Rand, an einer Hauswand, und sah hinüber. Es waren Hunderte. Später sagten manche: Tausend. Frauen in Mänteln, mit Kopftüchern, mit Kindern an der Hand. Sie standen da und riefen. Nicht laut, nicht organisiert, nicht mit Transparenten. Sie riefen nur: «Gebt uns unsere Männer wieder.» Immer wieder. Und wenn die SS-Männer am Eingang die Gewehre hoben, wichen sie zurück, eine Straßenbreite, und dann kamen sie wieder.
+
+Anna hatte nicht Serafinas Gabe. Sie hörte keine Farben. Aber sie war Archivarin, und sie wusste, was sie sah: ein Dokument. Eines, das niemand aufschreiben würde, wenn sie es nicht tat.
+
+Sie nahm den Bleistift aus der Manteltasche, und auf die Rückseite ihres Dahlemer Dienstausweises schrieb sie, in ihrer kleinen, sauberen Sütterlinschrift: *27.2.43. Rosenstr. Frauen. Rufen.*
+
+Sie ging an den nächsten sechs Tagen wieder hin. Am sechsten Tag kamen die ersten Männer heraus.
+
+In dieser Nacht sendete sie aus dem Gartenhaus von Fräulein Tietz in Pankow, zwischen Tontöpfen und Rechen, mit dem Gerät, das sie in der Siegelschublade im Archiv versteckte und zweimal die Woche in einer Aktentasche mit nach Hause nahm. Sie gab keine Namen. Sie gab nur den Satz, den sie auf ihren Ausweis geschrieben hatte, und einen zweiten:
+
+*SIE HABEN GERUFEN. SIE HABEN ZURÜCKGEGEBEN.*
+
+Die Antwort kam aus Athen, grün, Serafina hätte gesagt: Athen ist grün. Es war die neue Frequenz, die Joaquim aus Alexandria mitgebracht hatte. Anna erkannte Serafinas Faust, die immer ein winziges Stück zu lang auf dem dritten Punkt eines S blieb, wie jemand, der beim Atemholen kurz zögert.
+
+*ARCHIVIERT ATHEN. BESTAND STIMMEN. NR. 2041.*
+
+Anna lächelte im Dunkeln. Zweitausendeinundvierzig. Als sie angefangen hatte, 1935, unter den Dachbalken in der Kastanienallee, war ihr Bruder Paul die Nummer 713 gewesen, und sie hatte gedacht, sie würde nie über tausend kommen.
+
+---
+
+Im November 1943 begann der Himmel über Berlin zu brennen.
+
+Die Bomber kamen jede Nacht, die Engländer, später auch tagsüber die Amerikaner. Anna saß im Keller des Hauses in der Kastanienallee mit Frau Krause, der Blockwartin, und der Großmutter, die nicht taub war, aber so tat, und mit zwölf anderen Mietern, und sie zählte die Einschläge, wie Lucien die Boote zählte.
+
+Frau Krause zählte nicht. Sie betete. Sie war fünfundfünfzig, sie trug seit 1933 das Parteiabzeichen am Mantel, sie hatte jahrelang jeden im Haus beobachtet, und jetzt saß sie auf einem Kartoffelsack und betete das Vaterunser, immer wieder, und bei «vergib uns unsere Schuld» stockte sie jedes Mal.
+
+In der Nacht zum 23. November traf es das Haus nebenan.
+
+Anna erinnerte sich später nur an Staub. Staub und ein Geräusch, das kein Geräusch war, sondern ein Druck in den Ohren. Dann an Frau Krauses Hand, die sich in ihre krallte. Dann an die Großmutter, die ganz ruhig sagte: «Wir müssen durch den Mauerdurchbruch, Kinder, das Treppenhaus ist zu.»
+
+Sie krochen durch das Loch in der Kellerwand, das der Luftschutzwart im Sommer hatte aufschlagen lassen, in den Keller des übernächsten Hauses. Anna zog die Großmutter. Frau Krause kroch hinter ihnen her.
+
+Als sie am Morgen auf die Straße kamen, stand die Kastanienallee in Flammen. Ihr Haus stand noch. Der Dachboden nicht mehr.
+
+Anna sah hinauf, dorthin, wo bis gestern die Dachbalken gewesen waren, unter denen sie 1935 zum ersten Mal einen Empfänger versteckt hatte, unter denen sie Serafinas Stimme zum ersten Mal gehört hatte, und ihr ihren eigenen Satz zurückgegeben: Ich sehe das Licht am Horizont. Jetzt war da nur noch Himmel, grau und voller Rauch.
+
+«Ihre Kisten», sagte Frau Krause neben ihr. Sie hatte Ruß im Gesicht und eine Platzwunde an der Stirn. «Da oben. Die Kisten mit den Papieren. Die ich nie aufgemacht habe.»
+
+Anna sah sie an.
+
+«Ich habe sie nie aufgemacht», wiederholte Frau Krause. Ihre Stimme zitterte. «Ich wusste, dass da etwas war. Ich hätte nachsehen müssen. Ich habe es nicht getan. Ich habe es nie getan, Fräulein Brenner.»
+
+Anna begriff, was die Frau ihr sagte. Und sie begriff, dass es ein Geständnis war und eine Bitte zugleich.
+
+«Die Kisten waren leer», sagte sie. Es war die Wahrheit. Das Archiv war seit 1941 nicht mehr auf dem Dachboden. Es lag in Dahlem, in der Siegelschublade, und in Pankow, unter den Tontöpfen bei Fräulein Tietz. «Sie waren immer leer, Frau Krause.»
+
+Frau Krause begann zu weinen. Anna legte ihr den Arm um die Schultern, und so standen sie in der brennenden Kastanienallee, die Archivarin und die Blockwartin, und die Großmutter, die nicht taub war, sah sie an und sagte nichts.
+
+---
+
+## III. Joaquim – Athen, Sommer 1943 bis Sommer 1944
+
+Im Sommer 1943 war das Netz in Griechenland so groß geworden, dass Joaquim es nicht mehr überblicken konnte, und das war, sagte er sich, der Beweis, dass es funktionierte.
+
+Die achtzehn Quarze aus Lambrous Baldriangefäß waren in achtzehn Richtungen gegangen. Einer nach Piräus zu Andreou, einer nach Ägina, einer ins Kloster bei Theben zu Bruder Sofronios und seinem Reliquienschrein, einer nach Epirus zum Arzt. Andere waren weitergewandert, von Hand zu Hand, in Brotlaiben, in Ikonen, im Boden von Ölkanistern. Nach Kalamata. Nach Volos. In die Berge des Pindos, wo die Partisanen saßen, die die Leute in der Stadt Andartes nannten.
+
+Joaquim kannte nicht mehr alle Hände, durch die sie gingen. Er hatte vier Grundsätze aufgeschrieben, in Nikos' letztes Schulheft, im Herbst 1942, nach seiner Rückkehr, und Serafina hatte sie weitergegeben, Knoten für Knoten: Wir senden, was wahr ist. Wir senden keine Koordinaten. Wir nennen keine Namen von Lebenden. Wir antworten jedem, der ruft.
+
+Der zweite Grundsatz wurde schwerer, je länger der Krieg dauerte.
+
+Im Juni kam ein Mann aus den Bergen in die Plaka, ein junger Mann mit Bart und Bauernstiefeln, der sich Ares nannte, wie der Gott des Krieges. Er saß in Nikos' Küche, aß das Brot, das Kyria Despina ihm hinstellte, und sagte: «Ihr habt Ohren in jedem Hafen. Wir brauchen Augen. Wann die Züge fahren. Welche Schiffe in Piräus liegen. Wo die Deutschen ihre Munition lagern.»
+
+«Das ist nicht, was wir tun», sagte Joaquim.
+
+«Dann ist das, was ihr tut, nutzlos.»
+
+Joaquim dachte an Macrae in Kairo, an das brennende Papier, an den Satz: Koordinaten gewinnen Kriege. Er dachte an den Buchhalter vor dem Markt in Monastiraki, der an das Meer bei Faliro gedacht hatte. Er dachte an Fernando, der einen Namen weitergegeben hatte, 1928, einen einzigen, und dann waren sie gekommen.
+
+«Wenn wir Koordinaten senden», sagte er, «dann peilen sie uns. Nicht einen Knoten. Alle. Weil sie dann wissen, dass wir gefährlich sind. Jetzt sind wir für sie ein Ärgernis. Ein paar Verrückte, die Gedichte senden und Namen von Toten. Sie suchen uns, aber nicht mit aller Kraft. Wenn wir Koordinaten senden, kommen sie mit aller Kraft. Und dann gibt es kein Netz mehr, das irgendwem irgendetwas sagt.»
+
+Ares sah ihn lange an. «Du bist ein Feigling, Portugiese.»
+
+«Ja», sagte Joaquim. «Ich war achtzehn Monate im Gefängnis. Ich weiß, wovor ich Angst habe.»
+
+Ares ging. Aber zwei Wochen später kam eine Frau aus derselben Gegend, eine Lehrerin aus Karpenisi, und sie fragte nicht nach Koordinaten. Sie fragte, ob man über das Netz nach Namen suchen könne. Nach Kindern, die bei den Vergeltungsaktionen der Deutschen aus den verbrannten Dörfern geflohen waren, und nach ihren Eltern.
+
+«Das können wir», sagte Serafina, bevor Joaquim antworten konnte.
+
+Von da an hatte das Netz eine neue Aufgabe. Jede Nacht, in den drei Minuten, die sie wagten, sendeten sie Namen. Nicht mehr nur von Toten. Von Gesuchten. *Eleni, sieben Jahre, aus Distomo, sucht ihre Mutter.* Und manchmal, nicht oft, aber manchmal, kam nach Tagen oder Wochen eine Antwort aus einem anderen Knoten: *Mutter lebt. In Livadia. Bei der Schwester.*
+
+Joaquim führte darüber Buch, in seiner engen Coimbra-Schrift, getarnt als Frachtbuch. *Ladung zugestellt.* Bis zum Sommer 1944 waren es hundertsechsundvierzig.
+
+Er hatte, dachte er manchmal nachts, nie etwas Wichtigeres getan.
+
+---
+
+Im Juni 1944 kam über die Kairoer Frequenz, die Macrae ihm gegeben hatte, die Nachricht von der Landung in der Normandie. Joaquim nahm sie um zwei Uhr nachts auf, mit Kopfhörern, im Dunkeln, und er musste sie zweimal entschlüsseln, weil er beim ersten Mal nicht glaubte, was er las.
+
+Er weckte Serafina nicht. Er saß bis zum Morgen am Fenster und sah zu, wie das Licht über den Hymettos kam, und dachte an den Satz, den Anna 1935 aus Berlin gesendet hatte, als niemand an ein Ende glaubte: Ich sehe das Licht am Horizont.
+
+Am Morgen sagte er es ihr. Sie hörte es schon, bevor er es aussprach.
+
+«Es fängt an», sagte sie.
+
+«Es fängt an aufzuhören», sagte er.
+
+---
+
+## IV. Serafina – Athen, August bis Oktober 1944
+
+Im August kam ein Brief von Lucien, über Zé, über Lissabon, über den Kaufmann in Piräus, und er war nur vier Zeilen lang.
+
+*Marseille ist frei. Seit dem 28. Ich habe es vom Hügel der Madonna aus gesehen, wie damals die Sprengung, nur umgekehrt. Haddad hat die Streichhölzer nie gebraucht. Das Archiv ist ganz. – L.*
+
+Und darunter, in einer anderen Tinte, offenbar später dazugeschrieben:
+
+*Ich habe die Boote gezählt. Es sind wieder elf.*
+
+Serafina las ihn auf der Dachterrasse, unter der Wäscheleine, und sie las ihn so oft, dass das Papier an den Falzen weich wurde. Sie hatte den grünen Schal um die Schultern, obwohl es August war und heiß, weil sie wollte, dass Lucien ihn sah, wenn er durch das Papier hindurch nach ihr suchte.
+
+Elf Boote. Wie beim Großvater, als er elf Tage lang gezählt hatte, bis alle Fischer zurück waren.
+
+Solange einer zählt, ist niemand verloren.
+
+---
+
+Am 12. Oktober 1944 hörte Serafina die Stadt zum zweiten Mal den Atem anhalten.
+
+Diesmal war es nicht das Brummen von Motoren aus dem Norden. Es war das Brummen von Motoren nach Norden. Die Lastwagen fuhren die Straße nach Kifissia hinauf, die Kolonnen, die seit Tagen durch die Stadt zogen, Infanterie, Artillerie, Feldküchen, Sanitätswagen, und in den letzten Wagen saßen Soldaten, die sehr jung aussahen und sehr müde und die nicht mehr sangen.
+
+Sie stand am Fenster der Dachwohnung, wie am 27. April 1941, und Nikos stand neben ihr, im selben Anzug, nur dass er jetzt an ihm hing wie an einem Kleiderbügel. Kyria Despina saß am Ofen. Joaquim war unten auf der Straße, irgendwo, zwischen den Menschen.
+
+Um kurz nach neun sahen sie den Fels.
+
+Die Fahne war fort. Nicht heruntergerissen, nicht von zwei Studenten in der Nacht. Einfach eingeholt, von den Männern, die sie gehisst hatten, und mitgenommen, in einen der Lastwagen nach Norden, wie man einen Koffer mitnimmt, den man nie ausgepackt hat.
+
+Eine Stunde später stieg eine andere Fahne auf. Blau und weiß.
+
+Und dann hörte Serafina etwas, das sie in ihrem Leben noch nie gehört hatte, nicht in Lissabon, nicht in Marseille, nicht in den Pyrenäen, nicht in all den Nächten mit Kopfhörern: Sie hörte eine ganze Stadt auf einmal. Nicht die Geschichten. Nicht die Farben. Den Ton darunter. Eine Million Menschen, die gleichzeitig ausatmeten.
+
+Die Glocken der Metropolis begannen zu läuten. Dann die von Agia Irini. Dann alle. Die Menschen kamen aus den Häusern, aus den Kellern, aus den Höfen, dünn und grau und mit Gesichtern, die vergessen hatten, wie man lacht, und es wieder lernten, auf der Straße, vor allen anderen. Sie sangen. Sie schwenkten blau-weiße Tücher, Bettlaken, Hemden. Ein Mann stieg auf einen Laternenpfahl in der Ermou-Straße und rief etwas, das niemand verstand, und alle jubelten.
+
+Nikos weinte. Diesmal war es Weinen. Er hielt sich am Fensterrahmen fest und weinte und sprach dabei Griechisch, alte Verse, Serafina erkannte den Rhythmus. Odyssee. Dreiundzwanzigster Gesang. Wie willkommen den Schwimmenden das Land erscheint.
+
+Kyria Despina stand vom Ofen auf, zum ersten Mal ohne Stock, ging zum Fenster und sah hinaus.
+
+«Sie gehen», sagte sie. «Vier Jahre, und dann gehen sie einfach.»
+
+«Dreieinhalb», sagte Nikos durch die Tränen. «Ich habe gezählt.»
+
+---
+
+In der Nacht saß Serafina allein am Sender.
+
+Joaquim war noch unten in der Stadt, bei den Menschen, und Nikos schlief zum ersten Mal seit Jahren durch. Sie hatte die lose Wandverkleidung abgenommen und nicht wieder angebracht. Es gab keinen Grund mehr, den Sender zu verstecken. Er stand da, mitten im Zimmer, ein Kasten aus Holz und Röhren und Kupferdraht, mit Enzos Brille obendrauf und Antónios Messingtaste daneben, und sah sehr klein aus. Er sah aus wie das, was er war: ein Radio.
+
+Sie zog die Taschenuhr auf. Siebzehn Mal. Ein achtzehntes Mal für Joaquim.
+
+Dann schaltete sie ein. Nicht die Kairoer Frequenz, nicht eine der achtzehn neuen. Sie drehte den Abstimmknopf zurück, ganz zurück, bis zu der ersten Frequenz, die sie je gekannt hatte. Sieben Komma dreiundzwanzig. Die Zahl auf dem Zettel des Vaters, den sie in der Uhr trug, seit sie sechzehn war. *7,23 – Mitternacht – Joaquim.*
+
+Es war die Frequenz, auf der sie in der Mühle bei Benfica zum ersten Mal gesendet hatten. Niemand benutzte sie mehr. Sie war zu bekannt, zu alt, zu gefährlich. Es war die letzte Frequenz, die irgendjemand im Netz noch eingestellt hätte.
+
+Sie stellte sie trotzdem ein. Und um Mitternacht, nach Lissaboner Zeit, sprach sie ins Mikrofon. Nicht gemorst. Mit ihrer eigenen Stimme, auf Portugiesisch, zum ersten Mal seit acht Jahren.
+
+«Aqui fala ninguém», sagte sie. Hier spricht niemand. «Wer zuhört, ist nicht allein. Athen ist frei. Rua da Prata, hörst du mich? Mãe, hörst du mich? Ich habe die Uhr jeden Abend aufgezogen. Siebzehn Mal. Pai …»
+
+Sie brach ab. Sie wusste nicht, wie der Satz weitergehen sollte.
+
+Sie ließ den Sender laufen und wartete. Eine Minute. Fünf. Zehn. Das Rauschen war das Rauschen, das sie seit zehn Jahren kannte, ein Ozean ohne Ufer.
+
+Nach siebzehn Minuten, genau siebzehn, sie sah auf die Uhr, kam eine Antwort.
+
+Sie war schwach, weit entfernt, und sie hatte keine Farbe. Oder eine, die zwischen Grau und Gold lag, wie Messing, das lange nicht poliert worden war. Dieselbe Stimme wie in der Neujahrsnacht 1942. Zögernd, mit langen Pausen zwischen den Zeichen, wie jemand, der es vor sehr langer Zeit gelernt und lange nicht mehr getan hatte.
+
+O. U. V. I.
+
+Serafina legte die Hand auf die Taste. Sie gab nicht «Wer?». Sie gab nicht ihren Namen. Sie hatte zwei Jahre Zeit gehabt, darüber nachzudenken, was sie geben würde, wenn die Stimme wiederkam, und sie hatte es nicht gewusst, bis jetzt.
+
+Sie gab: TAMBÉM EU. Ich auch.
+
+Das Rauschen. Dann, nach einer langen Pause, so lang, dass sie dachte, die Stimme sei fort, kamen zwei weitere Zeichen. Langsam, mühsam, mit einer Hand, die zitterte, das hörte sie, selbst über tausende Kilometer.
+
+Ein Strich. Dann sieben Punkte, oder vielleicht mehr, sie konnte sie nicht zählen, weil sie verwischten.
+
+Dann nichts mehr.
+
+Serafina saß lange vor dem Sender. Sie wusste nicht, was die Zeichen bedeuteten. Ein T, vielleicht. Und dann etwas, das kein Buchstabe war. Oder ein Buchstabe, den eine zitternde Hand nicht mehr zustande brachte.
+
+Sie schrieb es auf einen Zettel, einen Strich und so viele Punkte, wie sie gehört zu haben glaubte, und steckte ihn in die Uhr, zu den anderen Zetteln, zu OUVI, zu 7,23, zu Annas Licht am Horizont.
+
+Als Joaquim im Morgengrauen nach Hause kam, saß sie immer noch da. Er sah den Sender, die Frequenzanzeige, die alte Zahl. Er sagte nichts. Er setzte sich neben sie, nahm ihre Hand und hielt sie.
+
+«Ich weiß nicht, ob er es war», sagte sie schließlich.
+
+«Nein», sagte Joaquim.
+
+«Ich werde es vielleicht nie wissen.»
+
+«Vielleicht nicht.»
+
+Sie sah auf die Uhr. Sie ging vier Sekunden vor, wie immer.
+
+«Er hat gesagt, eine Uhr misst nicht die Zeit», sagte sie. «Sie misst, wie lange man auf etwas wartet.»
+
+«Und?», fragte Joaquim. «Wie lange wartest du noch?»
+
+Serafina dachte nach. Draußen läuteten die Glocken immer noch, oder schon wieder. Die Stadt war wach. Auf dem Fels stand eine blau-weiße Fahne im ersten Licht.
+
+«So lange, wie ich die Uhr aufziehe», sagte sie.
+
+Und sie wusste, als sie es sagte, dass das kein Kummer war. Es war ein Versprechen.
+
+---
+
 # Kapitel 20: Das Herz des Netzes
 
 Die folgenden Jahre veränderten Serafina und Joaquim mehr, als sie erwartet hatten. Sie wurden zu Zuschauern geworden, zu Archivaren, zu Ahnen. Das Netzwerk, das sie aufgebaut hatten, hatte jetzt sein Eigenleben entwickelt. Es war kein Werkzeug mehr, sondern ein Wesen.
