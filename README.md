@@ -14,21 +14,15 @@
 
 📻 ✨ 🌊 ⭐ 📖 ⭐ 🌊 ✨ 📻
 
+**[📄 Leseprobe lesen (PDF)](Leseprobe-Das-Maedchen-das-den-Sternenhoerer-spielte.pdf)** · **[📘 Ganzes Buch lesen](Das-Maedchen-das-den-Sternenhoerer-spielte_final.md)**
+
 </div>
 
 ---
 
 > 📏 **Umfang:** 20 Kapitel · 90.693 Wörter · ca. **302 Seiten** (bei ca. 300 Wörtern pro Seite; bei 250 Wörtern pro Seite ca. 363 Seiten). Ziel: ca. 400 Seiten. Details in der [Kapiteltabelle](#-kapitel). Stand: 26.12.2026.
 
-## 📖 Über das Buch
-
-Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt eine besondere Gabe in sich: Sie kann Geschichten *senden*. Während Europa in Krieg und Isolation versinkt, baut sie gemeinsam mit anderen jungen Menschen ein unsichtbares Netzwerk aus Stimmen auf, das über Grenzen und Kontinente hinweg verbindet: von **Lissabon** über **Spanien** und **Griechenland** bis nach **Ägypten**.
-
-> 🌠 *Jede Stimme findet ihren Platz, jede Geschichte ihren Weg.*
-
-**Themen:** Geschichten als Widerstand · Verbindung über Grenzen hinweg · Erinnern und Weitergeben
-
-### 📘 Klappentext
+## 📘 Klappentext
 
 > **Lissabon, 1934.** In der Nacht, in der die politische Polizei ihren Vater aus der Uhrmacherwerkstatt in der Rua da Prata holt, bleibt der sechzehnjährigen Serafina Varela nur ein Zettel in der Taschenuhr ihres Großvaters: *7,23 – Mitternacht – Joaquim.*
 >
@@ -39,6 +33,20 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 > Elf Jahre lang sendet Serafina gegen das Schweigen an: die Namen der Toten, die Suche nach verlorenen Kindern, die Wahrheit, die niemand hören soll. Und jede Nacht zieht sie die Uhr ihres Großvaters auf, siebzehn Mal, während sie auf ein Zeichen ihres Vaters wartet.
 >
 > **Ein großer historischer Roman über Mut, Erinnerung und die Kraft des Zuhörens – und darüber, dass eine Stimme genügt, damit niemand verloren ist.**
+
+## 📄 Leseprobe
+
+Fünf Seiten aus Kapitel 1: Serafina entdeckt das geheime Radio ihres Vaters, erlebt seine Verhaftung durch den Mann mit der goldenen Brille und findet in der Taschenuhr einen Zettel mit einer Zahl, einer Uhrzeit und einem Namen.
+
+👉 **[Leseprobe als PDF öffnen](Leseprobe-Das-Maedchen-das-den-Sternenhoerer-spielte.pdf)** (A4, 5 Seiten)
+
+## 📖 Über das Buch
+
+Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt eine besondere Gabe in sich: Sie kann Geschichten *senden*. Während Europa in Krieg und Isolation versinkt, baut sie gemeinsam mit anderen jungen Menschen ein unsichtbares Netzwerk aus Stimmen auf, das über Grenzen und Kontinente hinweg verbindet: von **Lissabon** über **Spanien** und **Griechenland** bis nach **Ägypten**.
+
+> 🌠 *Jede Stimme findet ihren Platz, jede Geschichte ihren Weg.*
+
+**Themen:** Geschichten als Widerstand · Verbindung über Grenzen hinweg · Erinnern und Weitergeben
 
 ## 🎭 Figuren
 
