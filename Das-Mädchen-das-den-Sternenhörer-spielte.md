@@ -3071,6 +3071,362 @@ Solange einer zählt, ist niemand verloren.
 
 ---
 
+# Kapitel 10: Die Grenze bei Badajoz
+
+Lissabon feierte.
+
+In den letzten Julitagen des Jahres 1936 hingen an den Balkonen der Avenida da Liberdade Fahnen, die Serafina noch nie gesehen hatte. Rot und Gelb, die Farben der spanischen Monarchie, die es seit fünf Jahren nicht mehr gab. In den Kaffeehäusern am Rossio standen Männer in hellen Anzügen um die Radios und hörten den Sender des Radio Clube Português, der jetzt jeden Abend die Siegesmeldungen der spanischen Generäle verlas, mit einer Stimme, die vor Begeisterung zitterte. Sevilla gefallen. Cádiz gefallen. Die Armee aus Afrika marschiert nach Norden. Der Kommunismus wird zurückgeschlagen. Die Zivilisation wird gerettet.
+
+Die Zeitungen druckten Fotos von Soldaten mit Rosenkränzen um den Hals. Die Priester in der Sé predigten von einem Kreuzzug. Und in den Gassen der Baixa standen kleine Gruppen von Menschen zusammen, die nicht feierten, sondern schwiegen, und die schnell auseinandergingen, sobald ein Polizist um die Ecke bog.
+
+Serafina hörte sie alle.
+
+Sie hörte die Begeisterung der Männer im Kaffeehaus, und sie hörte, dass darunter etwas anderes lag. Angst. Die Angst von Menschen, die wussten, dass es in Spanien genauso viele Arbeiter gab wie in Portugal, und Bauern, die kein Land besaßen, und Bergleute, die in den Stollen husteten, und dass es auch in Portugal jemand wagen könnte, sich zu erheben, wenn die in Spanien gewannen. Sie hörte die Angst der Schweigenden in den Gassen, die eine andere Angst war, älter und müder. Und sie hörte, darunter, wie das Grundrauschen unter allen Frequenzen, das Geräusch, das sie seit dem 18. Juli jede Nacht in den Kopfhörern der Mühle hörte.
+
+Das Geräusch eines Landes, das schrie.
+
+---
+
+Der Mann mit der goldenen Brille kam am letzten Julitag in den Laden.
+
+Serafina hatte ihn seit dem Tag vor dem Polizeigebäude im Chiado nicht mehr gesehen, vor fast zwei Jahren. Er sah genauso aus wie damals. Der gleiche Gabardinemantel, obwohl es draußen so heiß war, dass die Luft über dem Pflaster flimmerte. Der gleiche graue Hut. Der gleiche sorgfältig gestutzte Schnurrbart.
+
+Er nahm den Hut ab, als er eintrat.
+
+«Fräulein Serafina.» Er nickte ihr zu, dann ihrer Mutter, die hinter dem Ladentisch stand und eine Wanduhr aufzog. «Dona Maria.»
+
+Keine von beiden antwortete.
+
+Er ließ den Blick über die Uhren an den Wänden gleiten, langsam, eine nach der anderen. Bei der Standuhr aus Porto blieb er stehen.
+
+«Ein schönes Stück», sagte er. «Wirklich. Ich habe es schon damals bewundert.» Er trat näher und legte die Hand an das Kastanienholz, genau an die Stelle, an der Serafina an jenem Dezemberabend gekniet und die Traube gefunden hatte, die sich bewegen ließ. «Sie geht sehr langsam, nicht wahr? Aber sie geht nie nach.»
+
+Serafina spürte, wie das Blut aus ihrem Gesicht wich.
+
+Der Mann drehte sich zu ihr um. Er lächelte.
+
+«Sie wissen, was in Spanien geschieht, Fräulein. Jeder weiß es. Eine Zeit der Entscheidung. Eine Zeit, in der jeder zeigen muss, auf welcher Seite er steht.» Er setzte den Hut wieder auf. «Unser Land hat sich entschieden. Wir stehen an der Seite der Ordnung. Der Kirche. Der Zivilisation.» Er zog seine Handschuhe an, einen Finger nach dem anderen, sorgfältig, als hätte er alle Zeit der Welt. «In solchen Zeiten wird man großzügig sein mit denen, die sich für die richtige Seite entscheiden. Und weniger großzügig mit denen, die... nun. Die mit Spanien sprechen. Mit dem falschen Spanien.»
+
+Er ging zur Tür. Dort blieb er stehen, wie er es immer tat.
+
+«Ihr Vater ist übrigens nicht mehr im Aljube», sagte er beiläufig, als spräche er über das Wetter. «Man hat ihn verlegt. Ich darf nicht sagen, wohin.» Er öffnete die Tür, und die Hitze schlug herein. «Aber er hat nach Ihnen gefragt. Nach Ihnen beiden. Ich dachte, das würde Sie freuen.»
+
+Dann war er fort.
+
+Ihre Mutter stand regungslos hinter dem Ladentisch. Die Wanduhr in ihren Händen hatte aufgehört zu ticken. Sie hatte die Feder überdreht.
+
+---
+
+«Er weiß es», sagte Joaquim in dieser Nacht in der Mühle. Er war blass, und seine Hände zitterten, während er den Sender vorheizte. «Er weiß es, Serafina. Er weiß von der Standuhr. Er weiß, dass du es bist.»
+
+«Wenn er es wüsste, hätte er mich geholt.»
+
+«Er will nicht dich. Er will das Netz.» Joaquim drehte an einer der Spulen, zu schnell, und das Pfeifen im Kopfhörer wurde schrill. «Er wartet, bis du ihn zu uns führst. Zu mir. Zur Mühle. Zu Vitorino. Zu der Wirtin in São Domingos. Zu allen.» Er hielt inne. «Und dann, wenn er alle hat, holt er dich auch.»
+
+«Und mein Vater?»
+
+Joaquim antwortete nicht.
+
+«Er hat gesagt, er hat nach uns gefragt», sagte Serafina leise.
+
+«Er hat gelogen.»
+
+«Vielleicht.» Sie sah auf die Taschenuhr ihres Großvaters. «Vielleicht auch nicht. Das ist das Schlimme daran. Dass ich es nicht weiß.»
+
+Joaquim legte die Hand auf ihre. Es war das erste Mal, dass er sie berührte, außer um ihr ein Werkzeug zu reichen.
+
+«Wir müssen aufhören», sagte er. «Für eine Weile. Bis es ruhiger wird.»
+
+Serafina sah ihn an. Und dann sah sie auf den Empfänger, auf dem in diesem Moment, auf der Frequenz der Häuser, eine neue Stimme auftauchte.
+
+Es war eine Männerstimme. Spanisch. Atemlos. Durch eine Wand aus Rauschen.
+
+*Aquí Badajoz. Aquí Badajoz. ¿Nos oye alguien?*
+
+Hier Badajoz. Hört uns jemand?
+
+---
+
+Badajoz lag keine sechs Kilometer von der portugiesischen Grenze entfernt, auf einem Hügel über dem Fluss Guadiana, eine alte Festungsstadt mit Mauern aus dem Mittelalter und einer Kathedrale, die aussah wie eine Burg. Es war die letzte große Stadt der Republik im Westen Spaniens, und die Armee aus Afrika marschierte darauf zu, von Süden, von Sevilla her, Dorf für Dorf, und hinter ihr, das erzählten die Flüchtlinge, die sich über die Grenze retteten, blieben keine Dörfer zurück.
+
+Der Funker in Badajoz hieß Ramón. Er war Telegrafist bei der Post, und er sendete aus dem Keller des Telegrafenamts, mit einem Gerät, das er, wie er sagte, *der Republik geliehen* hatte. Er sendete jede Nacht. Erst Hilferufe, dann Berichte, dann, als die Belagerung begann, nur noch Namen. Die Namen der Verteidiger. Die Namen der Toten.
+
+Serafina und Joaquim hörten ihn jede Nacht. Sie schrieben mit, was er sagte, und gaben es weiter. Nach Marseille, an Lucien, der es an die Zeitungen weitergab, an *Le Populaire* und *L'Humanité* und *Le Petit Marseillais*. Nach Berlin, an Anna, die es in ihre Mappen legte und weitermorste, nach Prag, nach London.
+
+Am 14. August, kurz nach Mitternacht, kam Ramóns letzte Nachricht.
+
+*Die Mauern sind gefallen. Sie sind in der Stadt. Sie treiben die Leute zusammen. In die Stierkampfarena.*
+
+Pause. Rauschen.
+
+*Wenn ihr das hört, erzählt es weiter. Erzählt es, damit es nicht verschwindet.*
+
+Dann nichts mehr.
+
+---
+
+Serafina ging am nächsten Morgen nicht in den Laden. Sie ging in die Küche, wo ihre Mutter am Tisch saß und Feigen schälte, wie jedes Jahr am Fest Mariä Himmelfahrt, und setzte sich ihr gegenüber.
+
+«Ich muss an die Grenze», sagte sie.
+
+Ihre Mutter hörte auf zu schälen.
+
+«Nach Elvas», sagte Serafina. «Oder nach Campo Maior. Die Flüchtlinge kommen über den Fluss. Tausende. Sie erzählen, was in Badajoz geschieht. Aber niemand hört ihnen zu. Die Zeitungen hier drucken nichts davon. Das Radio sagt nichts davon. Und die Polizei an der Grenze...» Sie brach ab. «Man sagt, sie schicken sie zurück.»
+
+«Zurück wohin?»
+
+Serafina antwortete nicht. Sie musste nicht.
+
+Ihre Mutter legte das Messer hin. Sie sah auf die halb geschälte Feige in ihrer Hand, auf das rote, feuchte Fruchtfleisch, und sagte lange nichts.
+
+«Und was willst du dort tun?», fragte sie schließlich.
+
+«Zuhören», sagte Serafina. «Und weitererzählen.»
+
+Ihre Mutter sah auf. In ihren Augen lag keine Angst. Nicht mehr. Nur eine tiefe, unendliche Müdigkeit.
+
+«Vor einem Jahr», sagte sie, «hast du mir an diesem Tisch versprochen, nur zuzuhören. Und jetzt sagst du mir, du willst an die Grenze eines Landes im Krieg fahren, um zuzuhören.» Sie lachte, ein kurzes, brüchiges Lachen, das wie Dona Rosas klang. «Du hast dein Versprechen gehalten, Sera. Auf deine Weise. Wie dein Vater.»
+
+Sie stand auf, ging zum Schrank und holte die Blechdose herunter, in der sie das Haushaltsgeld aufbewahrte. Sie öffnete sie und nahm alles heraus, was darin war, und legte es vor Serafina auf den Tisch.
+
+«Für den Zug», sagte sie. «Und komm zurück.»
+
+---
+
+Elvas war eine Festungsstadt wie Badajoz, nur kleiner, auf einem Hügel über der Ebene des Alentejo, mit sternförmigen Mauern und einem Aquädukt, dessen Bögen sich über die Felder zogen wie das Rückgrat eines riesigen, versteinerten Tieres. Von den Mauern aus konnte man bei klarem Wetter Badajoz sehen. Die Kathedrale. Die alten Mauern. Und am Nachmittag des 15. August, als Serafina und Joaquim mit dem Zug aus Lissabon ankamen, eine Rauchsäule, die über der Stadt hing wie ein schwarzer Finger.
+
+Die Flüchtlinge waren überall.
+
+Sie lagerten auf den Feldern vor der Stadt, an den Ufern des Caia, des kleinen Flusses, der hier die Grenze bildete, unter den Bögen des Aquädukts, in den Olivenhainen. Frauen mit Kindern auf dem Arm. Alte Männer, die sich auf Stöcke stützten. Junge Männer, die noch die blauen Overalls der Milizen trugen, die sie in Badajoz verteidigt hatten, und die sich die Abzeichen von den Ärmeln gerissen hatten. Sie saßen im Staub, in der Hitze, ohne Wasser, ohne Essen, und warteten.
+
+Worauf, wusste niemand.
+
+Die portugiesische Grenzpolizei patrouillierte zwischen ihnen. Manchmal holten die Polizisten jemanden aus der Menge heraus, einen jungen Mann, einen Mann mittleren Alters, und führten ihn zu einem Lastwagen, der am Straßenrand stand. Der Lastwagen fuhr in Richtung Grenze. Er kam leer zurück.
+
+Serafina stand am Rand eines Olivenhains und sah es. Joaquim stand neben ihr. Er hatte die Hände zu Fäusten geballt, und die Narbe an seinem Handgelenk leuchtete weiß in der Sonne.
+
+«Sie schicken sie zurück», flüsterte er. «Sie schicken sie wirklich zurück.»
+
+Serafina antwortete nicht. Sie ging in den Olivenhain hinein, zwischen die Menschen, und setzte sich in den Staub.
+
+---
+
+Sie blieben fünf Tage in Elvas.
+
+Sie wohnten in einem Zimmer über einer Taverne in der Unterstadt, das Joaquim von einem Mann gemietet hatte, den Senhor Vitorino kannte. Tagsüber ging Serafina zu den Flüchtlingen. Sie brachte Wasser in einem Krug und Brot, so viel sie tragen konnte, und setzte sich zu ihnen. Und sie hörte zu.
+
+Sie musste nicht fragen. Die Menschen erzählten. Sie erzählten, weil niemand sonst ihnen zuhörte, und weil das Mädchen mit dem grünen Schal so zuhörte, als wäre jedes Wort wichtig.
+
+Eine Frau aus dem Viertel San Roque erzählte von ihrem Mann, einem Schmied, der in der Nacht vor dem Fall der Stadt nach Hause gekommen war, sein Gewehr in den Brunnen geworfen und gesagt hatte: Es ist vorbei. Man hatte ihn am Morgen trotzdem geholt. Weil seine Hände schwarz waren. Weil man an den Händen eines Schmieds nicht sehen konnte, ob das Schwarze Ruß war oder Pulver.
+
+Ein alter Mann erzählte von der Arena. Er war nicht drinnen gewesen. Er hatte draußen gestanden, vor den Mauern, mit Hunderten anderen, und gehört. Die ganze Nacht. Er sagte nicht, was er gehört hatte. Er sagte nur: Die ganze Nacht. Und dann wiederholte er es, immer wieder, bis seine Tochter ihn wegführte.
+
+Ein Junge von vielleicht zehn Jahren, der Manolo hieß, saß allein unter einem Olivenbaum und sprach mit niemandem. Serafina setzte sich neben ihn und sagte nichts. Sie saß einfach da. Eine Stunde lang. Zwei. Dann, als die Sonne schon tief stand, sagte der Junge, ohne sie anzusehen, dass sein Vater Lehrer gewesen sei. In der Schule an der Plaza de San Juan. Dass er den Kindern das Lesen beigebracht habe. Dass man ihn deshalb geholt habe, weil er den Kindern Bücher gegeben habe, in denen stand, dass alle Menschen gleich seien.
+
+«Er hat gesagt, wenn man etwas aufschreibt, kann man es nicht mehr töten», sagte Manolo. «Stimmt das?»
+
+Serafina sah ihn an. Sie dachte an Annas Mappen. An Joaquims Papierreste im Mahlstein. An das Siegel der jüdischen Gemeinde von Erfurt, von dem Anna ihnen einmal erzählt hatte.
+
+«Ja», sagte sie. «Das stimmt.»
+
+«Dann schreib es auf», sagte Manolo. «Seinen Namen. Damit sie ihn nicht töten können.»
+
+Serafina schrieb ihn auf. Auf die Rückseite ihres Zugbillets. *Francisco Rubio Méndez, Lehrer, Plaza de San Juan, Badajoz.*
+
+Manolo sah zu, wie sie schrieb. Dann nickte er, legte sich unter den Olivenbaum und schlief ein, zum ersten Mal, wie seine Tante Serafina später erzählte, seit drei Tagen.
+
+---
+
+Nachts sendeten sie.
+
+Joaquim hatte einen kleinen, tragbaren Sender mitgebracht, kaum größer als ein Koffer, den er in den Wochen nach dem 18. Juli gebaut hatte, für genau diesen Fall. Er hatte ihn in einen alten Lederkoffer eingebaut, zwischen Wäsche und Büchern, sodass er bei einer Kontrolle aussah wie das Gepäck eines Studenten. Die Antenne war eine Rolle Draht, die man in einem Baum aufhängen konnte. Der Strom kam aus einem Akkumulator, den Senhor Vitorino ihnen mitgegeben hatte.
+
+Sie sendeten aus einem verlassenen Gehöft zwischen Elvas und Campo Maior, einem Haufen eingestürzter Mauern zwischen Korkeichen, in dem nur noch die Ziegen eines Hirten Schutz suchten. Sie sendeten nie länger als vier Minuten. Sie sendeten nie zweimal vom selben Ort.
+
+Serafina erzählte. Von der Frau des Schmieds. Von dem alten Mann, der die ganze Nacht gehört hatte. Von Manolo und seinem Vater, dem Lehrer. Sie nannte die Namen, alle, die sie aufgeschrieben hatte, auf Zugbillets und Zeitungsrändern und der Innenseite ihres Schals. Sie erzählte nicht schön. Sie erzählte nicht wie eine Dichterin. Sie erzählte so, wie Ramón in Badajoz gesendet hatte, in den letzten Tagen. Kurz. Klar. Damit es nicht verschwindet.
+
+Und Lucien in Marseille hörte zu. Er schrieb mit, übersetzte, gab weiter. Am dritten Tag morste er zurück, dass ein Journalist aus Paris die Namen gedruckt habe. Am vierten Tag, dass ein Reporter einer portugiesischen Zeitung selbst in Badajoz gewesen sei und berichte. Am fünften Tag, dass in Marseille an den Kais Männer stünden, die Geld sammelten für die Flüchtlinge an der portugiesischen Grenze.
+
+Anna in Berlin legte jeden Namen in eine Mappe.
+
+*Laufende Nummer 211*, morste sie in der vierten Nacht. *Francisco Rubio Méndez. Lehrer. Badajoz. Er ist da.*
+
+---
+
+Am fünften Abend kam die Nachricht aus Benfica.
+
+Sie kam nicht über Funk. Sie kam in einem Telegramm, das ein Junge in einer blauen Uniform an die Tür der Taverne in Elvas brachte, adressiert an *Senhor J. Lobo, z. Hd. Taverne Pires, Elvas*. Es war von Senhor Vitorino unterschrieben. Es enthielt nur einen einzigen Satz.
+
+*Die alte Dame bittet mitzuteilen dass die Mühle stehen geblieben ist.*
+
+Joaquim las es dreimal. Dann setzte er sich auf das Bett, sehr langsam, als hätten ihn die Beine im Stich gelassen.
+
+«Sie haben sie gefunden», sagte er.
+
+Serafina nahm ihm das Telegramm aus der Hand.
+
+«Vielleicht nur den Sender in Carnide», sagte sie. «Vielleicht...»
+
+«Nein.» Er schüttelte den Kopf. «*Die Mühle ist stehen geblieben*. Das war unser Zeichen. Für den Fall, dass sie kommen. Dona Rosa kennt es.» Er vergrub das Gesicht in den Händen. «Und wenn Vitorino das Telegramm geschickt hat, dann hat er es geschickt, bevor sie ihn geholt haben. Oder sie haben ihn gezwungen, es zu schicken, damit wir zurückkommen.»
+
+Serafina stand regungslos. Durch das offene Fenster hörte sie die Stimmen aus der Taverne unten, das Klappern von Tellern, das Lachen eines Betrunkenen. Und darunter, weit draußen vor der Stadt, das leise, unaufhörliche Murmeln der Flüchtlinge in den Olivenhainen.
+
+«Wir können nicht zurück», sagte Joaquim. «Nicht nach Lissabon. Nicht jetzt. Sie warten auf uns.»
+
+«Meine Mutter ist in Lissabon.»
+
+«Ich weiß.»
+
+«Ich habe ihr versprochen, zurückzukommen.»
+
+Joaquim hob den Kopf. Er sah sie an, und in seinem Gesicht lag etwas, das sie noch nie darin gesehen hatte. Nicht Angst. Etwas Schlimmeres. Hilflosigkeit.
+
+«Ich weiß», sagte er wieder.
+
+---
+
+Sie fuhr trotzdem.
+
+Nicht mit dem Zug. Mit einem Lastwagen voller Korkrinde, dessen Fahrer, ein schweigsamer Mann aus Estremoz, sie für die Hälfte des Geldes ihrer Mutter mitnahm und keine Fragen stellte. Joaquim blieb in Elvas, bei dem Koffer, bei dem Sender. Sie hatten zwei Tage lang darüber gestritten, und am Ende hatte er nachgegeben, nicht weil sie ihn überzeugt hatte, sondern weil er verstand, dass sie ohne ihn gehen würde.
+
+«Ein Tag», hatte er gesagt. «Nicht länger. Und du gehst nicht in die Rua da Prata. Unter keinen Umständen.»
+
+«Ich weiß.»
+
+Sie ging nicht in die Rua da Prata. Sie ging in die Ginjinha in São Domingos, am Abend, als die Marktfrauen vom Rossio ihr Glas tranken und die Gasse voller Menschen war. Die Wirtin sah sie, als sie hereinkam, und ihr Gesicht wurde grau. Sie sagte nichts. Sie nickte nur zu einer kleinen Tür hinter dem Tresen, die Serafina noch nie bemerkt hatte.
+
+Dahinter lag ein winziger Raum, kaum größer als ein Schrank, voller Fässer und Flaschen und dem süßen, schweren Geruch von Kirschen und Branntwein. Und auf einem der Fässer, im Licht einer einzigen Kerze, saß ihre Mutter.
+
+Sie trug das dunkelblaue Kleid. Das Kleid, in dem man zu Beerdigungen ging, und zu Gericht, und zu allen Gelegenheiten, bei denen man zeigen musste, dass man sich nicht beugen ließ.
+
+Serafina blieb in der Tür stehen.
+
+«Woher wusstest du...?»
+
+«Die Wirtin hat es mir gesagt», sagte ihre Mutter. «Gestern. Dass die Mühle stehen geblieben ist. Dass du vielleicht kommst. Dass ich hier warten soll.» Sie stand auf. «Ich habe gestern gewartet. Und heute.»
+
+Sie kam auf Serafina zu und nahm ihr Gesicht in die Hände, so wie ihr Vater es getan hatte, in jener Nacht im Oktober.
+
+«Sie waren im Laden», sagte sie leise. «Vorgestern. Der Mann mit der Brille und vier andere. Sie haben die Standuhr auseinandergenommen. Das ganze Gehäuse. Den Sockel. Sie haben nichts gefunden, weil nichts mehr drin war. Dann haben sie mich gefragt, wo du bist.»
+
+«Was hast du gesagt?»
+
+«Dass du bei deiner Tante in Évora bist. Weil es in Lissabon zu heiß ist.» Sie lächelte, ein kleines, bitteres Lächeln. «Er hat mir nicht geglaubt. Er hat gesagt, er komme wieder.» Sie ließ Serafinas Gesicht los. «Du kannst nicht nach Hause, Sera.»
+
+«Ich weiß.»
+
+«Und du kannst nicht in Portugal bleiben.»
+
+Serafina sagte nichts.
+
+Ihre Mutter nickte langsam, als hätte sie genau diese Stille erwartet. Dann griff sie in die Tasche ihres Kleides und holte etwas heraus. Ein kleines, sorgfältig gefaltetes Bündel aus grauem Stoff.
+
+Es war der Ärmel. Der linke Ärmel des Hemdes, das im Dezember aus dem Gefängnis zurückgekommen war. Sie hatte ihn abgetrennt, vorsichtig, an der Naht, sodass der Saum mit den groben, ungleichen Stichen unversehrt geblieben war. *O. U. V. I.*
+
+«Das Hemd behalte ich», sagte ihre Mutter. «Für den Fall, dass er zurückkommt. Der Ärmel gehört dir. Für den Fall, dass du ihn findest.»
+
+Serafina nahm das Bündel. Es roch noch immer nach Stein und Feuchtigkeit und Dunkelheit. Und, ganz schwach, nach Uhrenöl.
+
+«Komm mit mir», sagte sie. «Bitte. Mãe. Komm mit.»
+
+Ihre Mutter schüttelte den Kopf.
+
+«Jemand muss die Uhren aufziehen», sagte sie. «Zweiundvierzig Stück. Jeden Abend. Wenn ich gehe, bleiben sie stehen. Und wenn dein Vater zurückkommt, an irgendeinem Tag, in irgendeinem Jahr, und die Tür aufschließt, und es ist still im Laden...» Sie brach ab. Sie holte Luft. «Dann glaubt er, wir hätten aufgehört zu zählen.»
+
+Sie nahm Serafina in die Arme. Sie hielt sie fest, so fest, dass es wehtat. Und Serafina hörte ihre Mutter. Nicht ihre Worte. Sie. Sie hörte ein Mädchen aus einem Dorf im Alentejo, das die Trauer in die Erde grub wie Saatgut. Sie hörte eine junge Frau, die einen zu großen Uhrmacher geheiratet hatte, der nachts aufstand. Sie hörte eine Mutter, die in einer Küche saß, vor einem kleinen Radio, und auf eine Stimme wartete. Und sie hörte, darunter, so tief, dass Maria Varela selbst es vielleicht nicht wusste, etwas, das größer war als die Angst. Größer als die Trauer.
+
+Stolz.
+
+«Geh», flüsterte ihre Mutter in ihr Haar. «Geh und erzähl es weiter. Und zieh die Uhr deines Großvaters jeden Abend auf. Siebzehn Mal. Dann weiß ich, dass du noch zählst.»
+
+---
+
+Die Wirtin brachte sie durch den Hinterausgang hinaus, in eine Gasse hinter der Kirche São Domingos, die Serafina nicht kannte. Dort wartete der Fahrer aus Estremoz mit seinem Lastwagen voller Korkrinde.
+
+Sie drehte sich nicht um. Sie wusste jetzt, warum man sich nicht umdrehte. Aus demselben Grund wie der Sohn der alten Frau aus der Beira, auf dem Schiff nach Brasilien. Aus demselben Grund wie ihr Vater, in der Tür des Ladens, zwischen den zweiundvierzig Uhren. Weil man sonst nicht gehen konnte.
+
+Im Morgengrauen war sie zurück in Elvas.
+
+Joaquim saß auf dem Bett in dem Zimmer über der Taverne, angezogen, den Lederkoffer neben sich, und sah aus, als hätte er die ganze Nacht nicht geschlafen. Als sie hereinkam, stand er auf. Er sagte nichts. Er sah sie nur an.
+
+«Meine Mutter bleibt», sagte Serafina. «Sie zieht die Uhren auf.»
+
+Joaquim nickte langsam.
+
+«Und Dona Rosa?», fragte sie.
+
+«Ein Junge aus Benfica war gestern hier. Vitorinos Neffe.» Joaquim setzte sich wieder. «Sie haben die Mühle durchsucht. Sie haben den Sender gefunden. Sie haben Vitorino geholt. Dona Rosa haben sie gelassen. Sie haben gesagt, sie sei eine alte, blinde Frau, die nicht wisse, was in ihrer Mühle geschehe.» Ein Schatten von einem Lächeln huschte über sein Gesicht. «Sie hat ihnen gesagt, die jungen Leute seien nur zum Klavierspielen gekommen.»
+
+Serafina lachte. Es war kein frohes Lachen. Es war das Lachen von jemandem, der sonst weinen würde.
+
+«Und noch etwas», sagte Joaquim. Er griff in seine Tasche und holte etwas heraus. Es glänzte im ersten Licht, das durch das Fenster fiel.
+
+Die Morsetaste. Antónios Taste aus Messing.
+
+«Der Junge hat sie mitgebracht», sagte Joaquim. «Dona Rosa hat sie aus der Mühle geholt, bevor die Polizei kam. In der Nacht, bevor sie kamen. Sie muss es gespürt haben. Sie hat sie in ihre Schürze gesteckt und ist den Hügel hinaufgegangen, blind, allein, und hat sie geholt.» Er legte die Taste in Serafinas Hand. Sie war kühl und schwer. «Sie hat dem Jungen gesagt: Die Mühle bleibt stehen. Aber das Mahlen nehmt ihr mit.»
+
+---
+
+Die Schmuggler kamen in der dritten Nacht.
+
+Es waren zwei Brüder aus einem Dorf an der Grenze, Contrabandistas, wie man sie in der Raia nannte, dem Landstrich zu beiden Seiten der Grenze, in dem die Menschen seit Jahrhunderten Kaffee und Tabak und Seife über den Fluss trugen, in beide Richtungen, ohne sich darum zu kümmern, welche Fahne auf welchem Ufer wehte. Sie hießen Abílio und Tomé, und sie waren alt und schweigsam und rochen nach Tabak und Schweiß, und sie verlangten den Rest des Geldes von Serafinas Mutter und Joaquims Taschenuhr mit dem gesprungenen Glas, die er aus dem Glockenturm in Carnide geholt hatte, bevor sie nach Elvas fuhren.
+
+«Wohin?», fragte Abílio, der Ältere.
+
+«Nach Spanien», sagte Joaquim. «Ins andere Spanien. Zu den Linien der Republik.»
+
+Die Brüder sahen sich an.
+
+«Das ist weit», sagte Tomé. «Hundertfünfzig Kilometer. Durch Land, das die Generäle haben. Durch Dörfer, in denen sie jeden erschießen, der fremd aussieht.»
+
+«Ich weiß.»
+
+«Und warum wollt ihr dorthin?»
+
+Joaquim sah Serafina an. Serafina sah auf den Lederkoffer. Auf den Sender zwischen der Wäsche und den Büchern. Auf die Messingtaste in ihrer Hand.
+
+«Weil dort jemand ist, der zuhören muss», sagte sie. «Und jemand, der erzählen muss. Und niemand dazwischen.»
+
+Die Brüder sahen sie lange an. Dann zuckte Abílio mit den Schultern.
+
+«Wir gehen um Mitternacht», sagte er. «Über den Caia. Bei der alten Furt. Wenn wir Glück haben, ist das Wasser niedrig.»
+
+---
+
+Um Mitternacht standen sie am Ufer des Caia.
+
+Es war eine mondlose Nacht, so dunkel, dass Serafina die Hand vor Augen nicht sah. Der Fluss war schmal hier, kaum zwanzig Meter breit, und flach, mit Kieselsteinen am Grund, über die das Wasser leise murmelte. Am anderen Ufer, in der Dunkelheit, lag Spanien. Kein Licht. Kein Laut. Nur das Zirpen der Grillen und, sehr weit entfernt, das Bellen eines Hundes.
+
+Hinter ihnen lag Portugal. Lissabon. Die Rua da Prata, in der jetzt, in diesem Augenblick, ihre Mutter die zweiundvierzig Uhren aufzog. Die Mühle auf dem Hügel hinter Benfica, die stillstand. Dona Rosa auf ihrem Schemel vor dem weißen Haus. Das Gefängnis, irgendwo, in dem ihr Vater saß, wenn er noch lebte.
+
+Abílio ging voran, ins Wasser. Tomé folgte. Joaquim hob den Lederkoffer über den Kopf und stieg hinterher.
+
+Serafina blieb noch einen Moment am Ufer stehen. Sie nahm die Taschenuhr ihres Großvaters aus der Schürze und zog sie auf. Siebzehn Umdrehungen. Dann hielt sie sie ans Ohr und lauschte.
+
+Sie tickte.
+
+Sie steckte sie zurück, neben den gefalteten Ärmel mit den vier Buchstaben und den Brief aus Berlin und das Zugbillet, auf dessen Rückseite der Name eines Lehrers aus Badajoz stand. Sie schloss die Hand um Antónios Messingtaste.
+
+Dann stieg sie in den Fluss.
+
+Das Wasser war kalt. Viel kälter, als sie erwartet hatte, nach der Hitze des Tages. Es reichte ihr bis zu den Knien, dann bis zur Hüfte. Die Strömung zog an ihrem Rock. Die Kieselsteine am Grund waren glatt und rutschig, und zweimal wäre sie fast gefallen, und zweimal griff eine Hand aus der Dunkelheit nach ihrem Arm und hielt sie fest. Joaquims Hand. Mit der Narbe am Gelenk.
+
+Dann war sie drüben.
+
+Sie stand am spanischen Ufer, nass bis zur Hüfte, zitternd, in der völligen Dunkelheit. Und sie hörte zu. Sie hörte das Land, das vor ihr lag. Und das Land war nicht still. Es war nie still. Es war voller Stimmen. Voller Geschichten, die erzählt werden wollten, in den Dörfern, die brannten, in den Städten, die belagert wurden, in den Gräben und Gefängnissen und Olivenhainen.
+
+Ein Land, das schrie.
+
+Und irgendwo, in diesem Schreien, in diesem Rauschen, musste es jemanden geben, der zuhörte.
+
+«Komm», flüsterte Joaquim neben ihr. «Wir müssen weiter. Bevor es hell wird.»
+
+Serafina nickte. Sie drehte sich nicht um. Sie ging in die Dunkelheit hinein, nach Osten, hinter den beiden Brüdern her, dem Lederkoffer nach, in dem das Herz einer Mühle schlug, die nicht mehr mahlte.
+
+Und hinter ihr, über dem Caia, über den Olivenhainen, über der Ebene des Alentejo, ging die Taschenuhr in ihrer Schürze weiter.
+
+---
+
 # Kapitel 12: Gewebe der Stimmen
 
 Die Expansion des Netzwerks geschah wie ein natürliches Wachstum – langsam, unaufhaltsam, organisch. Jede neue Stimme, die sich anschloss, färbte das Ganze ein wenig um, erweiterte die Palette der Geschichten, bereicherte das Gewebe, das Serafina und Joaquim begonnen hatten zu weben.
