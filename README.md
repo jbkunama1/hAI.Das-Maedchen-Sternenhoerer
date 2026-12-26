@@ -53,6 +53,7 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 
 | 📁 Datei | 📝 Inhalt |
 |---|---|
+| [`Das-Maedchen-das-den-Sternenhoerer-spielte_final.md`](Das-Maedchen-das-den-Sternenhoerer-spielte_final.md) | 📘 Finale Fassung: kompletter Roman mit Klappentext und Inhaltsverzeichnis (Lesefassung) |
 | [`Das-Mädchen-das-den-Sternenhörer-spielte.md`](Das-Mädchen-das-den-Sternenhörer-spielte.md) | Planung, Figurenprofile, Kapitelübersicht und Romantext |
 | [`notizen/alternative-fassungen.md`](notizen/alternative-fassungen.md) | Verworfene Fassung A der Kapitel 6–9 |
 | `README.md` | Diese Übersicht |
