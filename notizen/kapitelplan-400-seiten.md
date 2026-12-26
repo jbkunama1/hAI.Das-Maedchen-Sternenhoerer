@@ -40,7 +40,7 @@
 | Nr. | Titel | Zeit · Ort | Perspektive | Quelle | Kernszenen |
 |---|---|---|---|---|---|
 | 16 | Die Stadt unter dem Hakenkreuz | April 1941 – Winter 1941/42 · Athen | Serafina | neu | Einmarsch, Hungerwinter, das Netzwerk verteilt Nachrichten statt Geschichten |
-| 17 | Am Ufer des Nils | 1942 · Kairo, Alexandria | Joaquim | neu | Flucht nach Ägypten, Kontakt zu Exilgriechen, Entscheidung zur heimlichen Rückkehr |
+| 17 | Das Licht über Alexandria | 1942 · Kairo, Alexandria | Joaquim | neu | Flucht nach Ägypten, Kontakt zu Exilgriechen, Entscheidung zur heimlichen Rückkehr |
 | 18 | Horizonte neuer Möglichkeiten | Herbst 1942 – Neujahr 1943 · Athen | Serafina | neues Kap. 9 | Die Spalte „Unbekannt“, die vier Prinzipien, Serafinas Verständnis |
 | 19 | Die letzte Frequenz | 1943–1944 · Athen / Berlin / Marseille | alle vier | neu | Annas Schicksal, Lucien im Untergrund, Befreiung Athens im Oktober 1944 |
 | 20 | Das Herz des Netzes | Winter 1944 – Frühjahr 1945 · Athen | Serafina | alt 10 | Letzter gemeinsamer Abend, Loslassen, „Da ist jemand, der zuhört.“ – **Ende** |
