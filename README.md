@@ -53,9 +53,9 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 2 | Die stillen Uhren | ✅ ausgebaut |
 | 3 | Die Sprache der Wellen | ✅ ausgebaut |
 | 4 | Der Mann ohne Frequenz | ✅ ausgebaut |
-| 5 | Das Radio des Schweigens | 📝 Rohfassung |
-| 6 | Der erste Test | 📝 Rohfassung |
-| 7 | Der Dachboden in Berlin | ⏳ geplant |
+| 5 | Das Radio des Schweigens | ✅ ausgebaut |
+| 6 | Der erste Test | ✅ ausgebaut |
+| 7 | Der Dachboden in Berlin | ✅ ausgebaut |
 | 8 | Das Echo im Dunkel | 📝 Rohfassung |
 | 9 | Salz und Verse | ⏳ geplant |
 | 10 | Die Grenze bei Badajoz | ⏳ geplant |

@@ -685,7 +685,7 @@ Sie stand auf, ging zum Herd und kam mit zwei Tassen zurück. Kaffee, schwarz, s
 
 ---
 
-Am nächsten Morgen gingen sie in die Rua António Maria Cardoso.
+Am nächsten Morgen gingen sie in die Rua Serpa Pinto.
 
 Jeder in Lissabon kannte die Adresse, auch wenn niemand sie gern aussprach. Ein unscheinbares Gebäude im Chiado, mit hohen Fenstern und einer schweren Holztür, vor der zwei Wachen standen. Von außen sah es aus wie ein Ministerium oder eine Bank. Nur die Menschen, die davor warteten, verrieten, was es wirklich war.
 
@@ -907,7 +907,7 @@ Maria Varela nickte. Sie trat näher und legte etwas auf die Werkbank, neben die
 
 «Es wird jemand kommen.»
 
-«Ich weiß.» Ihre Mutter strich mit dem Finger über den Schal, wie sie über das Hemd im Korb gestrichen hatte, vor dem Schalter in der Rua António Maria Cardoso. «Davor habe ich ja Angst.»
+«Ich weiß.» Ihre Mutter strich mit dem Finger über den Schal, wie sie über das Hemd im Korb gestrichen hatte, vor dem Schalter in der Rua Serpa Pinto. «Davor habe ich ja Angst.»
 
 ---
 
@@ -1539,143 +1539,859 @@ Und zum ersten Mal seit fünf Jahren hatte Joaquim Mendes Lobo, der Mann, der si
 
 # Kapitel 5: Das Radio des Schweigens
 
-Die vorherigen Tage waren in einer Art Wartezeit verstrichen, zwischen dem Vergehen und dem Beginn. Serafina hatte bemerkt, wie sich etwas in der Luft um sie herum veränderte – wie sich die Stille in eine Erwartung verwandelte, als wartete die ganze Welt auf ein Signal, das noch nie gesendet worden war.
+Die Mühle stand auf einem kahlen Hügel jenseits von Benfica, dort, wo die Stadt aufhörte und das Land noch nicht richtig begann. Es war eine Gegend aus Gemüsegärten und Ziegeleien, aus staubigen Feldwegen und niedrigen weißen Häusern mit blauen Fensterrahmen, in denen Familien lebten, die jeden Morgen mit Eselskarren in die Stadt fuhren, um auf den Märkten Kohl und Zwiebeln zu verkaufen. Über allem lag der Geruch von Mist und Holzrauch und, wenn der Wind vom Monsanto herüberwehte, von Eukalyptus.
 
-Joaquim – so hieß der junge Mann, den Serafina in der Nacht kennengelernt hatte – war ein Mann von wenigen Worten, aber jeder, den er wählte, trug Gewicht. Er hatte einst Radiotechnik studiert, bevor die Welt sich ihm entzog, und jetzt, in dieser winzigen Wohnung über den Dächern von Alfama, führte er Serafina in die Geheimnisse der Wellen ein.
+Serafina sah die Mühle zum ersten Mal an einem Sonntag Anfang Februar, nach zwei Stunden Fußmarsch, mit schmerzenden Füßen und einem Korb am Arm, in dem unter einem karierten Tuch Brot und Oliven lagen und, darunter versteckt, eine Rolle Kupferdraht.
 
-«Höre», sagte er eines Abends, während er einen alten Schalter justierte. «Das hier ist die Frequenz, die sie nicht blockieren können. Nicht ganz. Sie können die Lautstärke drosseln, sie können Rauschen erzeugen – aber das Grundrauschen... das bleibt.»
+Sie war kleiner, als sie erwartet hatte. Ein runder, gedrungener Turm aus weiß gekalktem Stein, kaum höher als zwei Stockwerke, mit einem kegelförmigen Dach aus grauem, verwittertem Holz, das schief auf dem Mauerwerk saß wie ein Hut auf dem Kopf eines Betrunkenen. Die Flügel hingen still. Es waren vier lange Holzarme, von denen die Segeltücher längst abgerissen waren, sodass nur noch das Gerippe übrig war, ein Gitter aus Latten und Streben, das sich schwarz gegen den hellen Winterhimmel abzeichnete wie das Skelett eines riesigen Vogels.
 
-Er zeigte auf einen komplexen Apparat aus Drähten, Spulen und einer Glühbirne, die flackerte, als würde sie selbst atmen. «Das ist unser Herz. Du bringst die Geschichten. Ich sorge dafür, dass sie durchdringen.»
+«Sie steht seit dem Krieg still», sagte Joaquim, der neben ihr stehen geblieben war. «Seit dem großen Krieg, meine ich. Der Müller ist 1917 in Flandern gefallen, und seine Frau konnte sie nicht allein betreiben. Seitdem gehört sie niemandem.»
 
-Serafina setzte sich gegenüber, ihr Schal lag noch immer um ihre Schultern, obwohl die Raumtemperatur längst angenehm war. «Ich habe Angst», gab sie endlich zu. «Dass... dass es zu viel ist. Dass ich jemanden verletze.»
+«Jedem gehört etwas», sagte Serafina.
 
-Joaquim musterte sie, und für einen Moment sah seine Müdigkeit weg, als würde er in sie hineinsehen. «Serafina. Erinner dich an das, was mir die alte Frau in Alfama gesagt hat. Jeder Stein flüstert. Und manchmal... manchmal brauchen die Steine jemanden, der zuhört. Nicht, um sie zu reparieren. Sondern um zu erinnern, dass sie existieren.»
+Joaquim warf ihr einen Blick zu. «Dein Vater hat genau dasselbe gesagt. Als wir das erste Mal hier waren.»
 
-Er stand auf und ging zum Fenster, blickte hinaus in die nächtliche Stadt. «Du sendest schon immer. Du wusstest es nur nicht. Jedes Mal, wenn du jemandem eine Geschichte gabst – jeder, der dich anhörte... du sendest. Du sendest dich selbst. Und die Empfänger... sie sind es, die entscheiden, was sie mit deiner Gabe anfangen.»
+---
 
-Er drehte sich um, und seine Augen hatten etwas, das Serafina noch nie gesehen hatte: Entschlossenheit, ja, aber auch eine Sanftmut, die sie sofort vertraue ließ.
+Die Frau des Müllers lebte noch. Sie hieß Dona Rosa, und sie wohnte in einem der weißen Häuser am Fuß des Hügels, mit einem Hund, der keine Zähne mehr hatte, und drei Hühnern, die sie nach den Aposteln benannt hatte. Sie war so alt, dass sie selbst nicht mehr wusste, wie alt, und so klein, dass Serafina sich bücken musste, um ihr in die Augen zu sehen. Ihre Augen waren trüb, von einem milchigen Schleier überzogen, und Serafina verstand erst nach einer Weile, dass sie fast blind war.
 
-«Also lasst uns senden. Zusammen. Und sehen, was passiert.»
+«Der Uhrmacher», sagte Dona Rosa, als Joaquim sich vorstellte, und tastete nach seiner Hand. «Der große Mann mit den guten Händen. Wo ist er?»
 
-Sie begannen an diesem Abend mit etwas Kleinem. Etwas Unbedeutendem, fast Verspieltem. Serafina erzählte eine Geschichte von einer Stadt aus Glas und Wasser, von Menschen, die auf der Suche nach Himmel waren, die sie nie fanden, aber dennoch weitersuchten. Joaquim justierte den Sender, und das Radio begann zu surren, ein sanftes Rauschen, das wie ein Atem klang.
+«Er ist verreist», sagte Joaquim.
 
-Und dann sprach Serafina – nicht nur Worte, sondern Melodien, die sich in der Luft formten, Geschichten, die über den Kopf der Zuhörer schwebten, die sie hielten, bewegten, veränderten. Joaquim fügte seine eigene Stimme hinzu, einen Gegenpunkt, einen Gegenrhythmus, der Serafinas Geschichten erweiterten, vertiefte. Zusammen bildeten sie etwas Neues: ein Duett aus Worten und Stille, aus Hoffnung und Realität.
+Die alte Frau hielt seine Hand lange fest. Dann nickte sie, und ihr Gesicht, das aus tausend Falten bestand, legte sich in tausend neue.
 
-Sie sendeten vielleicht zehn Minuten. Vielleicht fünfzehn. Doch in dieser Zeit spürte Serafina, wie sich etwas in der Wohnung veränderte. Die Wände schienen dünner zu werden. Die Fenster schienen weiter zu öffnen. Und außerhalb, in den Gassen von Lissabon, dort wo Menschen gingen und schliefen und träumten...
+«Verreist», wiederholte sie. «Ja. So nennt man das jetzt.» Sie ließ seine Hand los und wandte sich zu Serafina, als könne sie sie sehen. «Und das ist seine Tochter.»
 
-«Höre», sagte Joaquim plötzlich, die Stimme leiser geworden. «Jemand hört zu.»
+Es war keine Frage. Serafina hatte noch kein Wort gesagt.
 
-Serafina schwieg und lauschte. Draußen, in der Entfernung, gab es ein Geräusch – nicht von der Stadt, nicht von den Menschen. Es war, als würde jemand zuhören. Als würde jemand da sein, der zuhörte, der lauerte auf Frequenzen, die er nicht verstehen wollte, aber doch verstand.
+«Woher wissen Sie das?»
 
-«Wer ist das?», fragte Serafina.
+«Du atmest wie er», sagte Dona Rosa. «Langsam. Als würdest du zuhören, bevor du Luft holst.» Sie kicherte, ein hohes, brüchiges Kichern, wie das Knarren einer Tür. «Er hat mir die Uhr repariert. Die Uhr meines Mannes. Sie ging nicht mehr, seit er gefallen ist, und ich wollte nicht, dass sie wieder geht. Ich wollte, dass sie stehen bleibt, in der Stunde, in der der Brief kam. Und dein Vater hat gesagt: Dona Rosa, eine Uhr, die steht, ist ein Grab. Eine Uhr, die geht, ist eine Erinnerung.» Sie zeigte mit einem knotigen Finger auf die Wand über dem Herd, wo eine kleine, billige Wanduhr tickte. «Seitdem geht sie. Und ich erinnere mich.»
 
-«Ich weiß es nicht», antwortete Joaquim. «Aber wir sind nicht mehr allein. Das ist das Wichtigste.»
+Sie schwieg eine Weile. Der Hund ohne Zähne legte seinen Kopf auf Serafinas Schuh und seufzte.
 
-Sie sendeten weiter, und je länger sie sprachen, desto stärker wurde das Gefühl der Verbindung. Serafina spürte, wie ihre eigenen Geschichten – die sie jahrelang für sich behalten hatte – nun einen Weg fanden. Sie fanden Menschen. Reale Menschen, die da draußen in der Dunkelheit lauschten, die vielleicht selbst Geschichten brauchten, die sie noch nicht gehört hatten.
+«Was wollt ihr mit meiner Mühle?», fragte Dona Rosa schließlich.
 
-«Morgen», sagte Joaquim nach einer Weile, «werden wir es erweitern. Mehr Frequenzen. Mehr Geschichten. Aber wir müssen vorsichtig sein. Die Wachen... sie lauschen. Aber sie können uns nicht blockieren, nicht ganz. Nicht, solange wir im Schatten bleiben.»
+Joaquim öffnete den Mund. Serafina sah, wie er nach einer Lüge suchte, nach einer harmlosen Erklärung, nach etwas mit Vogelbeobachtung oder Landvermessung. Sie legte ihm die Hand auf den Arm.
 
-Serafina nickte. «Ich weiß einen Ort. Einen Ort, wo wir senden können, ohne dass jemand es bemerkt. Eine alte Mühle außerhalb der Stadt. Dort gibt es einen Keller, der seit Jahren leer steht. Niemand geht dorthin.»
+«Wir wollen sie wieder zum Laufen bringen», sagte sie. «Nicht die Flügel. Etwas anderes. Wir wollen, dass sie wieder etwas mahlt. Nur nicht Korn.»
 
-«Dann gehen wir morgen dorthin», sagte Joaquim. «Und wir senden. So lange wir können.»
+Dona Rosa wandte ihr das trübe, faltige Gesicht zu. Lange. Dann lachte sie wieder, dieses brüchige Türknarren.
 
-Die Nacht verlief wie in einem Rausch. Sie sprachen, sie lauschten, sie teilten Geschichten, die sie beide kannten und solche, die sie erlebten. Serafina erfuhr von Joaquims Vergangenheit, von seiner Zeit vor der Verhaftung, von seiner Liebe zur Technik und zur Musik. Joaquim lernte Serafinas Gabe tiefer kennen, wie sie funktionierte, wie sie wuchs, wie sie sich an jeden Menschen anpasste, der zuhörte.
+«Ihr wollt Stimmen mahlen», sagte sie. «Wie der Uhrmacher.»
 
-Und als die ersten Anzeichen des morgendlichen Lichts begannen, durch die Ritzen der Vorhänge zu dringen, wussten beide: Das war erst der Anfang. Dass es weitere Nächte geben würde, weitere Begegnungen, weitere Wege, auf denen Geschichten sich durch die Dunkelheit mogelten – und wer wusste, welche Herzen sie erreichen würden, bevor die Sonne erneut über Lissabon aufging.
+Sie stand auf, schlurfte zu einer Kommode und kramte in einer Schublade. Als sie zurückkam, hielt sie einen großen, rostigen Schlüssel in der Hand, so lang wie ihr Unterarm.
 
-Sie standen auf, schüttelten sich den Staub der Nacht von den Schultern, und Serafina wusste, dass ihr Weg nun ein anderer war. Sie hatte nicht nur eine Geschichte gehört – sie hatte einen Partner gefunden, ein Sender-Netzwerk, das erst begann, zu arbeiten, und sie wusste, dass dies nur der erste von vielen Kapiteln war, die noch geschrieben werden sollten.
+«Ich habe ihm den Schlüssel nie gegeben», sagte sie. «Er wollte ihn. Er hat gefragt. Aber ich habe gesagt, der Schlüssel gehört meinem Mann. Und mein Mann ist nicht da.» Sie legte den Schlüssel in Serafinas Hand. Er war schwer und kalt. «Jetzt ist dein Vater auch nicht da. Und ich bin zu alt, um auf Männer zu warten, die nicht kommen.»
 
-Am nächsten Morgen, als die Stadt erwachte und der Regen von der Nacht zuvor langsam abtrocknete, machten Serafina und Joaquim sich auf den Weg zur alten Mühle außerhalb der Stadt. Die Reise dorthin dauerte Stunden, und über die staubigen Straßen hinaus, durch Felder und entlang von Bächen, spürte Serafina erneut diesen Zug in sich – den Drang, zu senden, zu erzählen, zu verbinden.
+---
 
-Die Mühle war genau das, was Joaquim beschrieben hatte: ein verfallener Komplex aus Stein und Holz, dessen Mühle seit Generationen stillstand. Doch im Inneren, unter einer Schicht aus Staub und Spinnweben, fand Serafina einen alten Sender – ähnlich wie Joaquins, aber größer, robuster. Er schien Jahrhunderte zu überdauert zu haben, und Serafina wusste sofort, dass dies ihr neues Zuhause sein würde.
+Das Innere der Mühle roch nach Staub und Mäusen und altem Mehl, das sich in jeder Ritze festgesetzt hatte und beim kleinsten Luftzug aufstieg wie Rauch. Es gab drei Ebenen. Unten, im Erdgeschoss, lag der große Mahlstein, eine runde, schwere Scheibe aus Granit, auf der noch die Rillen zu sehen waren, die der Müller hineingemeißelt hatte. Darüber, über eine Leiter erreichbar, lag ein schmaler Boden mit dem Getriebe, einem riesigen hölzernen Zahnrad, das die Bewegung der Flügel auf den Stein übertragen hatte. Und ganz oben, unter dem kegelförmigen Dach, gab es eine winzige Kammer, kaum groß genug für zwei Menschen, mit einer Luke, durch die man auf die Welle der Flügel hinausklettern konnte.
 
-«Hier», sagte Joaquim, während er den Sender inspizierte. «Wir können hier senden. Ohne dass jemand es bemerkt. Die Lage ist perfekt – abseits der Hauptstraßen, nah genug an der Stadt, um gehört zu werden, aber fern genug, um sicher zu sein.»
+Joaquim stand lange unten neben dem Mahlstein und sah nach oben, in das Halbdunkel, in dem das große Zahnrad hing wie ein schlafendes Tier.
 
-Serafina setzte sich zu dem Gerät, tastete seine Oberflächen an, ein Gefühl der Vorfreude durchströmte sie. «Ich liebe es», sagte sie. «Es fühlt sich an wie zu Hause.»
+«Siehst du das?», fragte er.
 
-Sie verbrachten den Tag damit, den Sender einzurichten, Kabel zu verlegen, die alte Technik zum Leben zu erwecken. Joaquim arbeitete mit einer Meisterschaft, die Serafina beeindruckte – er kannte sich aus wie kein anderer, und seine Hände bewegten sich über den Apparat, als wären es Flügel eines Vogels.
+Serafina folgte seinem Blick. «Das Zahnrad?»
 
-Als die Sonne begann, sich zu senken und den Himmel in Tönen von Orange und Purpur zu tauchen, saßen sie beide vor dem Sender, und Serafina begann zu sprechen. Eine Geschichte von Reise und Rückkehr, von Menschen, die verloren und gefunden wurden, von Träumen, die über Ozeane und Berge wanderten. Joaquim justierte den Sender, und das Signal breitete sich aus in die Nacht, in die Stadt, in die Herzen der Menschen, die lauschten.
+«Die Höhe», sagte er. «Wir stehen auf dem höchsten Hügel zwischen Lissabon und Sintra. Von hier aus gibt es nichts, was ein Signal aufhalten könnte. Keine Häuser. Keine Berge. Nur Luft.» Er drehte sich langsam um die eigene Achse. «Und die Flügel. Vier Arme, jeder sechs Meter lang. Wenn wir den Draht richtig spannen...» Er brach ab und starrte nach oben, und Serafina sah in seinem Gesicht etwas, das sie dort noch nie gesehen hatte. Es war das Gesicht des Jungen unter der Korkeiche.
 
-Und während sie sprachen, spürte Serafina erneut dieses Phänomen – wie sich die Welt außerhalb veränderte. Wie sich Menschen anhielten, zuzuhören. Wie sich Geschichten wie lebende Dinge durch die Nacht bewegten, von Mensch zu Mensch, von Herz zu Herz.
+«Was dann?»
 
-«Höre», sagte Joaquim nach einer Weile. «Jemand hört zu. Wieder. Und diesmal... diesmal scheint er nicht nur zuzuhören. Er antwortet.»
+«Dann haben wir die größte Antenne in Portugal», sagte er. «Und niemand weiß es. Denn wer würde in einer alten Windmühle eine Antenne vermuten?»
 
-Serafina schwieg und lauschte. Draußen, in der Entfernung, gab es ein Geräusch – nicht von der Stadt, nicht von den Menschen. Es war eine Stimme, oder vielleicht nur ein Satz, der auf einer Frequenz schwang, die Serafina und Joaquim gerade sendeten. Eine Antwort. Eine Geschichte, die zurückkam.
+---
 
-«Er hat geantwortet», flüsterte Serafina. «Jemand da draußen hat geantwortet.»
+Sie brauchten sechs Wochen.
 
-Joaquim musterte sie an, und in seinen Augen lag etwas, das Serafina noch nie gesehen hatte: reine Freude, gemischt mit einer Vorsicht, die sie beide kannten.
+Sechs Wochen, in denen Serafina jeden Sonntag und jeden Mittwochnachmittag den langen Weg nach Benfica ging, durch die Vororte, über die staubigen Feldwege, an den Ziegeleien vorbei, mit ihrem Korb am Arm. Ihrer Mutter sagte sie, sie gehe zu einer Klavierlehrerin in Benfica, einer alten Dame, die ihr umsonst Stunden gebe, weil sie früher einmal eine Uhr von António repariert bekommen habe. Es war eine schlechte Lüge, und sie wusste es. Ihre Mutter wusste es auch. Doch Maria Varela fragte nie nach, und einmal, an einem besonders kalten Mittwoch, fand Serafina in ihrem Korb, unter dem karierten Tuch, ein zweites Paar Wollstrümpfe und ein Stück Wurst, das sie nicht eingepackt hatte.
 
-«Dann fangen wir erst richtig an», sagte er. «Wir senden. Und wir hören. Und wir sehen, wohin uns diese Geschichten führen.»
+In der Mühle arbeiteten sie mit dem Licht, das durch die Luken fiel, und wenn es dunkel wurde, mit einer Petroleumlampe, deren Schein sie mit Säcken vor den Fenstern verbargen.
 
-Sie schalteten den Sender auf volle Leistung, und die Nacht erfüllte sich mit ihrer Stimme, mit Joaquims Gegenpunkt, mit Geschichten, die sich durch die Dunkelheit mogelten und Herzen erreichten, die sie nie für möglich gehalten hätten. Und als die ersten Sterne am Himmel erschienen, wussten Serafina und Joaquim: Dies war erst der Beginn. Dass es weitere Nächte geben würde, weitere Begegnungen, weitere Wege, auf denen Geschichten sich durch die Nacht mogelten – und wer wusste, welche Schicksale sie lenken würden, bevor die Sonne erneut über Lissabon aufging.
+Joaquim baute den Sender.
+
+Er baute ihn aus allem, was er in den letzten vier Jahren gesammelt hatte, aus den Teilen von Dutzenden Radios, die er für António repariert hatte und deren kaputte Röhren und Spulen er nie weggeworfen hatte. Er baute ihn aus dem Zedernholzradio aus Coimbra, das er endlich auseinandernahm, mit einem Gesichtsausdruck, als schlachte er ein Tier, das er großgezogen hatte. Er baute ihn aus zwei Röhren, die er bei einem Händler in der Rua do Arsenal gekauft hatte, mit Geld, von dem Serafina nicht wusste, woher er es hatte, und von dem sie später erfuhr, dass er drei Monate lang dafür nur eine Mahlzeit am Tag gegessen hatte.
+
+Und er baute ihn nach den Zeichnungen in Antónios Notizbuch.
+
+Serafina sah ihm zu. Sie saß stundenlang neben ihm im Staub, das Notizbuch auf den Knien, und las ihm die Beschriftungen vor, wenn er beide Hände voll hatte. Sie lernte die Namen der Teile. Sie lernte, wie man einen Lötkolben hält, ohne sich zu verbrennen, und wie man ihn trotzdem hält, wenn man sich verbrannt hat. Sie lernte, dass eine Spule eine Geschichte war, die man um einen Kern wickelte, Windung um Windung, und dass jede Windung zählte. Dass eine Windung zu viel die Frequenz verschob, und eine zu wenig auch.
+
+«Wie bei einer Uhr», sagte sie einmal.
+
+Joaquim sah auf. «Wie bei einer Uhr?»
+
+«Ein Zahn zu viel am Rad, und die Uhr geht vor. Ein Zahn zu wenig, und sie geht nach.» Sie zeigte auf die Spule in seiner Hand. «Das ist dasselbe. Nur dass die Zeit hier nicht in Sekunden schwingt, sondern in Millionstel.»
+
+Er sah sie lange an. Dann lachte er. Es war das erste Mal, dass sie ihn wirklich lachen hörte, laut, aus dem Bauch heraus, und das Lachen hallte von den runden Steinwänden der Mühle wider, als lachte die Mühle mit.
+
+«Dein Vater», sagte er, als er sich beruhigt hatte, «hat genau das gesagt. Wort für Wort. Und ich habe sechs Monate gebraucht, um zu verstehen, was er meinte.»
+
+---
+
+Das größte Problem war der Strom.
+
+In der Mühle gab es keinen. Es hatte nie welchen gegeben. Die nächste Leitung endete an der Ziegelei, einen Kilometer entfernt, und selbst wenn sie gewagt hätten, einen Draht von dort abzuzweigen, hätte man es am nächsten Tag bemerkt.
+
+«Akkumulatoren», sagte Joaquim. «Wie in den Automobilen.»
+
+«Woher bekommen wir Akkumulatoren?»
+
+«Von den Automobilen.»
+
+Es stellte sich heraus, dass es in Benfica einen Mechaniker gab, Senhor Vitorino, einen dicken Mann mit ölverschmiertem Overall und einem Schnurrbart, an dessen Enden immer ein wenig Schmierfett klebte. Er reparierte die Lastwagen der Ziegeleien und die Taxis, die am Wochenende Ausflügler nach Sintra fuhren. Er hatte einen ganzen Schuppen voller alter Akkumulatoren, die er nicht mehr brauchte, und er gab Joaquim zwei davon für einen Preis, der lächerlich niedrig war.
+
+Als Serafina ihn fragte, warum, zuckte er mit den Schultern.
+
+«Mein Bruder sitzt in Peniche», sagte er. «Seit zwei Jahren. Ich weiß nicht, was ihr da oben in der Mühle macht. Ich will es auch nicht wissen.» Er wischte sich die Hände an einem Lappen ab, der schmutziger war als seine Hände. «Aber jeden Freitagabend könnt ihr mir die Dinger bringen, und ich lade sie auf. Und wenn jemand fragt, sind es Batterien für die Beleuchtung. Für Dona Rosa. Die arme Frau ist ja fast blind.»
+
+Serafina wollte etwas sagen. Sie wollte ihm danken. Doch sie hörte in seiner Stimme, wie sehr er sich wünschte, dass sie es nicht tat.
+
+So schleppten sie von da an jeden Freitag die schweren Akkumulatoren den Hügel hinunter zur Werkstatt von Senhor Vitorino und jeden Sonntag wieder hinauf, in einem alten Kinderwagen, den Dona Rosa ihnen überlassen hatte und dessen Räder bei jedem Schritt quietschten wie ein ungeölter Fado.
+
+---
+
+Die Antenne spannten sie an einem Mittwoch Mitte März, an einem Tag, an dem kein Wind ging.
+
+Joaquim kletterte durch die Luke unter dem Dach hinaus auf die Welle, auf den dicken hölzernen Balken, an dem die vier Flügel hingen. Serafina stand unten am Fuß des Hügels und sah zu, mit angehaltenem Atem. Er bewegte sich langsam, vorsichtig, mit dem Draht über der Schulter, wie ein Seiltänzer, und als er den ersten Flügel erreichte, setzte er sich rittlings auf eine der Streben und begann, den Draht durch die Latten zu ziehen.
+
+Es dauerte den ganzen Nachmittag. Er musste die Flügel einen nach dem anderen nach unten drehen, mit Seilen, die er an der Welle befestigt hatte, und der Draht musste genau in einem bestimmten Muster gespannt werden, das António im Notizbuch gezeichnet hatte. Ein Netz aus Kupfer, unsichtbar zwischen den alten Latten. Von unten sah es aus, als wären die Flügel genauso leer wie zuvor.
+
+Als er fertig war, war es fast dunkel. Er kletterte zurück in die Mühle und kam mit zerkratzten Händen und Spinnweben im Haar die Leiter herunter, und Serafina sah, dass er zitterte.
+
+«Hast du Angst gehabt?», fragte sie.
+
+«Nein.» Er setzte sich auf den Mahlstein. «Doch. Nicht vor der Höhe.»
+
+«Wovor dann?»
+
+Er sah auf seine zerkratzten Hände. «Davor, dass es funktioniert.»
+
+Serafina setzte sich neben ihn. Unter ihnen war der Stein kalt, und über ihnen, im Halbdunkel, hing das große hölzerne Zahnrad, das seit achtzehn Jahren stillstand.
+
+«Weil es dann wirklich ist», sagte sie leise. «Weil man dann nicht mehr zurückkann.»
+
+Er nickte, ohne sie anzusehen.
+
+«Ich habe auch Angst», sagte Serafina. «Dass... dass es zu viel ist. Dass ich jemanden verletze. Meine Mutter. Dich. Meinen Vater, wenn sie erfahren, dass seine Tochter tut, was er getan hat.»
+
+Joaquim sah auf, und für einen Moment wich die Müdigkeit aus seinem Gesicht, als sähe er in sie hinein.
+
+«Weißt du, was mir eine alte Frau in der Alfama einmal gesagt hat?», fragte er. «Als ich noch nicht sprach und auf den Stufen vor ihrer Tür saß, weil ich nirgendwo sonst hinkonnte? Sie hat gesagt: Jeder Stein in dieser Stadt flüstert. Und manchmal brauchen die Steine jemanden, der zuhört. Nicht, um sie zu reparieren. Sondern um sie daran zu erinnern, dass sie existieren.» Er legte die Hand auf den Mahlstein unter ihnen. «Du sendest schon immer, Serafina. Du hast es nur nicht gewusst. Jedes Mal, wenn du jemandem eine Geschichte gabst. Der Frau mit dem Kind. Den Nachbarn im Laden. Mir. Das hier», er deutete nach oben, zu den Flügeln, zu dem unsichtbaren Netz aus Kupfer, «das macht es nur lauter.»
+
+---
+
+In der Woche darauf war der Sender fertig.
+
+Er stand in der kleinen Kammer unter dem Dach, auf einer Kiste, die einmal Mehlsäcke enthalten hatte. Er sah nicht aus wie ein Sender. Er sah aus wie ein Haufen Kram, den jemand auf eine Kiste gestellt und vergessen hatte. Drei Röhren, die in einem offenen Holzrahmen steckten. Zwei große Spulen aus glänzendem Kupfer, eine davon so dick wie Serafinas Handgelenk. Ein Gewirr von Drähten, das zu den beiden Akkumulatoren auf dem Boden führte und durch ein Loch in der Wand hinaus zur Welle der Flügel. Ein Mikrofon, das Joaquim aus dem Hörer eines alten Telefons gebaut hatte. Und eine Morsetaste aus Messing, dieselbe, die Serafina unter dem Deckel des Radios in der Werkstatt ihres Vaters gesehen hatte, in jener Nacht im Oktober.
+
+«Er hat sie mir gegeben», sagte Joaquim, als er ihren Blick sah. «Vor einem Jahr. Er hat gesagt, er braucht sie nicht mehr. Er hat gesagt, er ist zu alt zum Senden. Er wollte nur noch reparieren.» Er strich mit dem Daumen über das Messing. «Ich glaube, er hat gelogen.»
+
+Serafina nickte. Sie dachte an die Nacht in der Alfama, an das Päckchen in Wachstuch, an die Männer unter der roten Laterne.
+
+«Er lügt nie», sagte sie. «Er sagt nur nicht alles.»
+
+Joaquim sah auf seine Taschenuhr. Es war eine billige Uhr mit einem gesprungenen Glas, und Serafina hatte schon zweimal angeboten, sie zu reparieren, und er hatte jedes Mal abgelehnt. *Sie geht*, hatte er gesagt. *Das reicht.*
+
+«Halb zwölf», sagte er. «Noch eine halbe Stunde.»
+
+---
+
+Sie hatten vereinbart, dass er sprechen würde. Nur er. Serafina würde zuhören, mit dem Empfänger, den sie aus der Werkstatt mitgebracht hatte, Antónios Holzkasten, den sie in dem alten Kinderwagen unter einer Decke den Hügel hinaufgeschoben hatte. Sie würde prüfen, ob das Signal klar war. Ob es stark genug war. Ob es zu stark war. Das war alles.
+
+So hatte sie ihr Versprechen gehalten. So hielt sie es noch.
+
+Sie saß auf dem Boden der kleinen Kammer, den Kopfhörer auf den Ohren, den Holzkasten auf dem Schoß, und sah zu, wie Joaquim die Röhren vorheizte. Sie glommen auf, eine nach der anderen, orangefarben, warm, und warfen lange, zitternde Schatten an die schräge Holzdecke. Die Kammer füllte sich mit einem leisen Summen und dem Geruch von heißem Staub.
+
+Draußen war die Nacht klar und kalt. Durch die Luke sah Serafina die Sterne, unglaublich viele Sterne, viel mehr, als man in der Stadt je sah. Und tief unten, im Südosten, ein schwacher, gelblicher Schimmer am Horizont. Lissabon.
+
+Joaquim drehte an einer der Spulen. Sehr langsam. Dann sah er sie an.
+
+«Höre», sagte er leise. «Das hier ist die Frequenz, die sie nicht blockieren können. Nicht ganz. Sie können Rauschen darüberlegen. Sie können versuchen, uns zu übertönen. Aber das Grundrauschen... das bleibt. Und in dem Rauschen sind wir.»
+
+Er sah auf seine Taschenuhr mit dem gesprungenen Glas.
+
+Elf Uhr neunundfünfzig.
+
+Unten im Tal, kaum hörbar, schlug die Kirchenglocke von Benfica.
+
+Joaquim legte den Schalter um. Das rote Lämpchen am Sender glühte auf.
+
+Und in Serafinas Kopfhörer, aus dem Holzkasten auf ihrem Schoß, kam seine Stimme. Klar. Laut. So laut und so klar, dass sie zusammenzuckte. Es war, als stünde er nicht einen Meter neben ihr, sondern direkt in ihrem Kopf.
+
+«Hier spricht niemand», sagte die Stimme. «Wer zuhört, ist nicht allein.»
+
+Serafina sah auf. Joaquim saß vor dem Mikrofon, ganz still, mit geschlossenen Augen, und seine Lippen bewegten sich, und gleichzeitig kam seine Stimme aus dem Kopfhörer, um einen winzigen Augenblick verzögert, wie ein Echo, das schneller war als der Schall.
+
+«Die Uhr in der Rua da Prata ist stehen geblieben», sagte er. «Aber sie wurde wieder angestoßen. Sie geht wieder. Wer das hört, soll wissen: Die Zeit läuft weiter. Auch für die, die drinnen sind.»
+
+Dann zählte er Namen auf. Langsam, deutlich. Die Namen von Männern und Frauen, die in den letzten Wochen verhaftet worden waren. Er nannte die Gefängnisse, in die man sie gebracht hatte. Aljube. Caxias. Peniche. Er nannte die Familien, die Hilfe brauchten, nicht mit Namen, sondern mit Zeichen, die nur die Eingeweihten verstanden. *Die Witwe mit dem blauen Schal in der Mouraria. Der Schuster mit dem lahmen Bein in Alcântara.*
+
+Serafina sah auf ihre Uhr. Die Taschenuhr ihres Großvaters, die sie jeden Abend siebzehnmal aufzog.
+
+Vier Minuten.
+
+Sie hob die Hand.
+
+Joaquim sah es aus dem Augenwinkel. Er nickte, ohne zu unterbrechen.
+
+«Das war alles für heute Nacht», sagte er. «Morgen gleiche Zeit. Andere Welle. Wer das Uhrwerk kennt, weiß, wo.» Er machte eine Pause. «Hier spricht niemand. Gute Nacht.»
+
+Er legte den Schalter um. Das rote Lämpchen erlosch.
+
+---
+
+Sie saßen lange in der Dunkelheit. Die Röhren kühlten ab, langsam, mit einem leisen Knistern, wie ein Feuer, das herunterbrennt. Serafina hatte den Kopfhörer abgenommen, und in der plötzlichen Stille hörte sie nur noch ihren eigenen Atem und den von Joaquim und, draußen, den Wind, der leise durch die leeren Flügel strich.
+
+«Wie war es?», fragte Joaquim schließlich. Seine Stimme war heiser.
+
+«Klar», sagte Serafina. «So klar, als wärst du in meinem Kopf.»
+
+«Zu stark?»
+
+Sie dachte nach. «Nein. Genau richtig.» Sie zögerte. «Fünf Minuten wären besser gewesen als vier. Für die Namen. Aber vier ist sicherer.»
+
+Er nickte. Dann lehnte er sich zurück gegen die runde Steinwand und schloss die Augen.
+
+«Fünfzig Kilometer», murmelte er. «Mindestens. Vielleicht hundert. In einer klaren Nacht wie heute vielleicht bis Spanien.» Er öffnete die Augen wieder. «Weißt du, was das heißt? Das heißt, jeder Gefangene in Caxias, der ein Radio hat. Jeder Wärter in Peniche, der ein Gewissen hat. Jeder Fischer in Setúbal, jeder Korkschäler im Alentejo. Jeder, der um Mitternacht nicht schlafen kann und am Knopf dreht.» Er lachte leise. «Wir sind nicht mehr nur ein Flüstern in der Alfama. Wir sind... wir sind...»
+
+«Ein Echo», sagte Serafina.
+
+Er sah sie an.
+
+«Das Radio des Schweigens», sagte sie. «Das ist es doch. Ein Radio für alle, die schweigen müssen. Und es spricht für sie.»
+
+Joaquim sagte lange nichts. Dann griff er in seine Tasche, holte die billige Taschenuhr mit dem gesprungenen Glas heraus und legte sie ihr in die Hand.
+
+«Repariere sie», sagte er. «Wenn du willst. Ich glaube, es wird Zeit.»
+
+---
+
+Sie gingen erst im Morgengrauen den Hügel hinunter. Die Akkumulatoren ließen sie in der Mühle, versteckt unter alten Mehlsäcken im Erdgeschoss, neben dem großen Mahlstein. Den Sender deckten sie mit einer Plane ab. Antónios Holzkasten schob Serafina wieder in dem quietschenden Kinderwagen nach Hause.
+
+Am Fuß des Hügels, vor ihrem kleinen weißen Haus, saß Dona Rosa auf einem Schemel in der kalten Morgenluft, eine Decke um die Schultern, den Hund ohne Zähne zu ihren Füßen. Sie hatte die Augen geschlossen und das Gesicht zur aufgehenden Sonne gewandt, wie eine Blume.
+
+«Ihr habt gemahlen», sagte sie, als sie ihre Schritte hörte.
+
+Serafina blieb stehen. «Woher wissen Sie das, Dona Rosa?»
+
+Die alte Frau öffnete ihre trüben Augen. Auf ihrem Schoß lag ein kleines Radio, ein billiges, verbeultes Ding aus Bakelit, das Serafina noch nie gesehen hatte.
+
+«Der Uhrmacher hat es mir geschenkt», sagte Dona Rosa. «Vor zwei Jahren. Damit ich nicht so allein bin, hat er gesagt. Ich höre damit die Messe aus der Sé. Und die Fados aus dem Radio Clube.» Sie strich mit ihren knotigen Fingern über das Bakelit. «Und heute Nacht habe ich etwas anderes gehört. Eine Stimme, die gesagt hat, niemand spreche.» Sie kicherte, dieses brüchige Türknarren. «Aber da hat jemand gesprochen. Ganz deutlich. Ich habe es gehört.»
+
+Joaquim stand wie erstarrt.
+
+«Und ich habe zum ersten Mal seit achtzehn Jahren», sagte Dona Rosa, «gespürt, wie sich meine Mühle wieder dreht.»
+
+Sie schloss die Augen wieder und wandte ihr Gesicht der Sonne zu.
+
+Serafina und Joaquim gingen weiter, den Feldweg hinunter in Richtung Stadt. Sie sprachen kein Wort. Der Kinderwagen quietschte. Hinter ihnen, auf dem kahlen Hügel, stand die alte Mühle mit ihren leeren Flügeln gegen den heller werdenden Himmel, und in den Flügeln, unsichtbar zwischen den Latten, glänzte im ersten Licht ein Netz aus Kupfer, wie Tau in einem Spinnennetz.
+
+Sie drehte sich nicht. Sie würde sich nie wieder drehen.
+
+Und doch mahlte sie.
+
+---
 
 # Kapitel 6: Der erste Test
 
-Die Tage in der alten Mühle vergingen wie in einem Traum. Serafina und Joaquim verbrachten ihre Stunden damit, den Sender einzurichten, die Frequenzen zu justieren, die alten Drähte zu säubern. Jede Bewegung, jede Einstellung fühlte sich wichtig an, als wären sie das Herzstück einer Welt, die sich erst formen sollte.
+Der Sommer kam früh im Jahr 1935, und er kam mit einer Hitze, die sich über Lissabon legte wie ein nasses Tuch.
 
-«Wir müssen testen», sagte Joaquim eines Abends, als der Sender zum ersten Mal funktionsbereit wirkte. «Einen echten Test. Nicht nur Senden, sondern Empfangen.»
+Schon im Mai flimmerte die Luft über dem Pflaster der Baixa, und die Menschen gingen langsamer, dicht an den Hauswänden entlang, wo es noch ein wenig Schatten gab. Die Fischverkäuferinnen auf dem Markt in der Ribeira deckten ihre Körbe mit nassen Säcken ab, und trotzdem lag über der ganzen Unterstadt ein Geruch von Sardinen und Salz, der sich in den Kleidern festsetzte und auch nachts nicht verschwand. In den Uhren des Ladens in der Rua da Prata dehnte sich das Metall, und Serafina verbrachte ganze Vormittage damit, Pendel nachzustellen, die in der Hitze langsamer schwangen.
 
-Serafina nickte. «Aber was sollen wir senden?»
+Die Mühle in Benfica sendete jede Nacht.
 
-«Die Wahrheit», antwortete Joaquim. «Die ganze Wahrheit. Wer wir sind. Warum wir hier sind.»
+Nicht immer um Mitternacht. Nicht immer auf derselben Welle. Joaquim hatte ein System ausgearbeitet, das er *das Uhrwerk* nannte: einen Kalender aus Frequenzen und Uhrzeiten, die nach einem festen Rhythmus wechselten, wie die Zähne eines Rades, die nacheinander in ein anderes greifen. Montag 7,23 um Mitternacht. Dienstag 7,31 um halb eins. Mittwoch 6,98 um Viertel nach elf. Und so weiter, in einem Zyklus von siebzehn Tagen, so viele Tage, wie Serafina jeden Abend Umdrehungen an der Taschenuhr ihres Großvaters machte. Wer das Uhrwerk kannte, konnte jede Nacht zuhören. Wer es nicht kannte, hörte nur Rauschen.
 
-Serafina schwieg einen Moment. Die Wahrheit. Das war etwas, das sie seit Monaten nicht mehr vollständig gesprochen hatte. Die Angst war ein ständiger Begleiter – Angst, entdeckt zu werden, Angst, verhaftet zu werden, Angst, alles zu verlieren.
+Sie hatten es auf Zettel geschrieben, nicht größer als Briefmarken, und verteilt. An die Wirtin der Ginjinha. An Senhor Vitorino. An den alten Buchhändler, der auf der Bank an der Praça do Comércio saß. Und die hatten es weitergegeben, an Menschen, die Serafina nie kennenlernen würde.
 
-«Ich verstehe», sagte sie schließlich. «Aber ich habe Angst.»
+Jede Nacht sprach Joaquim. Und jede Nacht saß Serafina neben ihm, den Kopfhörer auf den Ohren, und hörte zu.
 
-«Ich auch», erwiderte Joaquim. «Aber manchmal muss man über die Angst springen, um zu erreichen, was man will.»
+Sie hielt ihr Versprechen. Sie hielt es seit vier Monaten. Und mit jeder Nacht wurde es schwerer.
 
-Sie saßen beide vor dem Sender, die Finger über den Knoblingen schwebend. Draußen begann der Abend, die Farben der Welt wurden intensiver, als würde die Dunkelheit sie stärker machen. Serafina spürte, wie ihre eigene Geschichte in ihr aufstieg – die Geschichte von Lissabon, von ihrem Vater, von der Gabe, die sie trug, und der Verantwortung, die sie damit hatte.
+---
 
-«Also machen wir es», sagte sie mit festerer Stimme als sie erwartet hätte. «Wir senden die Wahrheit.»
+Es lag nicht an Joaquim. Er sprach gut, mit seiner ruhigen, zögernden Stimme, die jedes Wort abwog, bevor sie es freigab. Er sprach klar und knapp und nie länger als fünf Minuten. Er nannte Namen, Orte, Daten. Er nannte die Gefängnisse und die Familien. Er sagte am Ende jeder Sendung denselben Satz: *Wer zuhört, ist nicht allein.*
 
-Joaquim musterte sie. «Bist du sicher?»
+Aber Serafina hörte, was fehlte.
 
-Serafina nickte. «Ich bin sicher.»
+Sie hörte es so deutlich, wie sie früher in der Werkstatt gehört hatte, wenn einer der Uhren ein Zahn am Steigrad fehlte. Die Sendungen waren richtig. Sie waren wichtig. Doch sie waren wie ein Uhrwerk ohne Zifferblatt. Sie zählten die Sekunden, aber sie zeigten nicht, wie spät es war.
 
-Er begann mit der Einstellung des Senders, Justierte die Frequenzen, die Lautstärke, den Modulationstyp. Sein Arbeit war präzise, fast ritualhaft, als würde er ein heiliges Instrument hantieren. «Bereit?»
+«Du nennst die Namen», sagte sie eines Nachts im Juni, als sie nach der Sendung auf dem Mahlstein saßen und die Akkumulatoren für den Rückweg in den Kinderwagen luden. «Aber du erzählst nicht, wer sie sind.»
 
-Serafina atmete tief durch, legte ihre Hand auf das Mikrofon. Es war kalt, metallisch, aber als sie ihre Finger darauf legte, begann es sich zu erwärmen – oder fühlte es sich so an. «Ich bin bereit.»
+Joaquim sah auf. «Das ist zu gefährlich. Je mehr wir sagen, desto mehr können sie zurückverfolgen.»
 
-Sie begann zu sprechen. Nicht mit der Sorgfalt einer Erzählerin, sondern mit der Dringlichkeit einer Flüchtigen. Sie erzählte von sich, von ihrer Vergangenheit, von ihrer Familie, von ihrer Gabe. Sie sprach über ihren Vater, über seine Verhaftung, über das Gefühl der Isolation. Sie sprach über die Verzweiflung, die sie gekannt hatte, und die Hoffnung, die sie nie aufgegeben hatte.
+«Ich meine nicht, wo sie wohnen. Oder mit wem sie befreundet sind.» Serafina suchte nach Worten. «Ich meine... Carlos Silva. Du hast ihn gestern genannt. Seit dem 14. März im Aljube. Aber wer ist Carlos Silva? Hat er Kinder? Was hat er gern gegessen? Welches Lied hat er gesungen, wenn er glücklich war?»
 
-Joaquim lauschte aufmerksam, machte kleine Anpassungen am Sender. Sein Gesicht war konzentriert, aber als er sich umsah, sah Serafina in seinen Augen etwas, das sie nicht erwartet hatte: Stolz.
+«Ich weiß es nicht», sagte Joaquim.
 
-Sie sprachen fast eine Stunde lang, jede Geschichte ergänzte die andere, jede Erfahrung vertiefte das, was sie sagten. Und als sie fertig waren, schwiegen sie beide, lauschten auf das Radio, das nun wieder nur Rauschen produzierte – aber das Rauschen fühlte sich anders an als zuvor. Es war, als würde es mehr Tonvariationen haben, als würde es mehr in sich tragen.
+«Doch. Irgendjemand weiß es. Seine Frau weiß es. Seine Mutter.» Serafina beugte sich vor. «Wenn die Leute nur einen Namen hören, ist es eine Nachricht. Wenn sie hören, wer er ist, ist es ein Mensch. Und um einen Menschen kann man trauern. Für einen Menschen kann man kämpfen.»
 
-«Du denkst, es funktioniert?», fragte Joaquim.
+Joaquim sah sie lange an, im schwachen Schein der Petroleumlampe.
 
-Serafina schwieg, lauschte. «Ich höre etwas», sagte sie schließlich. «Sehr leise.»
+«Du willst Geschichten senden», sagte er.
 
-«Was?»
+«Ich will, dass sie nicht verschwinden», sagte Serafina. «Du hast mir erzählt, das Schlimmste im Gefängnis sei gewesen, dass du dachtest, niemand wisse, dass du da bist. Dass du nicht mehr existierst. Ein Name allein reicht nicht, damit man existiert. Man braucht eine Geschichte.»
 
-«Etwas, das klingt wie... etwas wie eine Antwort.»
+Er schwieg. Draußen zirpten die Grillen in den trockenen Gräsern. Irgendwo unten am Hügel bellte der Hund ohne Zähne, heiser und kraftlos.
 
-Joaquim musterte sie, seine Augen weit. «Eine Antwort?»
+«Und wer soll diese Geschichten erzählen?», fragte Joaquim leise. «Ich kann das nicht. Ich kann Namen nennen und Zahlen. Ich kann nicht... das, was du kannst.»
 
-«Ja», antwortete Serafina. «Sehr leise. Aber es ist da.»
+Serafina antwortete nicht.
 
-Er richtete das Gerät neu ein, Justierte den Empfangsbereich. «Jetzt.»
+Sie musste nicht antworten. Sie sah, dass er die Antwort kannte. Und sie sah, dass er Angst vor ihr hatte.
 
-Sie lauschten. Und wirklich – da war es. Ein kleines, zaghaftes Signal, das sich durch das Grundrauschen arbeitete. Nicht klar, aber präsent. Wie ein Funke, der hofft, zu einem Feuer zu werden.
+---
 
-«Es funktioniert», flüsterte Joaquim. «Es funktioniert wirklich.»
+Ihre Mutter merkte es, bevor Serafina es selbst wusste.
 
-Serafina fühlte, wie sich etwas in ihr auflöste – die Angst, die Spannung, die Zweifel. Sie hatte nicht nur gesendet. Sie hatte empfangen. Sie hatte geantwortet bekommen. Das Netzwerk war nicht länger nur ihre Idee – es war Realität.
+Es war an einem Sonntagmorgen Ende Juni. Serafina stand in der Küche und schnitt Brot für den Korb, den sie wie jeden Sonntag nach Benfica tragen würde, und ihre Mutter saß am Tisch und flickte ein Hemd. Es war eines der Hemden ihres Vaters. Sie flickte sie alle, eines nach dem anderen, obwohl sie wusste, dass er sie vielleicht nie wieder tragen würde. Das Paket, das sie jede Woche in der Rua Serpa Pinto abgab, enthielt immer ein frisches Hemd. Und jede Woche bekam sie das alte nicht zurück.
 
-«Und jetzt?», fragte sie. «Was tun wir jetzt?»
+«Die Klavierlehrerin», sagte Maria Varela, ohne vom Hemd aufzusehen. «Wie heißt sie noch gleich?»
 
-«Wir senden weiter», antwortete Joaquim. «Mehr. Täglich. Und wir hören zu. Wir lernen. Wir warten.»
+Serafina hielt mit dem Messer inne. «Dona... Amélia.»
 
-Er stand auf, ging zum Fenster, musterte die sich verdunkelnde Landschaft. «Es gibt hier draußen Menschen, die auf uns lauschen. Menschen, die genau wie wir sind – isoliert, verängstigt, aber hoffnungsvoll.»
+«Dona Amélia.» Ihre Mutter zog die Nadel durch den Stoff, langsam, gleichmäßig. «Komisch. Du hast mir im Februar gesagt, sie heiße Dona Luísa.»
 
-Serafina trat neben ihn, sah durch das Fenster. Die Dämmerung war vollständig, und die ersten Sterne begannen, zu erscheinen. «Und irgendwann», sagte sie leise, «werden wir sie finden.»
+Serafina legte das Messer hin.
 
-Joaquim nickte. «Oder sie uns.»
+Ihre Mutter flickte weiter. Ein Stich. Zwei Stiche. Drei.
 
-Sie blieben beide schweigend am Fenster stehen, während der Sender hinter ihnen weiter funktionierte, während das Leben der Welt um sie herum weiterging. Und Serafina wusste: Dies war erst der Anfang. Das Netzwerk würde wachsen, würde sich ausdehnen, würde Leben finden – und sie würde Teil davon bleiben, nicht als Sendende, sondern als Teil eines größeren Ganzen, das gerade erst zu atmen begann.
+«Ich habe gestern Nacht Radio gehört», sagte sie. «Das kleine, das in der Küche steht. Ich konnte nicht schlafen. Es war so heiß.» Ein Stich. «Und ich habe am Knopf gedreht. Einfach so. Und plötzlich war da eine Stimme.» Ein Stich. «Eine Männerstimme. Sie hat Namen gesagt. Und dann hat sie gesagt, die Uhr in der Rua da Prata gehe wieder.»
+
+Sie sah auf. Ihre Augen waren trocken und ruhig, und darunter lag etwas, das Serafina in ihren Ohren dröhnen hörte wie die Glocken der Sé.
+
+«Ich habe dich nicht gehört, Sera», sagte sie. «Nur ihn. Nicht dich.» Sie legte das Hemd auf den Tisch. «Heißt das, du hältst dein Versprechen?»
+
+«Ja», sagte Serafina. «Ich halte es.»
+
+«Gut.» Ihre Mutter nahm das Hemd wieder auf. «Und wie lange noch?»
+
+Serafina öffnete den Mund. Und schloss ihn wieder.
+
+Maria Varela nickte, langsam, als hätte sie genau diese Antwort erwartet. Sie zog die Nadel durch den Stoff, einen letzten Stich, und biss den Faden ab.
+
+«Dein Vater hat mir einmal etwas versprochen», sagte sie. «Kurz nach deiner Geburt. Er hat versprochen, dass er aufhört. Mit den Treffen in der Alfama. Mit den Flugblättern damals, unter der Republik, als es noch andere waren, gegen die er war. Er hat es versprochen, weil er dich im Arm hatte und Angst bekam.» Sie faltete das Hemd sorgfältig zusammen. «Er hat es zwei Jahre lang gehalten. Dann ist er nachts wieder aufgestanden.»
+
+«Warst du wütend?»
+
+«Ja.» Ihre Mutter legte das gefaltete Hemd auf den Stapel zu den anderen. «Und ich war erleichtert. Weil der Mann, der neben mir im Bett lag und schwieg, nicht der Mann war, den ich geheiratet hatte.» Sie stand auf und strich ihr Kleid glatt. «Ich werde dich nicht anlügen, Sera. Ich will nicht, dass du sprichst. Ich habe Angst, dass du sprichst. Aber wenn du sprichst, dann sprich so, dass es sich lohnt. Und sag mir vorher Bescheid. Damit ich nicht nachts in der Küche sitze und deine Stimme aus dem Radio höre und nicht weiß, ob ich sie je wieder in diesem Haus hören werde.»
+
+Sie ging zur Tür. Dort blieb sie stehen.
+
+«Und grüß Dona Amélia von mir», sagte sie. «Oder Dona Luísa. Oder wie auch immer der junge Mann heißt, der so schön mit Namen umgehen kann.»
+
+---
+
+Den Mann mit dem Peilwagen sah Serafina zum ersten Mal Mitte Juli.
+
+Es war ein Mittwochnachmittag, und sie war auf dem Weg nach Benfica, allein, mit dem Korb am Arm. Auf der Estrada de Benfica, kurz hinter den letzten Häusern der Stadt, stand ein Lastwagen am Straßenrand. Ein gewöhnlicher Lieferwagen, grau gestrichen, mit der Aufschrift einer Firma, die Seife herstellte. Doch auf dem Dach des Wagens war etwas angebracht, das kein Seifenhersteller brauchte. Ein Rahmen aus Metall, rund wie ein Rad, der sich langsam drehte.
+
+Zwei Männer saßen in der Fahrerkabine. Einer davon rauchte. Der andere hatte Kopfhörer auf.
+
+Serafina ging weiter, ohne den Schritt zu verlangsamen, ohne den Kopf zu drehen. Doch ihr Herz schlug so laut, dass sie meinte, die Männer müssten es durch den Kopfhörer hören.
+
+Joaquim wurde blass, als sie es ihm erzählte.
+
+«Ein Peilrahmen», sagte er. «Sie suchen eine Richtung. Mit einem einzigen Wagen bekommen sie nur eine Linie. Sie brauchen zwei. Oder drei. Dann haben sie einen Punkt.» Er stand auf und ging in der kleinen Kammer unter dem Dach auf und ab, zwei Schritte hin, zwei Schritte zurück. «Wenn sie einen Wagen an der Estrada de Benfica haben, haben sie vielleicht noch einen in Odivelas. Oder in Amadora. Und dann...»
+
+«Dann was?»
+
+Er blieb stehen. «Dann sind wir fertig.»
+
+Sie sendeten in dieser Woche nicht. Auch in der nächsten nicht. Joaquim fuhr jeden Tag mit der Straßenbahn durch die Vororte und suchte nach grauen Lieferwagen, und zweimal fand er einen, einmal in Lumiar, einmal am Campo Grande. Der Wagen in Lumiar stand vor einer Taverne, und die beiden Männer saßen drinnen und tranken Wein. Der Wagen am Campo Grande fuhr langsam um den Park herum, immer wieder, als hätte er sich verirrt.
+
+«Sie wissen nicht, wo wir sind», sagte Joaquim. «Noch nicht. Sie wissen nur, dass wir irgendwo im Nordwesten der Stadt sind. Sie suchen.»
+
+«Und wenn wir aufhören?»
+
+«Dann suchen sie weiter. Bis sie den nächsten finden. Und den nächsten.» Er setzte sich auf den Mahlstein und vergrub das Gesicht in den Händen. «Das ist das Problem, Serafina. Wir können nicht aufhören. Und wir können nicht weitermachen wie bisher.»
+
+Serafina setzte sich neben ihn.
+
+«Dann machen wir es anders», sagte sie.
+
+---
+
+Es war ihre Idee, aber es war seine Technik.
+
+Sie brauchten zwei Wochen, um es vorzubereiten. Joaquim baute einen zweiten, kleineren Sender, kaum größer als eine Zigarrenkiste, und versteckte ihn im Glockenturm einer verfallenen Kapelle in Carnide, drei Kilometer östlich der Mühle. Er verband ihn mit einer Uhr. Nicht irgendeiner Uhr. Es war Joaquims billige Taschenuhr mit dem gesprungenen Glas, die Serafina repariert und die sie gemeinsam umgebaut hatten, sodass sie zu einer bestimmten Zeit einen Kontakt schloss. Eine Weckuhr für einen Sender.
+
+«Wenn wir in der Mühle senden», erklärte Joaquim, «sendet die Kapelle gleichzeitig auf derselben Frequenz. Nur ein Rauschen, ein Pfeifen, nichts Verständliches. Aber für die Peilwagen sieht es aus, als kämen zwei Signale aus zwei Richtungen. Sie werden nicht wissen, welches das richtige ist.»
+
+«Und wenn sie die Kapelle finden?»
+
+«Dann finden sie eine kaputte Taschenuhr und ein paar Röhren in einem Glockenturm.» Er zuckte mit den Schultern. «Und keinen Menschen.»
+
+Sie testeten es in der ersten Augustnacht. Joaquim sendete aus der Mühle, nur Morsezeichen, nur drei Minuten. Serafina saß mit Antónios Holzkasten auf dem Schoß am Fuß des Hügels, bei Dona Rosa, die neben ihr auf ihrem Schemel saß und in die Nacht hinauslauschte, mit ihren trüben Augen. Und Serafina hörte im Kopfhörer zwei Signale, ineinander verwoben, wie zwei Stimmen, die gleichzeitig sprechen. Eines klar. Eines ein Rauschen.
+
+«Zwei», sagte Dona Rosa leise.
+
+Serafina sah sie erstaunt an. «Sie hören es?»
+
+«Ich höre nichts», sagte die alte Frau. «Aber ich spüre es. Wie zwei Mühlen, die gegeneinander mahlen.» Sie kicherte. «Mein Mann hätte es nicht verstanden. Aber dein Vater hätte gelacht.»
+
+---
+
+Die Nacht, in der Serafina ihr Versprechen brach, war der 15. August 1935, das Fest Mariä Himmelfahrt.
+
+Sie hatte es ihrer Mutter am Morgen gesagt. Sie hatte es in der Küche gesagt, während ihre Mutter Feigen schälte für den Kuchen, den man an diesem Feiertag in jedem Haus im Alentejo backte, auch in Lissabon, auch in einem Haus, in dem ein Mann fehlte.
+
+«Heute Nacht», hatte Serafina gesagt. «Um Mitternacht. Auf 7,23.»
+
+Ihre Mutter hatte die Feige in ihrer Hand angesehen, lange. Dann hatte sie genickt.
+
+«Ich werde in der Küche sitzen», hatte sie gesagt. «Und zuhören.»
+
+Nun saß Serafina in der kleinen Kammer unter dem Dach der Mühle. Joaquim heizte die Röhren vor. Es war heiß, selbst jetzt, um halb zwölf in der Nacht, und durch die Luke kam kein Lufthauch. Der Schweiß lief Serafina den Rücken hinunter. Vor ihr auf der Kiste stand das Mikrofon, das Joaquim aus dem alten Telefonhörer gebaut hatte. Es sah klein aus. Lächerlich klein. Wie konnte etwas so Kleines eine Stimme bis nach Spanien tragen?
+
+«Fünf Minuten», sagte Joaquim. «Nicht mehr. Ich sage dir, wenn es so weit ist.»
+
+«Ich weiß.»
+
+«Und wenn du nicht weiterweißt, hörst du einfach auf. Es gibt keinen Zwang. Es gibt kein Richtig oder Falsch.»
+
+«Ich weiß.»
+
+Er sah sie an. Und Serafina sah in seinem Gesicht die Angst, die er nicht aussprach. Nicht die Angst vor den Peilwagen. Eine andere. Die Angst, dass er sie in dieselbe Dunkelheit führte, aus der António ihn geholt hatte.
+
+«Joaquim», sagte sie. «Wir müssen testen. Einen echten Test. Nicht nur, ob das Signal stark genug ist. Sondern ob es jemand hört.»
+
+«Und was sollen wir senden?»
+
+«Die Wahrheit», sagte sie. «Wer wir sind. Warum wir hier sind.»
+
+Er nickte langsam.
+
+«Ich habe Angst», sagte Serafina leise.
+
+«Ich auch», sagte Joaquim. «Aber manchmal muss man über die Angst springen, um auf der anderen Seite anzukommen.»
+
+Er sah auf seine Uhr. Nicht auf die billige mit dem gesprungenen Glas, die steckte jetzt im Glockenturm in Carnide und wartete auf ihren Moment. Auf eine andere, eine geliehene, die Senhor Vitorino ihm gegeben hatte.
+
+Elf Uhr neunundfünfzig.
+
+Unten im Tal schlug die Glocke von Benfica. Und in der Ferne, im Osten, kaum hörbar, schlug eine zweite. Die Glocke der verfallenen Kapelle in Carnide hatte keinen Klöppel mehr. Doch Serafina meinte, sie trotzdem zu hören.
+
+Joaquim legte den Schalter um. Das rote Lämpchen glühte auf.
+
+Er nickte ihr zu.
+
+Und Serafina beugte sich vor, legte die Hand auf das Mikrofon, das kalt war und metallisch und sich unter ihren Fingern zu erwärmen schien, oder vielleicht bildete sie es sich ein, und begann zu sprechen.
+
+---
+
+Sie hatte sich nichts aufgeschrieben. Sie hatte sich vorgenommen, von Carlos Silva zu erzählen. Oder von dem Bruder von Senhor Vitorino in Peniche. Oder von der Frau mit dem Kind und den Papierschiffen. Doch als sie den Mund öffnete, kam etwas anderes heraus.
+
+«Es war einmal eine Uhr», sagte sie.
+
+Ihre Stimme klang fremd in ihren eigenen Ohren. Höher, als sie gedacht hatte. Dünner. Sie räusperte sich und sprach weiter.
+
+«Eine Standuhr in einem Laden in einer Stadt am Meer. Ihr Herz schlug so langsam, dass alle anderen Uhren ungeduldig wurden. Aber sie ging nie nach. Nie. Der Uhrmacher sagte, sie sei eben gelassen. Sie wisse, dass die Zeit ohnehin vergeht.»
+
+Sie holte Luft.
+
+«Eines Nachts kamen Männer in den Laden. Höfliche Männer, mit Hüten und Mänteln. Sie suchten etwas. Und weil sie es nicht fanden, nahmen sie den Uhrmacher mit. Und bevor sie gingen, hielten sie das Pendel der großen Uhr an. Weil sie glaubten, wenn das langsamste Herz stillsteht, dann stehen auch alle anderen still.»
+
+Joaquim saß neben ihr, ganz reglos. Er hatte die Augen geschlossen.
+
+«Aber die anderen Uhren tickten weiter», sagte Serafina. «Leiser. Verlorener. Aber sie tickten. Und am Morgen kam die Tochter des Uhrmachers und stieß das Pendel wieder an.»
+
+Ihre Stimme wurde fester. Sie spürte, wie die Worte nicht mehr aus ihrem Kopf kamen, sondern von irgendwo tiefer, aus der Brust, aus dem Bauch, aus dem Boden der Mühle, aus dem großen Mahlstein, der achtzehn Jahre lang stillgestanden hatte.
+
+«Ich bin diese Tochter», sagte sie. «Mein Vater heißt António Varela. Er ist Uhrmacher in der Rua da Prata. Er ist seit dem 23. Oktober im Aljube. Er hat nichts getan, außer Dinge zu reparieren. Uhren. Radios. Menschen, die den Mut verloren haben. Er hat ihnen Ohren gebaut. Und Stimmen.»
+
+Sie dachte an ihre Mutter in der Küche, vor dem kleinen Radio, mit einem Teller Feigenkuchen, den sie nicht anrühren würde.
+
+«Er mag Sardinen nur im Sommer», sagte sie. «Er sagt, im Winter schmecken sie nach Heimweh. Er summt, wenn er eine Uhr zusammensetzt, immer dasselbe Lied, und er weiß nicht, dass er summt. Er zieht die Uhr seines Vaters jeden Abend siebzehnmal auf. Er hat große Hände, zu große für einen Uhrmacher, und sie haben nie gezittert. Nicht ein einziges Mal. Nur in der Nacht, bevor sie ihn geholt haben.»
+
+Joaquim hob die Hand. Vier Minuten.
+
+Serafina sah es. Sie nickte.
+
+«Ich weiß nicht, ob er mich hört», sagte sie. «Ich weiß nicht, ob es im Aljube Radios gibt. Aber wenn irgendjemand dort ist, der zuhört – ein Wärter, ein Gefangener, irgendjemand –, dann sagt ihm: Die Uhr geht wieder. Sie geht, weil er sie gebaut hat. Und eine gute Uhr braucht den Uhrmacher nur am Anfang. Danach geht sie von selbst.»
+
+Sie holte Luft.
+
+«Hier spricht niemand», sagte sie. «Wer zuhört, ist nicht allein.»
+
+Joaquim legte den Schalter um. Das rote Lämpchen erlosch.
+
+---
+
+Es war still.
+
+So still, dass Serafina ihr eigenes Herz hörte, und das von Joaquim, und das leise Knistern der abkühlenden Röhren. Ihre Hände zitterten. Sie legte sie in den Schoß, um sie festzuhalten, und merkte, dass ihr Gesicht nass war. Sie wusste nicht, wann sie zu weinen begonnen hatte.
+
+Joaquim sagte nichts. Er saß nur da, mit geschlossenen Augen, und atmete.
+
+Dann öffnete er die Augen und griff nach dem Kopfhörer, der an Antónios Holzkasten hing. Er setzte ihn auf. Er drehte am Knopf, langsam, ganz langsam, über die Frequenzen, auf denen sie vereinbart hatten, nach Antworten zu lauschen, falls jemals jemand antwortete. 7,23. 7,25. 7,28.
+
+Serafina beobachtete sein Gesicht.
+
+Rauschen. Nur Rauschen. Das sah sie daran, wie sich seine Lippen aufeinanderpressten.
+
+7,31. 7,35.
+
+Er schüttelte den Kopf, kaum merklich.
+
+Natürlich, dachte Serafina. Natürlich antwortet niemand. Wer sollte antworten? Wer hatte einen Sender, außer ihnen? Und wer würde es wagen, damit zu antworten?
+
+Sie stand auf. Ihre Beine fühlten sich an wie Watte. Sie ging zur Luke und sah hinaus in die Nacht, auf die Sterne und den schwachen gelben Schimmer im Südosten, wo Lissabon lag, wo ihre Mutter jetzt in der Küche saß.
+
+«Serafina.»
+
+Sie drehte sich um.
+
+Joaquim saß ganz still, die Hand am Knopf, den Kopfhörer auf den Ohren. Seine Augen waren weit aufgerissen.
+
+«Komm her», flüsterte er.
+
+Sie kniete sich neben ihn. Er nahm einen der beiden Hörer vom Ohr und hielt ihn ihr hin, und sie presste ihn an ihr eigenes Ohr.
+
+Rauschen. Das große graue Meer.
+
+Und darin, so leise, dass sie zuerst glaubte, es sei nur das Knistern der Röhren: ein Pfeifen. Kurz. Lang. Kurz. Pause. Kurz. Kurz.
+
+Morsezeichen.
+
+Sie hatte das Alphabet gelernt, in den langen Abenden in der Mühle, Buchstabe für Buchstabe, bis sie es im Schlaf konnte. Sie hörte zu und übersetzte, flüsternd, Zeichen für Zeichen, und Joaquim schrieb mit einem Bleistiftstummel auf die Rückseite eines Mehlsacks.
+
+*J.*
+
+*E.*
+
+*V.*
+
+*O.*
+
+*U.*
+
+*S.*
+
+*Pause.*
+
+*E.*
+
+*N.*
+
+*T.*
+
+*E.*
+
+*N.*
+
+*D.*
+
+*S.*
+
+Joaquim starrte auf den Mehlsack. «Französisch», flüsterte er. «*Je vous entends.* Ich höre euch.»
+
+Das Pfeifen ging weiter. Schwach. Zögernd. Als ob die Hand, die die Taste drückte, zitterte.
+
+*B. E. R. L. I. N.*
+
+Dann brach es ab.
+
+Sie warteten. Fünf Minuten. Zehn. Joaquim drehte am Knopf, rauf und runter, über alle Frequenzen, die ihm einfielen. Doch es kam nichts mehr. Nur Rauschen.
+
+«Berlin», sagte Serafina. Ihre Stimme klang, als käme sie von weit her. «Das sind... wie viele Kilometer?»
+
+«Zweitausend», sagte Joaquim. «Mehr.» Er nahm den Kopfhörer ab und sah sie an, und in seinen Augen lag etwas, das sie noch nie darin gesehen hatte. Freude. Reine, ungetrübte Freude, gemischt mit einer Vorsicht, die sie beide kannten. «In einer klaren Sommernacht kann eine Kurzwelle von der oberen Atmosphäre zurückgeworfen werden. Wie ein Ball, der von der Decke abprallt. Sie springt. Über Berge. Über Länder. Ich habe es in Büchern gelesen. Ich habe es nie...» Er brach ab. «Ich habe nie geglaubt, dass es uns passiert.»
+
+«Jemand hat geantwortet», flüsterte Serafina. «Jemand da draußen hat geantwortet.»
+
+«Jemand in Berlin», sagte Joaquim. «Mitten in Hitlers Deutschland. Jemand hat dich gehört und den Mut gehabt zu antworten.»
+
+Sie sahen sich an.
+
+Und dann lachten sie. Beide gleichzeitig, laut, unvorsichtig, wie Kinder, und das Lachen hallte von den runden Steinwänden der Mühle wider, und unten am Fuß des Hügels, auf ihrem Schemel vor dem weißen Haus, wo sie in der warmen Nacht saß, weil sie in der Hitze nicht schlafen konnte, hörte Dona Rosa es und lächelte und flüsterte ihrem Hund ohne Zähne zu: «Sie mahlt.»
+
+---
+
+Serafina kam erst im Morgengrauen nach Hause.
+
+Die Rua da Prata lag still und grau, und in den Fenstern der Häuser brannte kein Licht. Nur oben in der Küche ihres eigenen Hauses brannte noch die Lampe.
+
+Ihre Mutter saß am Tisch, genau so, wie Serafina es sich vorgestellt hatte. Vor ihr stand das kleine Radio, ausgeschaltet. Daneben ein Teller mit Feigenkuchen, unberührt.
+
+Sie sah auf, als Serafina hereinkam.
+
+Lange sagte keiner von beiden etwas.
+
+Dann stand Maria Varela auf, kam um den Tisch herum und nahm ihre Tochter in die Arme. Sie hielt sie fest, so fest, dass es wehtat, so wie sie damals im Flur ihre Hand gehalten hatte, in der Nacht, als die Männer kamen.
+
+«Sardinen nur im Sommer», flüsterte sie in Serafinas Haar. «Im Winter schmecken sie nach Heimweh.»
+
+Ihre Stimme brach.
+
+Es war das erste Mal in Serafinas Leben, dass sie ihre Mutter weinen hörte.
+
+---
+
+# Kapitel 7: Der Dachboden in Berlin
+
+Anna Brenner ordnete die Welt in Mappen.
+
+Sie tat es beruflich, acht Stunden am Tag, sechs Tage die Woche, im Lesesaal und in den Magazinen des Preußischen Geheimen Staatsarchivs in Dahlem, einem mächtigen Backsteinbau mit hohen Fenstern und langen, kühlen Gängen, in denen es nach Papier und Staub und Bohnerwachs roch. Sie ordnete Urkunden aus dem vierzehnten Jahrhundert und Briefe von Kurfürsten und Steuerlisten von Dörfern, die es seit dem Dreißigjährigen Krieg nicht mehr gab. Sie legte sie in säurefreie Mappen, beschriftete die Mappen mit ihrer klaren, aufrechten Schrift, trug sie in die Findbücher ein und stellte sie in die Regale, wo sie warteten, auf einen Historiker, der sie in fünfzig Jahren vielleicht einmal brauchen würde, oder auf niemanden.
+
+Sie tat es auch privat. Sie hatte es immer getan, schon als Kind. Ihre Mutter hatte gelacht, wenn die kleine Anna ihre Murmeln nach Farben sortierte und ihre Bücher nach dem Alphabet und die Knöpfe in der Nähkiste nach Größe. *Du wirst mal Beamtin*, hatte ihre Mutter gesagt. *Oder Bibliothekarin. Oder eine von diesen Frauen, die in den Ämtern sitzen und Stempel drücken.*
+
+Ihre Mutter war 1924 gestorben, an einer Lungenentzündung, die man mit Geld hätte heilen können. Anna war zwölf gewesen. Seitdem ordnete sie die Welt in Mappen, weil es das Einzige war, was die Welt nicht durcheinanderbringen konnte.
+
+Und in einer dieser Mappen, ganz unten, ganz hinten, lag ihr Bruder Paul.
+
+---
+
+Paul war vier Jahre älter als sie, und er war das Gegenteil von ihr. Wo Anna ordnete, brachte Paul durcheinander. Wo Anna schwieg, redete Paul. Wo Anna Regeln befolgte, fragte Paul, wer sie gemacht hatte und warum.
+
+Er war Elektriker bei Siemens gewesen, in Siemensstadt, in den riesigen Hallen am Spandauer Schifffahrtskanal, und abends und an den Wochenenden war er Funker. Im Arbeiter-Radio-Bund, einem Verein von Männern und ein paar wenigen Frauen, die Radios selbst bauten, weil sie sich keine kaufen konnten, und die sich nachts über die Kurzwelle mit anderen Arbeitern in anderen Ländern unterhielten. Mit Bergleuten in Lothringen. Mit Hafenarbeitern in Antwerpen. Mit Studenten in Prag.
+
+Paul hatte den Sender auf dem Dachboden gebaut.
+
+Es war der Dachboden des Mietshauses in der Kastanienallee im Prenzlauer Berg, in dem sie mit ihrer Großmutter wohnten, seit der Vater im Krieg gefallen und die Mutter gestorben war. Ein langer, niedriger Raum unter den Dachschrägen, mit Wäscheleinen und alten Möbeln und Taubendreck auf den Bohlen, und in einer Ecke, hinter einem Verschlag aus Brettern, den Paul selbst gezimmert hatte, ein Tisch mit seinen Geräten. Die Antenne hatte er zwischen den Schornsteinen auf dem Dach gespannt, als Wäscheleine getarnt, und an manchen Abenden hängte die Großmutter tatsächlich Wäsche daran auf, ohne es zu wissen.
+
+Anna war oft mit ihm dort oben gewesen. Sie hatte auf einem alten Sessel mit herausquellender Polsterung gesessen und ihm zugesehen, und irgendwann hatte er ihr das Morsealphabet beigebracht. *Du hast ein gutes Gedächtnis*, hatte er gesagt. *Und eine ruhige Hand. Das ist alles, was man braucht.*
+
+Sie hatte es in drei Wochen gelernt. Er hatte drei Monate gebraucht.
+
+Im März 1933, eine Woche nach dem Reichstagsbrand, wurde der Arbeiter-Radio-Bund verboten. Zwei Wochen später kamen SA-Männer in die Kastanienallee und fragten nach Paul Brenner. Er war nicht da. Er war bereits auf dem Weg nach Prag, über das Erzgebirge, zu Fuß, mit einem Rucksack und einem gefälschten Ausweis, den ihm ein Kollege aus der Druckerei besorgt hatte.
+
+Den Sender hatte er zurückgelassen. Die SA-Männer hatten ihn nicht gefunden. Sie hatten nicht auf dem Dachboden gesucht, weil die Großmutter ihnen gesagt hatte, dort oben gebe es nur Tauben und Wäsche, und weil die Großmutter siebzig Jahre alt war und schwerhörig und so harmlos aussah wie eine Teekanne.
+
+Seit zwei Jahren saß Anna jeden Abend auf dem Dachboden und lauschte.
+
+Sie lauschte nach Prag. Nach einer Stimme, einem Zeichen, irgendeinem Lebenszeichen von Paul. Er hatte ihr eine Frequenz genannt, bevor er ging, und eine Uhrzeit. *Jeden ersten Sonntag im Monat, um elf Uhr nachts.* Sie hatte gelauscht. Jeden ersten Sonntag im Monat, um elf Uhr nachts, seit zwei Jahren.
+
+Er hatte nie gesendet.
+
+---
+
+Im Archiv gab es einen Mann, der Dr. Leopold Hirsch hieß und der Anna alles beigebracht hatte, was sie über Archive wusste.
+
+Er war Mitte fünfzig, klein und rundlich, mit einem grauen Spitzbart und einer Brille mit dicken Gläsern, hinter denen seine Augen riesig wirkten, wie die einer Eule. Er hatte im Krieg in Flandern gedient, als Leutnant, und dort ein Auge verloren, und das Glasauge, das er seitdem trug, war eine Spur zu hell, sodass er immer ein wenig verwundert aussah, als habe er gerade etwas Unerwartetes in einer Akte gefunden.
+
+Er war der beste Archivar, den Anna je gekannt hatte. Er konnte eine mittelalterliche Urkunde auf zehn Jahre genau datieren, indem er nur die Form der Buchstaben betrachtete. Er kannte die Bestände des Archivs so gut, dass er ohne Findbuch wusste, in welchem Regal, in welcher Mappe ein bestimmtes Schriftstück lag. Und er war Jude.
+
+Im April 1933, nach dem Gesetz zur Wiederherstellung des Berufsbeamtentums, hatte man alle jüdischen Beamten aus dem Archiv entlassen. Alle außer Dr. Hirsch. Er war Frontkämpfer gewesen. Er hatte ein Auge für das Vaterland gegeben. Für solche gab es eine Ausnahme.
+
+Er durfte bleiben. Aber man versetzte ihn in den Keller, in die Abteilung für Siegelabdrücke, einen fensterlosen Raum mit einer einzigen Glühbirne, in dem Tausende von Wachssiegeln in flachen Schubladen lagen und darauf warteten, katalogisiert zu werden. Eine Arbeit für Jahrzehnte. Eine Arbeit, bei der man niemandem begegnete.
+
+Anna besuchte ihn jeden Tag in der Mittagspause. Sie brachte ihm Kaffee aus der Kantine, in die er nicht mehr durfte, und sie setzte sich zu ihm an den langen Tisch zwischen den Siegelschubladen und aß ihr Butterbrot. Sie sprachen über Urkunden. Über Schriften. Über die Frage, ob ein Siegel aus dem dreizehnten Jahrhundert echt war oder eine Fälschung aus dem fünfzehnten.
+
+Sie sprachen nie über das andere. Bis zu jenem Tag im Juli 1935, an dem Anna mit dem Kaffee in den Keller kam und Dr. Hirsch nicht an seinem Tisch saß, sondern vor einer der offenen Schubladen stand, ein Siegel in der Hand, und weinte.
+
+---
+
+Es war kein lautes Weinen. Er stand nur da und sah auf das Siegel, und die Tränen liefen aus seinem einen echten Auge über die Wange in den grauen Bart. Das Glasauge blieb trocken und sah verwundert ins Leere.
+
+Anna stellte den Kaffee ab.
+
+«Herr Doktor?»
+
+Er drehte sich nicht um. Er hielt ihr nur das Siegel hin. Es war ein kleines, rundes Siegel aus dunkelrotem Wachs, an einer verblichenen Seidenschnur, und es zeigte einen Löwen und darüber, in gotischen Buchstaben, einen Namen, den Anna nicht lesen konnte.
+
+«Das ist das Siegel der jüdischen Gemeinde von Erfurt», sagte Dr. Hirsch. «Aus dem Jahr 1349. Aus dem Jahr, in dem man die Gemeinde ausgelöscht hat. Man hat ihnen die Schuld an der Pest gegeben. Man hat sie verbrannt, alle, an einem einzigen Tag im März.» Er drehte das Siegel in seinen Fingern. «Und dieses Siegel ist das Einzige, was von ihnen übrig ist. Kein Grab. Kein Name. Nur ein Stück Wachs mit einem Löwen darauf, das irgendein Stadtschreiber in eine Schublade gelegt hat, weil es ihm zu schade zum Wegwerfen war.»
+
+Er legte das Siegel vorsichtig zurück in die Schublade.
+
+«Heute Morgen hat man mir mitgeteilt», sagte er, «dass meine Ausnahme bald nicht mehr gilt. Es werde neue Gesetze geben. Im Herbst. Dann seien Frontkämpfer keine Frontkämpfer mehr. Dann seien sie nur noch Juden.»
+
+Er schloss die Schublade.
+
+«Ich habe sechsundzwanzig Jahre in diesem Haus gearbeitet, Fräulein Brenner», sagte er. «Ich habe die Geschichte dieses Landes in Mappen geordnet. Jede Urkunde. Jeden Brief. Jeden Kaufvertrag. Ich habe dafür gesorgt, dass nichts verloren geht.» Er drehte sich zu ihr um, und sein echtes Auge war rot, und sein Glasauge sah verwundert durch sie hindurch. «Und wer ordnet uns? Wer legt uns in eine Mappe? Wer sorgt dafür, dass wir nicht verloren gehen?»
+
+Anna hatte keine Antwort. Sie hatte für alles eine Mappe. Für das nicht.
+
+---
+
+In dieser Nacht saß sie wieder auf dem Dachboden.
+
+Es war heiß unter den Dachschrägen, so heiß, dass das Harz aus den Balken tropfte und die Tauben in den Ecken mit offenen Schnäbeln hechelten. Anna hatte das Dachfenster geöffnet, doch es kam kein Lufthauch herein, nur der Lärm der Stadt. Eine Straßenbahn, die unten in der Kastanienallee vorbeiquietschte. Ein Grammophon in einer Wohnung im Hinterhaus, das einen Schlager spielte, immer denselben. Männerstimmen aus dem Biergarten an der Ecke, die ein Lied grölten, das Anna nicht hören wollte und das man in diesem Sommer überall hörte.
+
+Sie setzte den Kopfhörer auf. Sie drehte am Knopf.
+
+Es war nicht der erste Sonntag im Monat. Paul würde nicht senden. Paul sendete nie. Doch Anna hatte sich angewöhnt, auch an den anderen Abenden zu lauschen. Nicht nach Prag. Nach irgendwo. Sie drehte langsam über die Frequenzen, wie man nachts durch eine fremde Stadt geht, ohne Ziel, nur um zu sehen, welche Fenster noch erleuchtet sind.
+
+Sie hörte Moskau, das in einem harten, knatternden Deutsch die Arbeiter der Welt zur Einheit aufrief. Sie hörte London, eine Tanzkapelle aus einem Hotel, mit gedämpften Trompeten. Sie hörte Rom, eine Rede, laut und triumphierend, über Abessinien. Sie hörte Straßburg, Paris, Brüssel. Sie hörte Funkamateure, die sich auf Englisch und Französisch und Esperanto ihre Rufzeichen und Wetterberichte zumorsten, als gäbe es auf der Welt nichts Wichtigeres als die Frage, ob es in Manchester regnete.
+
+Sie schrieb alles auf. In ein Heft. Mit Datum, Uhrzeit, Frequenz. Ordnung.
+
+Und dann, kurz nach Mitternacht, auf einer Frequenz, auf der sie noch nie etwas gehört hatte, hörte sie eine Stimme.
+
+Es war eine Mädchenstimme. Jung, hell, ein wenig zitternd. Sie sprach in einer Sprache, die Anna nicht sofort erkannte. Weich, mit vielen Zischlauten, mit Vokalen, die halb verschluckt wurden, wie Wellen, die sich am Strand brechen. Es klang wie Spanisch, aber nicht ganz. Wie Französisch, aber nicht ganz.
+
+Portugiesisch, dachte Anna.
+
+Sie hatte Romanistik studiert, drei Semester, bevor das Geld ausging und sie die Stelle im Archiv annahm. Sie konnte Spanisch lesen und Französisch sprechen und Latein übersetzen. Portugiesisch hatte sie nie gelernt. Doch die Sprache war ihr nicht ganz fremd. Einzelne Wörter tauchten aus dem Rauschen auf wie Steine aus einem Fluss. *Relógio*. Uhr. *Pai*. Vater. *Noite*. Nacht.
+
+Sie griff nach dem Bleistift. Ihre Hand zitterte.
+
+*António Varela*, sagte die Stimme. Ein Name. *Rua da Prata*. Eine Straße. *Aljube*. Ein Wort, das sie nicht kannte, und doch, an der Art, wie das Mädchen es aussprach, verstand sie es sofort. Es war ein Wort, wie man in Berlin *Columbiahaus* aussprach. Oder *Oranienburg*. Leise. Mit einer kleinen Pause davor.
+
+Anna verstand nicht alles. Sie verstand vielleicht ein Drittel. Doch sie verstand genug. Sie verstand, dass ein Mädchen, irgendwo weit weg, von seinem Vater sprach. Dass man ihn geholt hatte. Dass er Uhrmacher war. Dass er große Hände hatte, die nie gezittert hatten. Dass er Sardinen nur im Sommer aß.
+
+Das Letzte verstand sie nicht wirklich. *Sardinhas*. *Verão*. *Inverno*. *Saudade*. Sie schrieb es trotzdem auf, Buchstabe für Buchstabe, so wie sie es hörte.
+
+Und dann, am Ende, zwei Sätze, die sie zweimal hörte, weil das Mädchen sie langsam und deutlich sprach, als sollten sie besonders gut ankommen:
+
+*Aqui fala ninguém. Quem ouve não está sozinho.*
+
+Anna brauchte eine Weile. Dann schrieb sie die Übersetzung darunter, in ihrer klaren, aufrechten Schrift.
+
+*Hier spricht niemand. Wer zuhört, ist nicht allein.*
+
+---
+
+Die Stimme verstummte. Das Rauschen kam zurück.
+
+Anna saß regungslos auf dem alten Sessel mit der herausquellenden Polsterung. Ihr Herz schlug so heftig, dass sie den Kopfhörer kaum noch auf den Ohren spürte. Unten im Hinterhaus spielte das Grammophon immer noch denselben Schlager. Im Biergarten grölten die Männer.
+
+Sie sah auf den Tisch vor sich. Auf Pauls Sender.
+
+Sie hatte ihn nie benutzt. Nicht ein einziges Mal. Nur gelauscht. Paul hatte ihr gezeigt, wie er funktionierte, aber sie hatte ihn nie eingeschaltet. Es war verboten. Ohne Lizenz zu senden war schon vor 1933 verboten gewesen, und jetzt, wo es nur noch die Lizenzen gab, die die Partei vergab, war es mehr als verboten. Es war Wahnsinn.
+
+Sie dachte an Dr. Hirsch in seinem Keller, vor der Schublade mit dem Siegel.
+
+*Wer ordnet uns? Wer legt uns in eine Mappe?*
+
+Sie dachte an Paul, irgendwo in Prag, der seit zwei Jahren nicht sendete. Vielleicht konnte er nicht. Vielleicht hatte er keinen Sender. Vielleicht wartete er, wie sie, jeden ersten Sonntag im Monat darauf, dass jemand anderes den ersten Schritt tat.
+
+Sie dachte an das Mädchen in Portugal, das von seinem Vater gesprochen hatte, mit einer zitternden Stimme, in ein Mikrofon, irgendwo, in der Hoffnung, dass jemand zuhörte.
+
+Und jemand hörte zu.
+
+Anna Brenner, die die Welt in Mappen ordnete, die nie eine Regel gebrochen hatte, die nie zu spät zur Arbeit gekommen war und nie einen Stempel vergessen hatte, streckte die Hand aus und legte den Schalter an Pauls Sender um.
+
+Die Röhren glommen auf. Langsam. Zögernd. Wie Augen, die nach langem Schlaf erwachen.
+
+Sie hatte nur einen Augenblick, um sich zu entscheiden, in welcher Sprache. Nicht Deutsch. Deutsch war die Sprache der Männer im Biergarten. Nicht Portugiesisch. Sie konnte es nicht. Also Französisch. Die Sprache, in der die Funker der Welt sich unterhielten, wenn sie keine gemeinsame hatten. Die Sprache, in der Paul ihr die ersten Zeichen beigebracht hatte.
+
+Sie legte die Finger auf die Taste. Das Messing war warm von der Hitze des Tages.
+
+Kurz. Lang. Lang. Lang.
+
+*J.*
+
+Ihre Hand zitterte so sehr, dass das zweite Zeichen verwackelte. Sie hielt inne. Atmete. Sie dachte an Paul. *Eine ruhige Hand. Das ist alles, was man braucht.*
+
+*E.*
+
+*V. O. U. S.*
+
+*E. N. T. E. N. D. S.*
+
+Ich höre euch.
+
+Sie hätte aufhören sollen. Das wusste sie. Jedes Zeichen, das sie sendete, war ein Zeichen, das irgendjemand in einem Peilwagen auffangen konnte. Doch sie konnte nicht aufhören. Sie wollte, dass das Mädchen wusste, woher die Antwort kam. Dass es nicht irgendein Echo war, irgendein Funkamateur in Manchester. Dass es von dort kam, wo es am gefährlichsten war, eine Antwort zu geben.
+
+*B. E. R. L. I. N.*
+
+Dann legte sie den Schalter um. Die Röhren verglommen.
+
+Sie riss den Kopfhörer herunter, als hätte er sie verbrannt. Sie saß im Dunkeln, keuchend, schweißnass, und lauschte. Auf Schritte auf der Treppe. Auf ein Klopfen an der Tür. Auf das Quietschen von Bremsen unten auf der Kastanienallee.
+
+Doch es kam nichts. Nur die Straßenbahn. Das Grammophon. Die Männer im Biergarten, die jetzt ein anderes Lied sangen, ein Volkslied, schief und sentimental.
+
+Anna saß bis zum Morgengrauen auf dem Dachboden. Dann ging sie hinunter in die Wohnung, wusch sich das Gesicht, zog ihr graues Kostüm an und fuhr mit der S-Bahn nach Dahlem, ins Archiv, wo sie pünktlich um acht Uhr ihre Stempelkarte in die Uhr am Eingang steckte.
+
+Sie kam nie zu spät. Nicht einmal an diesem Tag.
+
+---
+
+In der Mittagspause ging sie in den Keller.
+
+Dr. Hirsch saß an seinem langen Tisch zwischen den Siegelschubladen und katalogisierte. Er sah auf, als sie hereinkam, und sein Glasauge blickte verwundert, wie immer.
+
+Anna stellte den Kaffee ab. Dann setzte sie sich ihm gegenüber und legte etwas auf den Tisch.
+
+Es war eine Mappe. Eine leere, säurefreie Archivmappe aus grauem Karton, wie sie zu Tausenden in den Regalen über ihnen standen. Auf dem Deckel hatte sie in ihrer klaren, aufrechten Schrift eine Beschriftung angebracht.
+
+*Bestand: Stimmen.*
+
+*Laufende Nummer 1.*
+
+*Lissabon, 15. August 1935. António Varela, Uhrmacher.*
+
+Dr. Hirsch sah lange auf die Mappe. Dann schlug er sie auf. Darin lag ein einzelnes Blatt. Ihre Abschrift dessen, was sie in der Nacht gehört hatte. Die portugiesischen Wörter, Buchstabe für Buchstabe, wie sie sie verstanden hatte. Und darunter ihre Übersetzung, soweit sie sie hatte machen können, mit Lücken und Fragezeichen.
+
+*Er hat große Hände, zu große für einen Uhrmacher. Sie haben nie gezittert. Er isst Sardinen nur im Sommer. Im Winter schmecken sie nach* – und dann eine Lücke und das Wort *saudade* und drei Fragezeichen.
+
+Dr. Hirsch las es zweimal. Dann sah er auf.
+
+«Saudade», sagte er leise. «Das ist ein portugiesisches Wort, Fräulein Brenner. Es lässt sich nicht übersetzen. Es bedeutet Sehnsucht. Aber nicht nur. Es bedeutet die Sehnsucht nach etwas, das man verloren hat und von dem man weiß, dass es nie wiederkommt. Und gleichzeitig die Hoffnung, dass es doch wiederkommt.» Er strich mit dem Finger über das Blatt. «Im Winter schmecken sie nach Heimweh. So würde ich es übersetzen.»
+
+Er klappte die Mappe zu und schob sie über den Tisch zurück zu ihr.
+
+«Woher haben Sie das?»
+
+Anna sagte nichts.
+
+Dr. Hirsch nickte langsam, als hätte er die Antwort bereits verstanden. Er nahm seine Brille ab und putzte sie mit einem Taschentuch, sorgfältig, Glas für Glas, und Anna sah, dass seine Hände dabei zitterten.
+
+«Sie wissen, dass das gefährlich ist», sagte er.
+
+«Ja.»
+
+«Sie wissen, dass Sie Ihre Stelle verlieren können. Oder mehr als Ihre Stelle.»
+
+«Ja.»
+
+«Und Sie wissen, dass ein Archiv nur dann ein Archiv ist, wenn es geordnet ist. Wenn es Findbücher gibt. Wenn jemand in fünfzig Jahren weiß, wo er suchen muss.»
+
+Anna sah ihn an. «Deshalb bin ich hier, Herr Doktor.»
+
+Er setzte die Brille wieder auf. Er sah sie an, mit seinem einen roten Auge und seinem verwunderten gläsernen, und dann geschah etwas, das Anna in drei Jahren, in denen sie ihn kannte, noch nie gesehen hatte. Er lächelte. Es war ein kleines, schiefes, ungläubiges Lächeln, das sich in seinem grauen Bart verlor.
+
+«Laufende Nummer eins», sagte er. «Sie haben ein ganzes Archiv vor sich, Fräulein Brenner. Und es hat noch kein einziges Findbuch.»
+
+Er griff unter den Tisch und holte ein Heft hervor. Es war ein leeres Findbuch, wie sie sie im Archiv verwendeten, mit Spalten für Signatur, Datum, Inhalt und Bemerkungen. Er legte es neben die Mappe.
+
+«Ich werde nicht mehr lange hier sein», sagte er. «Im Herbst, haben sie gesagt. Aber bis dahin kann ich Ihnen zeigen, wie man ein Archiv anlegt, das niemand finden soll. Wie man Signaturen vergibt, die nur der versteht, der den Schlüssel kennt. Wie man Mappen so beschriftet, dass sie aussehen wie Steuerlisten aus dem achtzehnten Jahrhundert.» Er tippte auf das Findbuch. «Das habe ich in sechsundzwanzig Jahren gelernt. Es wäre schade, wenn es verloren ginge.»
+
+---
+
+Im September 1935, auf dem Reichsparteitag in Nürnberg, wurden die neuen Gesetze verkündet. Im November galten sie. Ende Dezember räumte Dr. Leopold Hirsch seinen Tisch im Keller zwischen den Siegelschubladen. Niemand verabschiedete ihn. Nur Anna stand an der Tür des Archivs, als er mit einem kleinen Pappkarton unter dem Arm hinaus in den Schnee trat. Sie gab ihm die Hand, und er hielt sie einen Augenblick fest.
+
+«Vergessen Sie das Findbuch nicht», sagte er.
+
+«Nie.»
+
+Er nickte. Dann ging er die Treppe hinunter, ein kleiner, rundlicher Mann mit einem grauen Spitzbart und einem verwunderten Glasauge, und verschwand im Schneetreiben der Archivstraße.
+
+Das Siegel der Gemeinde von Erfurt lag noch in seiner Schublade. Anna hatte es katalogisiert, mit seiner Hilfe, in seinen letzten Wochen. Signatur, Datum, Inhalt, Bemerkungen. In der Spalte Bemerkungen hatte er selbst etwas hineingeschrieben, in seiner kleinen, altmodischen Sütterlinschrift.
+
+*Sie waren da.*
+
+---
+
+In der Mappe auf dem Dachboden in der Kastanienallee, versteckt in einem alten Koffer zwischen Pauls Werkzeugen, lagen bis Weihnachten 1935 elf Blätter. Laufende Nummer eins bis elf.
+
+Elf Nächte, in denen das Mädchen aus Lissabon gesendet hatte. Elf Geschichten. Von einem Uhrmacher. Von einer Frau mit einem Kind, die Papierschiffe auf einen Fluss setzte. Von einem Schuster mit einem lahmen Bein. Von einem Mann, der sich *Niemand* nannte und monatelang nicht gesprochen hatte. Von einer alten, fast blinden Frau, die eine Mühle besaß, die sich nicht mehr drehte und doch mahlte.
+
+Anna hatte nicht auf jede Sendung geantwortet. Nur auf drei. Immer kurz. Immer auf Französisch. Immer mit demselben Satz, der allmählich zu ihrem Namen wurde, so wie *Niemand* der Name des Mannes in Lissabon war.
+
+*Je vous entends.*
+
+Ich höre euch.
+
+Am ersten Sonntag im Januar 1936, um elf Uhr nachts, saß sie wieder auf dem Dachboden, im Mantel, mit Handschuhen, weil die Kälte durch die Dachziegel kroch und ihr Atem in der Luft gefror. Sie drehte auf Pauls Frequenz. Nach Prag.
+
+Rauschen. Wie immer.
+
+Sie wartete. Zehn Minuten. Zwanzig.
+
+Dann, zum ersten Mal seit fast drei Jahren, legte sie den Schalter an Pauls Sender um, ohne dass sie vorher jemanden gehört hatte. Sie legte die Finger auf die Taste. Und sie morste, langsam, sorgfältig, mit ruhiger Hand, auf die Frequenz, auf der Paul ihr versprochen hatte zu antworten:
+
+*Ich höre. Ich bin noch hier. Ich habe angefangen.*
+
+Sie schaltete ab und lauschte.
+
+Er antwortete nicht.
+
+Aber Anna Brenner, die die Welt in Mappen ordnete, nahm ein neues Blatt aus dem Koffer, schrieb in ihrer klaren, aufrechten Schrift das Datum und die Uhrzeit und die Frequenz darauf, und darunter, in die Spalte Bemerkungen, einen einzigen Satz, den sie von einem kleinen, rundlichen Mann mit einem Glasauge gelernt hatte.
+
+*Ich war da.*
 
 ---
 
