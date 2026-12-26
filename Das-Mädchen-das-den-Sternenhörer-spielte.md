@@ -304,47 +304,288 @@
 
 # Kapitel 1: Der Bernstein-Herbst
 
-Lissabon im Herbst 1934 lag wie ein schwerer, bernsteinfarbener Mantel über der Stadt. Der Tag neigte sich seinem Ende zu, und der Himmel zog sich zusammen in einer Farbe zwischen verbranntem Orange und tieftraurigem Purpur. Von ihrem Fenster aus, im dritten Stock des Uhrmachershauses am Rua da Prata, sah Serafina auf die Dächer unten, auf die Kieselsteine der Gassen, auf das flackernde Licht der Laternen, die wie kleine Feuerwürmer durch die Straßen krochen.
+Lissabon lag im Herbst 1934 unter dem Abendlicht wie unter einem schweren, bernsteinfarbenen Mantel. Der Tag neigte sich seinem Ende zu, und der Himmel über dem Tejo zog sich zusammen in einer Farbe zwischen verbranntem Orange und tieftraurigem Purpur. Von ihrem Fenster im dritten Stock des Uhrmacherhauses in der Rua da Prata sah Serafina hinab auf die Dächer, auf das schwarz-weiße Pflaster der Gassen, auf die Laternen, die eine nach der anderen aufflackerten und wie kleine Leuchtkäfer die Straßen hinunterkrochen, bis zum Wasser.
 
-Sie war sechzehn Jahr alt geworden, zählte aber längst nicht mehr nur an ihren Fingern. Es war, als hätte die Zeit in Lissabon eine andere Dichte, eine andere Schwere. Hier verging jede Stunde wie ein Tropfen Honig, der sich langsam über eine Holzplatte zieht – süß, aber auch klebrig, unerlässlich.
+Sie war im Sommer sechzehn geworden. Doch sie zählte ihr Leben längst nicht mehr in Jahren. Sie zählte es in Geräuschen. Es war, als hätte die Zeit in Lissabon eine andere Dichte, eine andere Schwere als anderswo. Hier verging jede Stunde wie ein Tropfen Honig, der sich langsam über eine Holzplatte zieht – süß, aber zäh, und am Ende blieb immer etwas an den Fingern kleben.
 
-Serafina schlug die Fenster auf. Der Abendwind trug den Geruch von Meersalz und etwas Anderem, etwas Räudigerem, das von den Kais herüberschwebte: Kohle, nasses Tuch, die immer gleiche Mischung aus Verzweiflung und Hoffnung, die jede Hafenstadt dieser Welt trug. Ihre Mutter arbeitete noch in der Küche unten, das Klappern von Geschirr und das Murmeln eines alten Liedes drangen leise nach oben. Ihr Vater war bereits ins Bett gegangen – oder vielmehr, er hatte sich in die Werkstatt zurückgezogen, hinter der verschlossenen Tür, die er seit drei Nächten nicht mehr geöffnet hatte.
+Im Haus ihres Vaters war die Zeit nie still. Sie tickte aus jeder Wand. Zweiundvierzig Uhren hingen im Laden im Erdgeschoss, Serafina hatte sie als Kind gezählt, wieder und wieder, und sie kannte jede einzelne an ihrer Stimme: die hohe, nervöse Taschenuhr des Notars, die seit Wochen auf ihre Abholung wartete; die schwere Standuhr aus Porto mit dem Pendel, das klang wie ein Herz, das zu langsam schlug; die kleine französische Reiseuhr, die immer eine halbe Sekunde zu früh war, als könne sie es nicht erwarten. Zusammen ergaben sie ein Rauschen, das andere Menschen nach einer Weile nicht mehr hörten. Serafina hörte es immer.
 
-»Sieh ihn dir an, Serafina«, hatte ihre Mutter gesagt, als sie zum letzten Mal von seiner Verhaftung sprach. «Er hört auf die Zeit. Aber die Zeit hört nicht auf ihn.»
+Sie öffnete die Fensterflügel. Der Abendwind trug den Geruch von Meersalz herein und darunter etwas Raueres, das von den Kais herüberwehte: Kohle, nasses Tuch, Fisch, Teer, die immer gleiche Mischung aus Aufbruch und Ankunft, die jede Hafenstadt dieser Welt mit sich trug. Unten in der Küche klapperte ihre Mutter mit dem Geschirr und summte ein altes Lied aus dem Alentejo, eines dieser Lieder, die keinen Anfang und kein Ende hatten, sondern einfach weiterliefen, wie Wasser.
 
-Serafina kannte dieses Gefühl. Es war ihr eigen, diese Stimme in sich, diese Melodie, die begann, wenn sie stillstand und die Welt um sich herum vergessen ließ. Sie musste nicht singen – sie musste nur zuhören. Und wenn sie zuhörte, dann geschah etwas Eigenartiges: Die Luft um sie herum wurde dichter, die Farben intensiver, und jede Geschichte, die sie je gehört hatte, formte sich in ihrem Kopf zu einer neuen, eigenen Melodie. Es war keine Wahl. Es war, als würde ihr Körper atmen, und die Geschichten wären der Atem, der durch sie hindurchströmte.
+Und unter allem, unter dem Ticken und dem Summen und dem Wind, lag das andere Geräusch.
 
-Draußen begann die Stadt, ihre Nachtroutine einzuschlagen. Ein Mann zog einen Wagen voller Holzkloben vorbei, sein Ruf hallte wider: «Feuerholz! Feuerholz für die kalte Nacht!» Eine Gruppe Jugendlicher lachte in einer Ecke, und ein Hund bellte irgendwo in der Ferne. Über allem schwebte der Geruch von Café und etwas Röstendem aus den zahlreichen Cafés der Stadt.
+Es kam aus der Werkstatt.
 
-Serafina zog sich einen alten Schal um die Schultern, obwohl der Herbst noch mild war. Sie wusste, dass sie gleich gehen würde. Nicht fort – nie fort, nicht wirklich. Aber sie brauchte Luft, brauchte den Kontakt zu den Menschen, zu den Geschichten, die sich in den Ecken und Kanten der Stadt ergaben.
+Seit drei Nächten hatte ihr Vater die Tür zur hinteren Werkstatt nicht mehr offen gelassen. Früher hatte sie immer offen gestanden, einen Spalt breit, und Serafina hatte als Kind stundenlang auf der Schwelle gesessen und zugesehen, wie seine großen, behutsamen Hände in das Innere der Uhren griffen, als griffe er in ein schlafendes Tier. Jetzt war sie verschlossen. Und dahinter, wenn das Haus still wurde, war ein leises, an- und abschwellendes Pfeifen zu hören, ein Knistern wie von trockenem Laub, und manchmal, ganz kurz, eine Stimme. Keine Stimme aus diesem Haus. Keine Stimme aus dieser Stadt.
 
-Sie stieg die Treppen hinunter, jeder Schritt hallte leicht nach, und sie lauschte dem Geräusch ihrer eigenen Schritte als wären es Takte in einer Melodie, die nur sie hören konnte. Unten im Erdgeschoss angelangt, öffnete sich ihnen die Tür entgegen, und das Leben der Stadt stürzte herein wie eine Flut.
+Serafina hatte nicht gefragt. In Lissabon lernte man früh, nicht zu fragen.
 
-Ihr Vater stand am Ladentisch, das Gesicht ins dunkle Holz gebeugt, die Hände um eine alte Uhr wickelnd, deren Zeiger stillstanden. Er trug seine Arbeitskittelschicht, ölig und weich an den Ellbögen, und seine Augen – Serafina hatte sie oft genug beobachtet – wirkten tiefer als sonst, als hätte Schlaf sie nicht erreicht.
+---
 
-»Du bist spät dran, Sera«, sagte er ohne aufzusehen. Seine Stimme war rau, wie Sandpapier über Holz.
+Sie war zwölf gewesen, als sie zum ersten Mal verstanden hatte, was mit ihr anders war.
+
+Es war an einem Markttag gewesen, auf der Praça da Figueira, zwischen Körben voller Kohl und Sardinen. Eine alte Frau aus der Beira hatte Serafina ein Stück Brot geschenkt und dabei, mehr zu sich selbst als zu dem Mädchen, von ihrem Sohn erzählt, der nach Brasilien gegangen war und nie geschrieben hatte. Drei Sätze, vielleicht vier. Mehr nicht.
+
+Doch Serafina hatte die Geschichte mit nach Hause getragen wie einen Stein in der Tasche. In der Nacht hatte sie wach gelegen, und die Geschichte war in ihr gewachsen. Sie hatte das Schiff gesehen, mit dem der Sohn gefahren war, den rostigen Schornstein, die Taue. Sie hatte gesehen, wie er an der Reling stand und sich nicht umdrehte, weil er Angst hatte, sonst nicht fahren zu können. Sie hatte die Briefe gesehen, die er in Santos in einer Pension schrieb und nie abschickte, weil er sich schämte, dass er noch nichts geworden war.
+
+Am nächsten Morgen hatte sie ihrer Mutter die Geschichte erzählt, beim Frühstück, zwischen Kaffee und Brot. Und ihre Mutter hatte aufgehört zu kauen und sie lange angesehen.
+
+«Woher weißt du das alles, Sera?»
+
+«Ich weiß es nicht», hatte Serafina gesagt. «Ich höre es nur.»
+
+So war es geblieben. Die Menschen erzählten ihr Bruchstücke, und Serafina hörte den Rest. Nicht als Wahrheit, das wusste sie. Aber als etwas, das der Wahrheit näher war als das, was die Leute laut aussprachen. Und wenn sie die Geschichten dann weitergab, an ihre Mutter, an die Nachbarskinder, an die Wäscherin im Hof, dann geschah etwas Seltsames: Die Menschen wurden still. Sie hörten zu, als hätte man ihnen etwas zurückgegeben, das sie verloren hatten.
+
+Ihr Vater hatte es einmal, in einer der seltenen Nächte, in denen er von sich aus sprach, so genannt: «Du bist wie ein Sender, Sera. Du nimmst auf, was in der Luft liegt, und schickst es weiter. Nur stärker.»
+
+Sie hatte damals nicht gewusst, was ein Sender war. Jetzt, mit sechzehn, wusste sie es. Und sie wusste auch, dass man in Portugal vorsichtig sein musste mit allem, was sendete.
+
+---
+
+Als die Glocken der Sé sieben schlugen, stieg Serafina die schmale Treppe hinunter. Die Stufen knarrten unter ihren Füßen, jede auf ihre eigene Weise, und sie lauschte ihnen wie Takten einer Melodie, die nur sie kannte: die dritte Stufe hoch und klagend, die siebte dumpf, die zehnte mit einem Seufzer, als wäre sie müde vom vielen Getretenwerden.
+
+Im Laden brannte nur die Lampe über dem Ladentisch. Ihr Vater saß darüber gebeugt, eine alte Taschenuhr in den Händen, deren Zeiger stillstanden. Er trug den grauen Arbeitskittel, der an den Ellbogen glänzte und nach Uhrenöl roch, und die Lupe klemmte in seinem rechten Auge, sodass sein Gesicht schief und fremd aussah. Er war ein großer Mann, António Varela, zu groß eigentlich für einen Uhrmacher, und er bewegte sich durch seinen engen Laden, als hätte er Angst, etwas zu zerbrechen. Seine Augen wirkten tiefer als sonst, die Schatten darunter dunkler, als hätte der Schlaf ihn seit Tagen nicht mehr erreicht.
+
+«Du bist spät dran, Sera», sagte er, ohne aufzusehen. Seine Stimme war rau, wie Sandpapier über Holz.
 
 «Ich wollte nur die Nacht einfangen, Vater», antwortete sie und trat näher. «Sie ist besonders heute.»
 
-Er blickte auf, und für einen Moment trafen sich ihre Blicke – zwei Menschen, die beide wussten, dass etwas in der Luft lag, etwas Unausgesprochenes, das schwerer war als jede Uhr, die er je repariert hatte.
+Er nahm die Lupe aus dem Auge und blickte auf. Für einen Moment trafen sich ihre Blicke, und Serafina sah darin etwas, das sie nicht kannte. Keine Müdigkeit. Etwas anderes. Etwas, das sie an die Tiere erinnerte, die man nachts auf den Landstraßen im Licht der Scheinwerfer erwischt, wenn sie nicht wissen, ob sie fliehen oder stehen bleiben sollen.
 
-«Die Nacht ist immer besonders, Sera. Das ist das Eine, das wir alle teilen.»
+«Die Nacht ist immer besonders, Sera», sagte er leise. «Das ist das Einzige, was wir alle teilen. Die Reichen und die Armen. Die in den Palästen und die in den Zellen. Alle haben dieselbe Nacht.»
 
-Er stand auf und ging zur Tür, zog einen Mantel über seine Schultern. «Ich muss gehen. Es ist... notwendig.»
+Er legte die Taschenuhr zurück auf das grüne Filztuch. Seine Finger zitterten, ganz leicht. Serafina hatte die Hände ihres Vaters nie zittern sehen. Nicht ein einziges Mal in sechzehn Jahren.
 
-«Wo hin?» fragte sie, auch wenn sie bereits die Antwort wusste. «Nach Alfama? Zum Fluss?»
+«Welche ist das?», fragte sie und deutete auf die Uhr.
 
-Er schwieg. Draußen begann der Regen, leise erste Tropfen gegen das Pflaster, ein Vorspiel zu dem, was kommen würde. Er öffnete die Tür, und der Lärm der Stadt traf ihn voll.
+«Die von Senhor Mendes. Aus der Rua dos Fanqueiros.» Er strich mit dem Daumen über das Gehäuse. «Er hat sie vor drei Wochen gebracht. Er wird sie nicht mehr abholen.»
+
+«Warum nicht?»
+
+Ihr Vater antwortete nicht. Er sah auf die stehenden Zeiger, als könnte er sie mit Blicken wieder in Gang setzen. Und Serafina, die Bruchstücke hörte und den Rest ergänzte, hörte in seinem Schweigen die ganze Geschichte: einen Mann mit grauem Bart, der zu laut in einem Café gesprochen hatte. Zwei Herren in Gabardinemänteln am Nebentisch. Eine Tür, an die nachts geklopft wird.
+
+Sie wusste, wer die Männer in den Gabardinemänteln waren. Jeder in Lissabon wusste es, auch wenn niemand den Namen aussprach. Die Polizei, die keine Uniformen trug. Die Polizei, die nicht nach Dieben suchte, sondern nach Gedanken.
+
+---
+
+Die Werkstatt hinter dem Laden war ein schmaler, langer Raum mit einem einzigen Fenster zum Hof. Serafina kannte jeden Winkel: die Werkbank mit den hundert kleinen Schubladen, in denen Schrauben, Federn, Unruhen und Zahnräder nach einem System lagen, das nur ihr Vater verstand; das Regal mit den Uhrgehäusen, die auf ihr zweites Leben warteten; der alte Ofen, auf dem im Winter immer eine Kanne Kaffee stand.
+
+An diesem Abend, zum ersten Mal seit drei Tagen, schloss ihr Vater die Tür auf.
+
+«Komm», sagte er nur.
+
+Auf der Werkbank, wo sonst die Uhren lagen, stand ein Kasten aus dunklem Holz, nicht größer als ein Brotlaib. Auf der Vorderseite waren zwei schwarze Drehknöpfe angebracht und eine kleine, runde Skala mit Zahlen, die Serafina nichts sagten. Aus der Rückseite liefen Drähte, und einer davon führte durch einen Spalt im Fensterrahmen hinaus in den Hof, wo er, wie Serafina später sehen würde, an der Wäscheleine der Nachbarin entlanglief, unsichtbar zwischen den Laken.
+
+«Was ist das?», flüsterte sie.
+
+«Ein Ohr», sagte ihr Vater. «Ein Ohr für die Welt.»
+
+Er setzte sich auf den Schemel und drehte vorsichtig an einem der Knöpfe. Zuerst kam nur Rauschen, ein breites, graues Rauschen wie die Brandung bei Cascais in einer Winternacht. Dann pfiff es, hoch und klagend. Dann wieder Rauschen. Und dann, aus dem Nichts, so klar, als stünde der Mann neben ihnen in der Werkstatt, eine Stimme.
+
+Sie sprach Französisch. Serafina verstand nur einzelne Wörter, *Paris*, *ce soir*, *les ouvriers*. Doch sie verstand den Klang. Es war der Klang eines Menschen, der sprechen durfte, ohne sich umzusehen.
+
+Ihr Vater drehte weiter. Eine Frau sang auf Englisch, begleitet von einem Klavier. Ein Mann las auf Spanisch Nachrichten vor, schnell und erregt, aus Madrid. Ein Orchester spielte etwas, das wie ein Gewitter klang. Und zwischen allem das Rauschen, das große, graue Meer, aus dem die Stimmen auftauchten wie Inseln.
+
+Serafina hatte das Gefühl, dass ihr der Boden unter den Füßen weggezogen wurde. All die Jahre hatte sie die Geschichten der Menschen in den Gassen von Lissabon gehört. Und jetzt, in diesem kleinen Holzkasten, war die ganze Welt. Hunderte Stimmen, Tausende, die durch die Nacht reisten, über Berge und Grenzen und Meere, und niemand konnte sie aufhalten.
+
+«Wie ist das möglich?», fragte sie.
+
+«Wellen», sagte ihr Vater. «Unsichtbare Wellen. Sie sind überall, Sera. In diesem Raum. In deinem Haar. In der Luft, die du atmest. Man braucht nur das richtige Ohr, um sie zu hören.» Er lächelte, zum ersten Mal an diesem Abend. «Wie bei dir. Du hörst auch Dinge, die andere nicht hören.»
+
+«Ist es verboten?»
+
+Das Lächeln verschwand. Er drehte den Knopf zurück, bis nur noch Rauschen kam, und dann schaltete er den Apparat aus. In der plötzlichen Stille hörte Serafina die zweiundvierzig Uhren im Laden, wie sie gegen die Dunkelheit anticken.
+
+«Zuhören ist nicht verboten», sagte er langsam. «Noch nicht. Aber das hier ist nicht nur zum Zuhören.»
+
+Er hob den Deckel des Kastens an. Darunter, zwischen den glimmenden Röhren, war ein zweites Gerät eingebaut, kleiner, mit einer Taste aus Messing.
+
+«Damit kann man antworten.»
+
+---
+
+Er erzählte ihr nicht alles in dieser Nacht. Das tat er nie, nicht einmal später, in den Briefen, die nie ankamen. Aber er erzählte ihr genug.
+
+Es gab Menschen in Lissabon, sagte er, die nicht schweigen wollten. Studenten, Arbeiter von den Docks, ein paar Lehrer, ein Buchhändler aus dem Chiado. Sie trafen sich in einer Taverne in der Alfama, hinter dem Kastell, und sie tauschten Nachrichten aus, die in keiner Zeitung standen. Wer verhaftet worden war. Wohin man ihn gebracht hatte. Welche Familie Hilfe brauchte. Und manchmal, wenn es wichtig war, schickte jemand diese Nachrichten hinaus. Nach Madrid. Nach Paris. Damit die Welt wusste, was in Portugal geschah, auch wenn Portugal selbst es nicht wissen durfte.
+
+«Und du?», fragte Serafina. «Was tust du?»
+
+«Ich repariere Dinge», sagte ihr Vater. «Das ist alles, was ich kann. Uhren. Radios. Manchmal Menschen, die den Mut verloren haben.» Er strich ihr eine Haarsträhne aus der Stirn, eine Geste, die er zuletzt gemacht hatte, als sie noch klein gewesen war. «Ich baue ihnen Ohren. Und Stimmen.»
+
+«Senhor Mendes», sagte Serafina. «Er war einer von ihnen.»
+
+Ihr Vater nickte.
+
+«Und jetzt suchen sie die anderen.»
+
+Er nickte wieder.
+
+Draußen schlugen die Glocken der Sé neun, dann die von São Domingos, ein wenig später, ein wenig tiefer. Ihr Vater stand auf und nahm den Mantel vom Haken neben der Tür.
+
+«Ich muss gehen. Es ist... notwendig.»
+
+«Wohin?», fragte sie, obwohl sie die Antwort schon kannte. «In die Alfama? Zur Taverne?»
+
+Er schwieg. Durch das Hoffenster hörte sie, wie der Regen begann, die ersten schweren Tropfen gegen das Pflaster, ein Vorspiel zu dem, was kommen würde. Er ging durch den Laden zur Haustür, öffnete sie, und das Rauschen der Stadt schlug ihm entgegen, lauter als jedes Radio.
+
+Dann drehte er sich noch einmal um. In diesem einen Moment sah er jünger aus, als hätte er die Jahre, die er trug, für einen Wimpernschlag abgelegt.
 
 «Serafina.»
 
-Er drehte sich um, und in diesem einen Moment sah er jünger aus, als ob die Jahre, die er trug, für einen Wimpernschlag ablegte.
+«Ja, Vater?»
 
-«Vergiss nicht, was du bist», sagte er. «Du bist das Licht in der Dunkelheit, das niemand ausschalten kann.»
+«Vergiss nicht, was du bist. Du bist ein Licht in der Dunkelheit. Und ein Licht kann man verstecken, aber man kann es nicht ausschalten.»
 
-Dann war er fort, und Serafina stand allein in der Türöffnung ihres Hauses, während der Regen begann, die Straßen nass zu machen, und sie wusste, dass sie heute Nacht ihre Gabe brauchen würde – nicht für sich selbst, sondern für jemanden, der sie brauchte.
+Dann war er fort.
 
-Sie ging hinaus in die Nacht, und der Regen war kühl auf ihrer Haut, aber ihre inneren Geschichten flammten auf wie ein Feuer, das auch nass bleiben konnte.
+---
+
+Serafina blieb nicht lange im Laden. Sie konnte nicht. Es war, als zöge der Regen an ihr, als riefe die Stadt nach ihr mit tausend nassen Stimmen. Sie warf den alten grünen Schal ihrer Großmutter über die Schultern, rief ihrer Mutter in der Küche zu, sie gehe noch einmal zur Tante in die Rua Augusta, und trat hinaus in die Nacht.
+
+Die Baixa war leer. Das breite Pflaster glänzte im Licht der Laternen wie das Fell eines nassen Hundes. Serafina ging schnell, mit gesenktem Kopf, die Hände in den Ärmeln, und sie ließ die Geschichten durch sich hindurchfließen, wie sie es immer tat, wenn sie allein durch die Stadt ging.
+
+Der Kellner vor dem Café Nicola, der die Stühle hereinholte und dabei an seine Frau dachte, die im Krankenhaus São José lag. Die beiden Matrosen unter dem Torbogen, die sich auf Holländisch stritten, und einer von ihnen hatte Heimweh nach einem Kanal, an dem er als Kind Schlittschuh gelaufen war. Ein Polizist in Uniform, jung, kaum älter als sie selbst, der in einem Hauseingang stand und rauchte und sich schämte, ohne zu wissen wofür.
+
+Sie stieg hinauf in die Alfama, durch die engen, verwinkelten Gassen, die sich den Hügel hochzogen wie die Gänge eines Ameisenhaufens. Hier war es dunkler, die Laternen standen weiter auseinander, und aus den Fenstern drang der Geruch von gebratenen Sardinen und Holzfeuer. Irgendwo sang eine Frau Fado, und ihre Stimme war so voller Sehnsucht, dass Serafina für einen Moment stehen blieb und die Augen schloss.
+
+Dann sah sie ihn.
+
+Er stand am Ende einer Gasse, unter dem Vordach einer Taverne, die kein Schild hatte, nur eine Laterne aus rotem Glas über der Tür. Er sprach mit zwei Männern, einem jungen mit Brille und einem alten mit einer Schiebermütze. Er gab dem jungen etwas, ein kleines, in Wachstuch gewickeltes Päckchen, und der junge Mann steckte es unter seine Jacke.
+
+Serafina drückte sich in einen Hauseingang. Ihr Herz schlug so laut, dass sie meinte, die Männer müssten es hören.
+
+Ihr Vater sah sich um. Für einen Augenblick glaubte sie, er habe sie entdeckt. Doch sein Blick glitt über sie hinweg, über die nassen Mauern, die dunklen Fenster, und blieb an etwas am anderen Ende der Gasse hängen. Serafina folgte seinem Blick und sah nichts. Nur Dunkelheit. Nur Regen.
+
+Aber sie hörte etwas. Unter dem Rauschen des Regens, unter dem fernen Fado, hörte sie eine Geschichte, die nicht zu dieser Gasse gehörte. Eine kalte, geduldige Geschichte. Die Geschichte von jemandem, der wartete und Notizen machte.
+
+Die drei Männer gingen in die Taverne. Die Tür schloss sich, und das rote Licht flackerte im Wind.
+
+Serafina stand lange im Hauseingang. Der Regen lief ihr über das Gesicht, und sie wusste nicht, ob sie weinte. Dann drehte sie sich um und lief nach Hause, den ganzen Weg, ohne anzuhalten.
+
+---
+
+Sie schlief nicht in dieser Nacht. Sie lag in ihrem Bett unter dem Dach und lauschte. Den Uhren. Dem Regen. Dem Atem ihrer Mutter im Zimmer nebenan, die ebenfalls nicht schlief, das hörte Serafina an der Art, wie sie sich alle paar Minuten umdrehte.
+
+Gegen zwei Uhr hörte sie die Haustür. Die schweren, vorsichtigen Schritte ihres Vaters auf der Treppe, die dritte Stufe, die siebte, die zehnte. Die Tür zur Werkstatt. Dann Stille.
+
+Sie wollte aufstehen und zu ihm gehen. Sie wollte ihm sagen, was sie in der Gasse gehört hatte. Doch die Müdigkeit kam über sie wie eine Welle, und sie sank in einen unruhigen Schlaf, in dem sie Stimmen hörte, Hunderte, in allen Sprachen, und alle riefen sie denselben Namen, und sie konnte nicht verstehen, welchen.
+
+Das Klopfen weckte sie um halb fünf.
+
+Es war kein lautes Klopfen. Das war das Schlimmste daran. Es war ein höfliches, geduldiges Klopfen, dreimal, Pause, dreimal. Das Klopfen von Menschen, die wussten, dass man ihnen öffnen würde.
+
+Serafina saß aufrecht im Bett, bevor sie überhaupt wach war. Im Zimmer nebenan hörte sie ihre Mutter aufstehen. Unten im Laden schlugen die Uhren, eine nach der anderen, halb fünf, ein Durcheinander aus Glocken und Gongs, als wollten sie alle gleichzeitig warnen.
+
+Sie schlich zur Treppe und spähte hinunter.
+
+Ihr Vater öffnete die Tür. Er war angezogen, als hätte er gar nicht geschlafen, und er wirkte ruhig. Draußen standen vier Männer. Zwei in Uniform, zwei in Gabardinemänteln. Einer der beiden in Zivil war älter, mit einem sorgfältig gestutzten Schnurrbart und einer Brille mit Goldrand. Er nahm höflich den Hut ab, als er eintrat.
+
+«Senhor António Varela?»
+
+«Der bin ich.»
+
+«Wir hätten einige Fragen an Sie. Es wird nicht lange dauern.»
+
+Es dauerte zwei Stunden.
+
+Die Männer durchsuchten das Haus. Sie zogen die hundert kleinen Schubladen der Werkbank heraus und kippten sie auf den Boden, sodass Schrauben und Federn und Zahnräder über die Dielen rollten wie Murmeln. Sie öffneten die Uhrgehäuse im Regal, eines nach dem anderen. Sie gingen in die Küche, in die Schlafzimmer, in Serafinas Kammer unter dem Dach, wo sie ihre Bücher durchblätterten und ihre Kleider aus der Truhe warfen. Serafina stand im Nachthemd im Flur, die Arme um sich geschlungen, und ihre Mutter stand neben ihr und hielt ihre Hand so fest, dass es schmerzte.
+
+Den Holzkasten fanden sie nicht.
+
+Er war nicht mehr in der Werkstatt. Serafina wusste nicht, wo er war, und sie verstand in diesem Moment, warum ihr Vater um zwei Uhr nachts noch einmal in die Werkstatt gegangen war. Doch die Männer fanden anderes. Sie fanden eine Rolle Kupferdraht. Sie fanden zwei Röhren, sorgfältig in Zeitungspapier gewickelt, hinter dem Ofen. Sie fanden ein Heft mit Zahlen, das Serafina nie gesehen hatte, Kolonnen von Zahlen, die vielleicht Frequenzen waren und vielleicht Uhrzeiten und vielleicht etwas ganz anderes.
+
+Der Mann mit der goldenen Brille blätterte lange in dem Heft. Dann klappte er es zu und steckte es in seine Manteltasche.
+
+«Ein Uhrmacher braucht viel Draht», sagte er freundlich.
+
+«Für die Federn», sagte ihr Vater.
+
+«Natürlich.» Der Mann setzte den Hut wieder auf. «Und Radioröhren braucht er für...?»
+
+Ihr Vater antwortete nicht.
+
+«Senhor Varela, ich muss Sie bitten, uns zu begleiten.»
+
+---
+
+Sie ließen ihm Zeit, sich den Mantel anzuziehen. Das war das Einzige, was sie ihm ließen.
+
+Er umarmte ihre Mutter, lange, und flüsterte ihr etwas ins Ohr, das Serafina nicht hörte. Dann kam er zu ihr. Die Männer in Uniform standen an der Tür, und der Mann mit der goldenen Brille sah auf seine Taschenuhr, als hätte er noch einen anderen Termin.
+
+Ihr Vater nahm Serafinas Gesicht in seine großen Hände. Die Hände zitterten nicht mehr. Sie waren warm und rochen nach Öl und Messing, wie immer.
+
+«Sera», sagte er leise. «Hör zu.»
+
+«Ich höre.»
+
+«Nein.» Er schüttelte den Kopf, kaum merklich. «*Hör zu.* Immer. Was auch passiert. Das ist deine Aufgabe.»
+
+Und dann, so schnell, dass Serafina es fast nicht bemerkte, glitt etwas aus seiner Hand in die Tasche ihres Nachthemds. Etwas Kleines, Rundes, Kühles.
+
+Er ließ sie los. Er richtete sich auf, zu groß für den engen Laden, wie immer, und ging zwischen den Uhren hindurch zur Tür, ohne eine einzige zu berühren. Er drehte sich nicht um. Serafina verstand später, warum: aus demselben Grund, aus dem der Sohn der alten Frau aus der Beira sich auf dem Schiff nicht umgedreht hatte.
+
+Die Tür schloss sich.
+
+Draußen fuhr ein Wagen an. Das Motorgeräusch wurde leiser, bog in die Rua do Comércio ein, und dann war es verschwunden im Rauschen der erwachenden Stadt.
+
+---
+
+Es wurde Morgen. Ein grauer, nasser Morgen, an dem die Sonne nicht aufging, sondern nur das Dunkel ein wenig heller wurde.
+
+Ihre Mutter saß in der Küche und starrte auf den kalten Herd. Sie hatte nicht geweint. Serafina hatte ihre Mutter noch nie weinen sehen, und sie sah es auch an diesem Morgen nicht. Maria Varela war eine Frau aus dem Alentejo, aus einem Dorf, in dem man die Trauer in die Erde grub wie Saatgut, damit sie dort im Dunkeln wachsen konnte, wo niemand zusah.
+
+«Sieh ihn dir an, deinen Vater», sagte sie nach langer Zeit, mehr zu sich selbst als zu Serafina. «Er hört auf die Zeit. Aber die Zeit hört nicht auf ihn.»
+
+Serafina ging hinunter in den Laden.
+
+Die Werkstatt war ein Schlachtfeld. Tausende kleine Teile lagen auf dem Boden verstreut, und in jedem einzelnen, so schien es ihr, steckte ein Stück der Arbeit ihres Vaters, ein Stück seiner Geduld, ein Stück seines Lebens. Sie kniete sich hin und begann, sie aufzusammeln. Eine Schraube. Eine Feder. Ein Zahnrad, nicht größer als ein Fingernagel.
+
+Dann bemerkte sie die Stille.
+
+Es dauerte einen Moment, bis sie verstand, was fehlte. Im Laden tickten die Uhren, alle zweiundvierzig, wie immer. Aber die Standuhr aus Porto, die mit dem Herzschlag, der zu langsam war, die stand still. Jemand hatte bei der Durchsuchung das Pendel angehalten. Und ohne ihren tiefen, langsamen Schlag klang das Ticken der anderen Uhren plötzlich hohl und verloren, wie ein Chor ohne Bass.
+
+Serafina stand auf und ging zur Standuhr. Sie öffnete das gläserne Türchen und stieß das Pendel an, so wie sie es ihren Vater tausendmal hatte tun sehen. Es schwang. Einmal, zweimal. Und dann, mit einem tiefen Seufzer, setzte der Schlag wieder ein.
+
+Erst da griff sie in die Tasche ihres Nachthemds.
+
+Es war eine Taschenuhr. Nicht irgendeine. Es war die Uhr ihres Großvaters, die ihr Vater immer bei sich getragen hatte, an einer Kette in der Westentasche, und die Serafina nie hatte berühren dürfen. Ein schlichtes silbernes Gehäuse, zerkratzt, an einer Stelle eingedellt. Sie ließ den Deckel aufspringen.
+
+Die Uhr ging. Natürlich ging sie. Ihr Vater ließ keine Uhr stehen.
+
+Doch im Inneren des Deckels, wo früher, das wusste Serafina, ein Foto ihrer Großmutter geklebt hatte, war jetzt ein winziges, sorgfältig gefaltetes Stück Papier. Sie zog es heraus und faltete es auf. Darauf, in der kleinen, präzisen Schrift ihres Vaters, standen nur drei Dinge.
+
+Eine Zahl: *7,23*.
+
+Eine Uhrzeit: *Mitternacht*.
+
+Und ein Name: *Joaquim*.
+
+---
+
+Serafina saß lange auf dem Boden der Werkstatt, die Uhr in der einen Hand, den Zettel in der anderen. Draußen wurde der Regen schwächer. Im Hof hörte sie die Nachbarin, Dona Lurdes, die ihre Wäsche von der Leine nahm, und plötzlich innehielt, als sie den Draht bemerkte, der zwischen den Laken lief. Serafina hörte ihr Zögern. Hörte ihre Angst. Hörte, wie sie den Draht schließlich mit einer schnellen Bewegung abriss, ihn zusammenrollte und in ihre Schürzentasche steckte. Und dann hörte sie, wie Dona Lurdes ein Lied zu summen begann, dasselbe Lied aus dem Alentejo, das Serafinas Mutter immer sang, ein Lied ohne Anfang und ohne Ende.
+
+Sie würde es niemandem sagen. Das wusste Serafina so sicher, wie sie wusste, dass die Standuhr aus Porto jetzt wieder schlug.
+
+Am Nachmittag kamen die Nachbarn. Nicht alle, nicht offen. Aber sie kamen. Dona Lurdes mit einer Schüssel Suppe. Der Bäcker von gegenüber mit einem Brot, das er auf den Ladentisch legte, ohne ein Wort zu sagen. Die Wäscherin aus dem Hof mit ihren zwei kleinen Kindern, die sich ängstlich an ihren Rock klammerten. Sie standen im Laden zwischen den Uhren und wussten nicht, was sie sagen sollten, denn es gab nichts, was man sagen durfte.
+
+Und Serafina, die die ganze Nacht nicht geschlafen hatte, die die Hände voller Schrauben und Federn hatte und das Herz voller Dinge, für die es keine Worte gab, setzte sich auf den Schemel hinter dem Ladentisch und begann zu erzählen.
+
+Sie erzählte nicht von ihrem Vater. Das konnte sie nicht. Sie erzählte von einer Uhr. Einer Standuhr in einem Laden in einer Stadt am Meer, deren Herz so langsam schlug, dass alle anderen Uhren ungeduldig wurden. Eines Nachts kamen Männer und hielten ihr Herz an, weil sie glaubten, dann würden auch alle anderen Uhren stillstehen. Aber die anderen Uhren tickten weiter. Leiser, verlorener, aber sie tickten. Und am Morgen kam ein Mädchen und stieß das Pendel wieder an.
+
+Es war eine kleine Geschichte. Sie dauerte keine fünf Minuten.
+
+Doch als sie fertig war, war es im Laden so still, dass man nur noch die Uhren hörte. Die Wäscherin hatte Tränen in den Augen. Der Bäcker sah auf seine mehligen Hände. Dona Lurdes nickte langsam, immer wieder, als hätte sie endlich eine Antwort auf eine Frage bekommen, die sie nie gestellt hatte.
+
+Und Serafina spürte zum ersten Mal in ihrem Leben, was ihr Vater gemeint hatte. Sie nahm auf, was in der Luft lag. Die Angst, die Trauer, die Wut, die niemand aussprechen durfte. Und sie schickte es zurück, verwandelt, in eine Form, die man halten konnte. Nur stärker.
+
+Ein Sender, dachte sie. Ich bin ein Sender.
+
+Und irgendwo in dieser Stadt, auf der Frequenz 7,23, um Mitternacht, wartete jemand namens Joaquim.
+
+Als die Nachbarn gegangen waren und das Licht im Laden bernsteinfarben wurde, wie am Abend zuvor, wie an jedem Herbstabend in Lissabon, zog Serafina die Taschenuhr ihres Großvaters auf. Langsam. Gleichmäßig. Siebzehn Umdrehungen, so wie ihr Vater es immer getan hatte.
+
+Dann hielt sie sie ans Ohr und lauschte.
+
 
 # Kapitel 2: Die Sprache der Wellen
 
