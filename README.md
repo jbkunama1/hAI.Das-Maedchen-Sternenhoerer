@@ -56,7 +56,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 5 | Das Radio des Schweigens | ✅ ausgebaut |
 | 6 | Der erste Test | ✅ ausgebaut |
 | 7 | Der Dachboden in Berlin | ✅ ausgebaut |
-| 8 | Das Echo im Dunkel | 📝 Rohfassung |
+| 8 | Das Echo im Dunkel | ✅ ausgebaut |
 | 9 | Salz und Verse | ⏳ geplant |
 | 10 | Die Grenze bei Badajoz | ⏳ geplant |
 | 11 | Die Stimmen der Pyrenäen | ⏳ geplant |
