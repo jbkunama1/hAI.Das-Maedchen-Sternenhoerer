@@ -5257,6 +5257,354 @@ Irgendwo, am anderen Ende der Straße aus Wasser, in einer Stadt am Mittelmeer, 
 
 ---
 
+# Kapitel 16: Die Stadt unter dem Hakenkreuz
+
+*Athen, April 1941 – Februar 1942. Serafina.*
+
+Am Morgen des 27. April 1941 war Athen so still, dass Serafina die Uhren hören konnte.
+
+Nicht ihre eigene, die Taschenuhr des Großvaters, die sie an der Kette um den Hals trug und jeden Abend siebzehn Mal aufzog. Sondern alle Uhren der Stadt. Die Turmuhr der Metropolis, die ein wenig nachging. Die Wanduhr im Kafeneion unten an der Kydathineon-Straße, deren Pendel klemmte. Den Wecker der alten Kyria Despina im Nachbarhaus, der seit dem Winter niemanden mehr weckte, weil die Kyria ohnehin nicht mehr schlief. Es war, als hätte die Stadt den Atem angehalten, und in der Lücke, die das Atmen hinterließ, tickte nur noch die Zeit.
+
+Dann kamen die Motoren.
+
+Sie hörte sie, bevor sie sie sah: ein tiefes, gleichmäßiges Brummen aus dem Norden, von der Straße nach Kifissia her, das nicht anschwoll und nicht abnahm, sondern einfach da war, wie ein Ton, den jemand auf einer Orgel liegen ließ. Motorräder mit Beiwagen. Lastwagen. Das trockene Klappern von Stiefeln auf Pflaster, viele Stiefel im selben Takt. Serafina stand am Fenster der Dachwohnung, die Hände um den Fensterrahmen gelegt, und dachte an Lissabon, an das Geräusch, das die Schritte der PVDE-Männer auf der Treppe zur Uhrmacherwerkstatt gemacht hatten, im Oktober 1934, in der Nacht, in der der Vater verschwunden war. Es war dasselbe Geräusch. Nur lauter. Nur mehr.
+
+«Komm vom Fenster weg», sagte Joaquim hinter ihr.
+
+Sie kam nicht weg. Nikos stand neben ihr, rasiert, im besten Anzug, den er besaß, als ginge er zu einer Beerdigung. Er hatte die Krawatte zweimal gebunden und zweimal wieder gelöst.
+
+«Sie sind am Omonia-Platz», sagte er leise. «Und dann gehen sie hinauf.»
+
+Er musste nicht sagen, wohin. Über den Dächern der Plaka stand der Fels, und auf dem Fels stand das, was seit zweitausendvierhundert Jahren dort stand, weiß und gelb und gebrochen im Licht dieses Frühlingsmorgens, der viel zu schön war für das, was geschah.
+
+Um kurz nach neun sahen sie die Fahne.
+
+Sie war rot, und in ihrer Mitte war ein weißer Kreis, und in dem weißen Kreis war das schwarze Zeichen, das Serafina aus Annas Stimme kannte, aus den Nächten, in denen Anna über Berlin gesprochen hatte, über die Kastanienallee und die Fahnen an jedem Balkon. Jetzt hing es über dem Parthenon. Der Wind kam vom Meer und spielte damit, und es sah aus, als winke die Fahne der Stadt zu, höhnisch und gutgelaunt.
+
+Nikos gab einen Laut von sich, den Serafina nie vergessen würde. Es war kein Weinen. Es war das Geräusch, das ein Mensch macht, wenn ihm etwas aus der Brust gerissen wird, das er nicht wusste, dass er es besaß.
+
+«Der Soldat», sagte er dann, mit fremder Stimme. «Haben Sie es gehört? Man erzählt, ein Evzone hätte die Wache auf dem Fels gehabt. Sie haben ihm befohlen, die griechische Fahne einzuholen. Er hat sie eingeholt, sich darin eingewickelt und ist gesprungen.»
+
+«Ist das wahr?», fragte Serafina.
+
+Nikos sah sie an, und seine Augen waren rot. «Ich weiß es nicht, Kind. Aber die Stadt erzählt es sich seit einer Stunde. Und manchmal ist es wichtiger, was eine Stadt sich erzählt, als was wahr ist.»
+
+Serafina hörte hin. Sie hörte durch die offenen Fenster der Plaka, durch die Fensterläden, die überall zugezogen wurden, durch die Wände hindurch, wie sie es seit ihrer Kindheit konnte. Und tatsächlich: In hundert Küchen, auf hundert Treppen erzählte man sich dieselbe Geschichte, flüsternd, und mit jedem Mal wurde sie ein wenig größer. Der Soldat wurde jünger, die Fahne größer, der Sprung tiefer. Die Geschichte war ein Feuer, das von Mund zu Mund sprang.
+
+So entsteht ein Netz, dachte sie. Nicht aus Drähten. Aus Geschichten, die jemand weitergibt.
+
+---
+
+Die erste Verordnung kam drei Tage später.
+
+Sie hing an jeder Hauswand, zweisprachig, das Deutsche oben in fetter Fraktur, das Griechische darunter, kleiner, als sei es eine Fußnote im eigenen Land. Nikos übersetzte sie am Küchentisch, mit dem Finger die Zeilen entlangfahrend, während Joaquim mit verschränkten Armen am Ofen lehnte.
+
+«Sämtliche Rundfunkempfänger», las Nikos, «sind binnen acht Tagen bei den zuständigen Polizeidienststellen abzuliefern. Das Abhören ausländischer Sender wird nach den Bestimmungen des Kriegsrechts bestraft. Wer Nachrichten feindlicher Sender verbreitet …» Er brach ab.
+
+«Was?», fragte Serafina.
+
+«Mit dem Tod», sagte Joaquim, ohne Nikos anzusehen. «Das steht da. Ich muss kein Griechisch können, um das zu lesen. Es steht immer da.»
+
+Er hatte recht. Sie hatten diese Sätze schon in Annas Stimme gehört, aus Berlin, als Anna vom Gesetz über die außerordentlichen Rundfunkmaßnahmen erzählt hatte, im September 1939: Zuchthaus für das Hören, Tod für das Weitersagen. Es war, als ob die Männer, die diese Sätze schrieben, nur einen einzigen Satz kannten, und sie brachten ihn in jedes Land mit, das sie betraten, wie einen Koffer, den man nicht auspacken muss.
+
+«Was machen wir mit dem Sender?», fragte Nikos.
+
+Der Sender stand hinter der losen Wandverkleidung neben dem Bücherregal, dort, wo Nikos früher seine Homer-Ausgaben gestapelt hatte. Joaquim hatte ihn im Dezember aus Teilen zusammengebaut, die Kapitän Andreou aus Piräus besorgt hatte, und aus den Röhren, die sie aus Marseille mitgebracht hatten, in Wollsocken gewickelt, zwischen Serafinas Unterwäsche. Die Antenne lief durch die Wäscheleine auf der Dachterrasse. Auf dem Gehäuse lag Enzos Brille mit dem gesprungenen Glas, die Lucien ihr beim Abschied in die Hand gedrückt hatte: «Damit er sieht, wohin ihr geht.»
+
+«Den liefern wir nicht ab», sagte Joaquim.
+
+«Das weiß ich», sagte Nikos. «Ich meine: Liefern wir etwas anderes ab?»
+
+Joaquim sah ihn an, und zum ersten Mal seit Tagen lächelte er, dieses schmale, schiefe Lächeln, das Serafina aus der Werkstatt in Lissabon kannte, aus den Nächten, in denen er ihr das Morsealphabet beigebracht hatte.
+
+«Du bist ein kluger Mann, Nikos.»
+
+Am nächsten Morgen trug Nikos sein altes Philips-Radio zur Polizeistation in der Ermou-Straße, eingewickelt in eine Decke, und stellte sich in die Schlange zu den anderen. Serafina ging mit ihm. Die Schlange war lang und still. Ein alter Mann trug ein Gerät, das größer war als er selbst, ein Mädchen trug ein kleines Kofferradio wie eine Puppe. Eine Frau weinte leise, als sie ihres auf den Tisch stellte, und der griechische Polizist, der die Zettel ausfüllte, sah nicht auf, aber Serafina hörte, wie sein Herz schlug: schnell und beschämt.
+
+Hinter dem Tisch stand ein deutscher Feldwebel, jung, mit sorgfältig gekämmtem blondem Haar. Er rauchte. Er sah auf die Geräte, wie man auf Vieh sieht, das zum Markt getrieben wird.
+
+Als Nikos an der Reihe war, schlug der Feldwebel die Decke zurück und betrachtete das Philips-Gerät.
+
+«Schönes Radio», sagte er auf Deutsch. «Schade drum.»
+
+«Ja», sagte Nikos, ebenfalls auf Deutsch, in seinem sorgfältigen Heidelberger Deutsch, das er als junger Mann bei den Philologen gelernt hatte. «Schade drum.»
+
+Der Feldwebel hob überrascht die Augenbrauen. «Sie sprechen Deutsch?»
+
+«Ich habe in Heidelberg studiert. Neunzehnhundertzweiundzwanzig. Bei Professor Boll.»
+
+Etwas veränderte sich im Gesicht des Jungen. Serafina hörte es mehr, als dass sie es sah: einen Ton, der unter seiner Uniform lag, weit unten, eine Erinnerung an Zuhause, an Lehrer, an einen Vater vielleicht, der Bücher besaß. «Heidelberg», sagte er. «Meine Mutter ist aus Heidelberg.»
+
+«Eine schöne Stadt», sagte Nikos. «Grüßen Sie den Neckar von mir, wenn Sie heimkehren.»
+
+Der Feldwebel nickte, schrieb etwas auf den Zettel, und sie gingen.
+
+Auf der Straße ging Nikos sehr schnell, und erst an der Ecke zur Mitropoleos blieb er stehen und lehnte sich an eine Hauswand. Seine Hände zitterten.
+
+«Er hätte mich mögen können», sagte er. «Unter anderen Umständen. Wir hätten über Homer gesprochen. Das ist das Schlimmste, Serafina. Nicht, dass sie Ungeheuer sind. Sondern dass sie es nicht sind.»
+
+Serafina dachte an den Mann mit der goldenen Brille. Auch er hatte eine Mutter gehabt. Auch er hatte vielleicht Bücher besessen.
+
+«Mein Vater hat einmal gesagt», sagte sie, «jede Uhr geht richtig, wenn man sie nur lange genug mit sich selbst vergleicht.»
+
+Nikos sah sie an. «Was heißt das?»
+
+«Ich weiß es nicht genau», sagte Serafina. «Ich glaube, es heißt, dass sie sich alle für richtig halten.»
+
+---
+
+Der Mai kam, und mit ihm kam Kreta.
+
+Sie hörten es nachts, über den Sender, der jetzt nur noch flüsterte. Joaquim hatte die Leistung so weit gedrosselt, dass das Signal gerade noch bis Piräus reichte, bis zu Andreou, der in einem Bootsschuppen saß und weitergab, was er hörte, nach Ägina, nach Eleusis, über die sieben Knoten, die sie im Winter geknüpft hatten. Die Stimmen kamen zerhackt: Fallschirmjäger über Maleme. Der König ist fort, nach Kreta, dann weiter nach Ägypten. Die Briten ziehen ab. Die Neuseeländer kämpfen bei Galatas mit Bajonetten. Alte Männer mit Jagdgewehren in den Olivenhainen. Frauen mit Küchenmessern.
+
+Serafina saß mit den Kopfhörern auf dem Bett und hörte die Farben. Kreta war orange, ein glühendes, verzweifeltes Orange, das jede Nacht dunkler wurde. Am 1. Juni wurde es schwarz.
+
+«Es ist vorbei», sagte Joaquim. Er nahm ihr die Kopfhörer ab, sehr vorsichtig, wie man einem Kind etwas aus der Hand nimmt, das es nicht loslassen will. «Die letzten Schiffe sind aus Sfakia ausgelaufen.»
+
+«Und die, die nicht auf die Schiffe gekommen sind?»
+
+Joaquim antwortete nicht. Er hatte sich angewöhnt, nicht zu antworten, wenn die Antwort zu nichts führte. In Lissabon hatte er noch geredet, viel und schnell, mit dieser Coimbra-Stimme, die Gedichte zitierte. Jetzt redete er kaum noch. Er arbeitete. Er lötete und wickelte Spulen und schrieb Frequenztabellen in Nikos' Schulhefte, zwischen Konjugationen von Verben, die niemand mehr lernte.
+
+Aber in der Nacht zum 31. Mai, bevor Kreta schwarz wurde, war etwas geschehen, das Serafina nie vergaß, und das sie zuerst gar nicht gehört hatte, weil es so leise war.
+
+Sie war aufgewacht, kurz vor dem Morgengrauen, ohne zu wissen warum. Sie lag still und lauschte. Die Plaka schlief. Die Patrouille, die jede Stunde durch die Adrianou-Straße ging, war vor zwanzig Minuten vorübergekommen. Irgendwo bellte ein Hund. Und oben, auf dem Fels, ganz weit weg, so weit, dass es eigentlich unmöglich war, es zu hören, waren zwei Herzen, die sehr schnell schlugen.
+
+Jung, dachte sie. Sehr jung. Und sehr verängstigt. Und – sie lauschte genauer – glücklich. Auf eine wilde, unvernünftige Art glücklich.
+
+Am Morgen hing keine Fahne mehr über dem Parthenon.
+
+Die Stadt wusste es um sieben. Um acht wusste es jeder Bäcker, jede Wäscherin, jeder Schuhputzer am Syntagma. Um neun klebten die Deutschen neue Plakate an die Hauswände: Wer die Täter anzeige, erhalte eine Belohnung; wer sie verberge, werde mit dem Tode bestraft. Die Plakate wurden in der Nacht abgerissen. Neue wurden geklebt. Auch die wurden abgerissen.
+
+«Zwei Studenten», flüsterte Nikos am Abend. Er kam vom Markt, mit einem halben Brot und drei Zwiebeln, und seine Augen glänzten wie die eines jungen Mannes. «Man sagt, es waren zwei Studenten. Sie sind über die Felsen an der Nordseite geklettert, in die Höhle unter dem Erechtheion, und dann hinauf, und dann haben sie die Fahne heruntergeholt, und die Wache hat geschlafen.»
+
+«Weiß man, wer?», fragte Joaquim.
+
+«Nein. Und niemand wird es sagen.» Nikos legte das Brot auf den Tisch, als sei es eine Reliquie. «Verstehst du, Joaquim? Niemand wird es sagen. Die ganze Stadt weiß, dass es zwei Jungen waren, und niemand wird sagen, welche.»
+
+Serafina dachte an die zwei Herzen auf dem Fels. Sie würde es auch niemandem sagen. Nicht einmal, dass sie sie gehört hatte.
+
+In dieser Nacht drehte Joaquim den Sender zum ersten Mal seit dem Einmarsch wieder auf volle Leistung, für genau vier Minuten. Er sprach nicht selbst. Er gab Serafina das Mikrofon.
+
+«Hier spricht niemand», sagte sie. Ihre Stimme war fest. «Wer zuhört, ist nicht allein. Heute Nacht hat Athen seine Fahne zurückgeholt. Zwei, deren Namen niemand kennt, sind auf den Fels gestiegen. Erzählt es weiter. Erzählt es in Marseille und in Berlin, in Lissabon und in Prag. Die Fahne ist unten.»
+
+Dann schaltete Joaquim ab, und sie saßen im Dunkeln und warteten.
+
+Nach elf Minuten kam die erste Antwort. Türkis. Lucien. Nur drei Worte, gemorst, so schnell, dass sie die Zeichen fast nicht mitschreiben konnte: ENTENDU – MARSEILLE – COMPTE. Verstanden. Marseille zählt mit.
+
+Nach neunzehn Minuten kam Bernstein. Anna. Aus dem Gartenhaus in Pankow, nachts, über tausend Kilometer und eine Front hinweg: WEITERGEGEBEN. Und dann, nach einer Pause, zwei Worte, die nicht verschlüsselt waren und die Anna nie hätte senden dürfen: DANKE ATHEN.
+
+Serafina weinte. Joaquim legte ihr die Hand auf die Schulter, und sie spürte die Narbe an seinem Handgelenk, die raue Stelle, wo die Fesseln von 1928 gesessen hatten.
+
+---
+
+Im August begann der Hunger.
+
+Er kam nicht plötzlich. Er kam, wie die Ebbe kommt: man merkt es erst, wenn das Wasser schon weit draußen ist. Erst wurde das Brot kleiner. Dann wurde es grau. Dann gab es Tage, an denen es keines gab. Die Bäcker in der Plaka hängten Zettel in die Fenster, und die Zettel wurden jeden Tag kürzer.
+
+Nikos erklärte es ihnen am Küchentisch, mit dem Lehrerfinger auf einer Landkarte. Griechenland, sagte er, habe nie genug Getreide für sich selbst gehabt. Ein Drittel sei immer eingeführt worden, über das Meer, aus Amerika, aus Australien, vom Schwarzen Meer. Jetzt seien die Häfen gesperrt. Die Briten blockierten das Meer, weil es jetzt ein feindliches Meer sei. Die Deutschen und die Italiener nähmen, was da sei, für ihre Soldaten, für Rommel in Afrika. Die Bulgaren hätten Makedonien und Thrakien, die Kornkammer. Die Bauern versteckten, was sie hätten. Und die Stadt, sagte Nikos, die Stadt sei eine Insel geworden, eine Insel aus Stein, auf der nichts wachse.
+
+«Wie viele Menschen leben in Athen?», fragte Joaquim.
+
+«Mit Piräus? Über eine Million.»
+
+Joaquim sagte nichts. Er rechnete. Serafina hörte, wie er rechnete, sie hörte die Zahlen in seinem Kopf rollen wie Kugeln in einer Rechenmaschine, und sie wusste, dass die Rechnung nicht aufging.
+
+Im September aßen sie Saubohnen und Wildkräuter, die Kyria Despina auf dem Hügel des Philopappos sammelte. Im Oktober gab es Johannisbrot, die harten braunen Schoten, die man in Portugal den Pferden gab. Serafina kaute sie und dachte an den Großvater, der ihr erzählt hatte, dass die Juweliere früher mit den Samen des Johannisbrotbaums Gold gewogen hatten, weil jeder Same fast genau gleich schwer war. Karat, hatte er gesagt. Davon kommt das Wort. Jetzt war das Gold gegessen, und man wog die Samen gegen das Leben.
+
+Im November fielen die ersten Menschen auf der Straße um.
+
+Serafina sah den ersten an einem Dienstag, vor dem Eingang zum Monastiraki-Markt. Ein Mann im Mantel, nicht alt, vielleicht vierzig. Er stand an einer Hauswand, als warte er auf jemanden, und dann setzte er sich hin, langsam, ganz ordentlich, wie man sich auf einen Stuhl setzt, und blieb so sitzen. Die Leute gingen vorbei. Nicht weil sie hartherzig waren. Weil sie keine Kraft hatten, stehen zu bleiben.
+
+Serafina blieb stehen.
+
+Sie kniete sich neben ihn, und sie hörte seine Geschichte, weil sie nicht anders konnte, weil ihre Gabe nicht fragte, ob sie hören wollte. Er war Buchhalter gewesen, bei einer Tabakfirma in Piräus. Er hatte zwei Töchter. Er hatte ihnen seit drei Wochen sein Brot gegeben und gesagt, er habe in der Firma gegessen. Die Firma gab es seit April nicht mehr. Er hatte sich auf den Weg zum Markt gemacht, weil er gehört hatte, dass es dort Rosinen gebe. Er hatte die letzten Drachmen in der Manteltasche. Er dachte, ganz am Ende, an das Meer bei Faliro, wo er als Junge geschwommen war.
+
+Dann war da nichts mehr zu hören.
+
+Sie nahm die Drachmen aus seiner Tasche. Sie wusste nicht, warum. Später brachte sie sie zur Adresse, die auf dem Brief in seiner Innentasche stand, in einem Hinterhof in Kerameikos, und gab sie einem Mädchen von vielleicht neun Jahren, das die Tür öffnete und sie mit riesigen Augen ansah.
+
+«Dein Vater lässt dir sagen», sagte Serafina auf ihrem holprigen Griechisch, das sie in den Monaten bei Nikos gelernt hatte, «dass er an das Meer bei Faliro gedacht hat. Und an dich.»
+
+Das Mädchen nahm das Geld und schloss die Tür, ohne ein Wort. Serafina stand lange im Hof.
+
+An diesem Abend fragte sie Joaquim, ob das Netz dafür da sei.
+
+«Wofür?»
+
+«Für das. Für den Mann vor dem Markt. Wir senden Nachrichten von der BBC, wir senden Namen von Verhafteten, wir senden, wo die Patrouillen sind. Aber der Mann ist trotzdem gestorben. Das Netz hat ihm kein Brot gegeben.»
+
+Joaquim legte den Lötkolben weg.
+
+«Nein», sagte er. «Das Netz gibt kein Brot.»
+
+«Wozu ist es dann gut?»
+
+Er schwieg so lange, dass sie dachte, er würde nicht antworten. Dann zog er die Ärmel hoch, und sie sah die Narbe, weiß und gezackt, und er sprach mit der Stimme, mit der er in Lissabon «Niemand» gewesen war.
+
+«Als ich im Gefängnis war», sagte er, «achtzehn Monate, im Aljube in Lissabon, da hat mir niemand Brot gegeben, das ich nicht ohnehin bekommen hätte. Aber in der vierten Woche hat jemand in der Nachbarzelle an die Wand geklopft. Dreimal kurz, dreimal lang, dreimal kurz. Ich kannte das Zeichen nicht. Ich habe es erst Jahre später gelernt. Aber ich wusste, dass da jemand war. Und dass er wusste, dass ich da war.» Er zog den Ärmel wieder herunter. «Das Brot hat mich am Leben gehalten, Serafina. Aber das Klopfen hat mich zu einem Menschen gemacht, der leben wollte.»
+
+Serafina sah auf die Taschenuhr. Sie hatte vergessen, sie aufzuziehen. Sie tat es jetzt, siebzehn Mal, und mit jedem Mal dachte sie an einen der Namen, die sie in dieser Woche gehört hatte.
+
+---
+
+Im Dezember kam die Kälte.
+
+Es war der kälteste Winter seit Menschengedenken, sagten die Alten, und die Alten starben zuerst. Schnee fiel auf den Lykabettus, auf die Säulen des Olympieion, auf die Dächer der Plaka. Es gab kein Holz mehr. Die Menschen verbrannten ihre Möbel, dann die Türen, dann die Fußbodendielen. Nikos verbrannte seine Schulhefte, einen Stapel nach dem anderen, und ganz zum Schluss, an einem Abend kurz vor Weihnachten, nahm er eine Ausgabe der Ilias aus dem Regal, eine billige Schulausgabe mit zerlesenen Rändern, und hielt sie lange in der Hand.
+
+«Nicht», sagte Serafina.
+
+«Ich kann sie auswendig», sagte Nikos. «Alle vierundzwanzig Gesänge. Ich brauche das Papier nicht.» Er lächelte, ein dünnes, abgezehrtes Lächeln, sein Gesicht war in den letzten Monaten so schmal geworden, dass die Augen darin zu groß wirkten. «Das ist der Vorteil, wenn man die Dinge im Kopf hat. Man kann sie verbrennen, und sie bleiben trotzdem.»
+
+Er riss die erste Seite heraus und legte sie in den Ofen.
+
+Und dann, während das Papier brannte, begann er zu sprechen. Leise, im alten Griechisch, mit diesem Singsang, den Serafina nicht verstand und doch verstand, weil Stimmen ihre Sprache waren, nicht Wörter. *Mēnin aeide thea.* Den Zorn singe, Göttin. Er sprach, während Seite um Seite verbrannte, und das Feuer war klein und gelb und gab kaum Wärme, aber der Raum füllte sich mit etwas anderem. Joaquim legte den Lötkolben weg. Kyria Despina, die seit Wochen bei ihnen schlief, weil ihre eigene Wohnung keine Fenster mehr hatte, setzte sich auf und lauschte, die Decke um die Schultern.
+
+Serafina schloss die Augen. Sie hörte die Farben. Nikos' Stimme war grün, das Grün, das sie von Anfang an mit Athen verbunden hatte, aber jetzt war es ein anderes Grün, ein tieferes, wie das Wasser in einer Bucht im Winter. Es war die Farbe von etwas, das sehr alt ist und sehr lange gewartet hat und noch länger warten kann.
+
+So hält man eine Stadt am Leben, dachte sie. Man erzählt ihr ihre eigene Geschichte, während sie friert.
+
+---
+
+In der Nacht zum 1. Januar 1942 sendeten sie Namen.
+
+Es war Joaquims Idee gewesen, aber Serafina hatte die Liste gemacht. Sie war in den Wochen vor Weihnachten durch die Viertel gegangen, Kerameikos, Psyrri, Metaxourgeio, Kokkinia drüben bei Piräus, wo die Flüchtlinge aus Kleinasien wohnten, die schon einmal alles verloren hatten, im Jahr 1922. Sie war mit Nikos' altem Einkaufsnetz gegangen, als suche sie nach Essen, und sie hatte gehört. Sie hatte vor Türen gestanden, hinter denen es still geworden war. Sie hatte an Straßenecken gestanden, an denen die Stadtverwaltung morgens mit Karren die Toten einsammelte, und sie hatte den Karrenfahrern zugehört, die sich Namen zuflüsterten, wenn sie welche wussten.
+
+Es waren nicht alle Namen. Es konnten nie alle Namen sein. In manchen Wochen, sagte Nikos, der es von einem Arzt im Evangelismos-Krankenhaus wusste, starben in Athen und Piräus mehr als tausend Menschen, und niemand zählte sie richtig, weil die Familien die Toten verschwiegen, um ihre Lebensmittelkarten zu behalten. Aber es waren Namen. Dreihundertzwölf Namen, auf vier Bögen von Nikos' letztem Briefpapier.
+
+«Dreihundertzwölf», sagte Joaquim, als sie ihm die Bögen gab.
+
+«Ich weiß», sagte Serafina. «So viele Sekunden habe ich gezählt, bis Lucien im Dunst verschwunden war. Am Kai in Marseille. Ich habe aufgehört zu suchen, als die Zahl erreicht war.»
+
+Joaquim sah sie lange an. «Zufall», sagte er.
+
+«Vielleicht», sagte sie. «Lucien sagt, es gibt keine Zufälle, wenn jemand zählt.»
+
+Sie sendeten um Mitternacht, als die deutschen Soldaten in den requirierten Hotels am Syntagma Silvester feierten und die Funkpeilwagen, so hofften sie, ebenfalls feierten. Joaquim gab das Rufzeichen. Dann las Serafina vor, langsam, deutlich, einen Namen nach dem anderen, mit Viertel und, wenn sie es wusste, dem Beruf. Ein Schuster. Eine Näherin. Ein Kind von vier Jahren. Ein Lehrer – ein Kollege von Nikos, der sich bei dem Namen an den Türrahmen lehnte. Ein Mann, Buchhalter, aus Piräus, der zuletzt an das Meer bei Faliro gedacht hatte.
+
+Sie brauchte achtundzwanzig Minuten. Ihre Stimme wurde nicht leiser. Als sie den letzten Namen gelesen hatte, sagte sie den Satz, und sie sagte ihn diesmal auf Griechisch, so wie Nikos es ihr beigebracht hatte:
+
+«Edó miláei kanénas. Hier spricht niemand. Wer zuhört, ist nicht allein. Und wer gestorben ist, ist nicht vergessen.»
+
+Diesmal kam die Antwort aus vielen Richtungen.
+
+Aus Piräus, von Andreou: ein langer Strich, das Zeichen für «empfangen». Aus Ägina, aus Eleusis, aus dem Kloster bei Theben, wo der Mönch Sofronios, ein alter Mann mit einem Bart bis zur Brust, einen Empfänger in einem Reliquienschrein versteckte. Aus Marseille, türkis, Lucien: 312 – GEZÄHLT. Aus Pankow, Bernstein: ARCHIVIERT. BESTAND STIMMEN. Aus Shanghai, Stunden später, als der Morgen dort schon da war: dunkelrot, Dr. Hirsch, nur ein einziges Wort, das Serafina zuerst nicht entziffern konnte, weil es Hebräisch war, in lateinischen Buchstaben gemorst: ZACHOR. Erinnere dich.
+
+Und dann, gegen vier Uhr morgens, als Joaquim schon schlief und Serafina noch mit den Kopfhörern am Fenster saß und auf den verschneiten Fels hinaussah, kam eine Stimme, die sie nicht kannte.
+
+Sie war schwach, weit entfernt, und sie war – Serafina suchte nach der Farbe und fand sie nicht. Sie hatte keine Farbe. Oder sie hatte eine, die Serafina noch nie gehört hatte, eine Farbe zwischen Grau und Gold, wie Messing, das lange nicht poliert worden ist.
+
+Die Stimme sprach nicht. Sie morste. Und sie morste nicht schnell und sicher wie Lucien oder streng wie Anna, sondern zögernd, mit langen Pausen, wie jemand, der es vor sehr langer Zeit gelernt und seitdem nicht mehr getan hat.
+
+O. U. V. I.
+
+Serafina hörte auf zu atmen.
+
+OUVI. Ich habe gehört. Die vier Buchstaben, die der Vater in den Hemdsärmel gestickt hatte, mit dem dunkelblauen Garn aus Mutters Nähkästchen. Der Ärmel, den sie seit sieben Jahren bei sich trug, eingenäht ins Futter ihrer Jacke.
+
+Sie riss die Morsetaste an sich, Antónios Messingtaste, und gab mit zitternden Fingern: WER? WER? WER?
+
+Nichts.
+
+Sie gab es noch einmal. Und noch einmal. Sie gab ihren eigenen Namen, den sie nie über Funk gab, nie, nicht einmal Lucien. SERAFINA. RUA DA PRATA. PAI?
+
+Das Rauschen blieb Rauschen. Die Stimme ohne Farbe kam nicht wieder.
+
+Als Joaquim um sechs aufwachte, saß sie immer noch da. Sie erzählte es ihm. Er hörte zu, ohne zu unterbrechen, und dann nahm er das Frequenzheft und schrieb die Uhrzeit auf und die Wellenlänge, und unterstrich sie zweimal.
+
+«Es kann jeder gewesen sein», sagte er. «OUVI ist portugiesisch. Es gibt Portugiesen in Alexandria, in Istanbul, auf jedem Schiff im Mittelmeer. Es kann ein Zufall sein.»
+
+«Lucien sagt …»
+
+«Ich weiß, was Lucien sagt.» Er legte den Bleistift weg. «Und es kann eine Falle sein, Serafina. Die PVDE weiß, wer dein Vater war. Die Gestapo arbeitet mit der PVDE zusammen. Wenn jemand dich aus dem Netz locken will, dann genau so.»
+
+Sie wusste, dass er recht hatte. Sie wusste es so sicher, wie sie wusste, dass die Taschenuhr des Großvaters jeden Tag vier Sekunden vorging.
+
+Sie schrieb die vier Buchstaben trotzdem auf einen Zettel und steckte ihn in die Uhr, zu den anderen: zu «7,23 – Mitternacht – Joaquim», zu Annas «Ich sehe das Licht am Horizont», zum Zugticket aus Elvas, zum Foto von Lucien und Enzo. Dann zog sie die Uhr auf. Siebzehn Mal.
+
+---
+
+Im Februar brachen Funkpeilwagen in die Plaka ein.
+
+Nicht ein Wagen, drei. Graue Lieferwagen mit runden Rahmenantennen auf dem Dach, die sich langsam drehten, wie die Köpfe von Vögeln, die nach Beute suchen. Sie fuhren die Adrianou hinauf und die Kydathineon hinunter, im Schritttempo, Tag und Nacht. Zwei Tage nach dem ersten Wagen verhaftete die Feldgendarmerie einen Mann in Psyrri, einen Elektriker, der für eine Gruppe von Offizieren gesendet hatte, nach Kairo, an die Briten. Man fand ihn am nächsten Morgen nicht mehr. Man fand nur seine Frau, die vor dem Gebäude der Kommandantur in der Merlin-Straße stand und nicht wegging.
+
+Joaquim schaltete den Sender ab. Nicht gedrosselt. Abgeschaltet.
+
+«Wir sind zu laut geworden», sagte er. «Silvester war zu laut. Die Namen waren zu laut.»
+
+«Es war richtig», sagte Serafina.
+
+«Es war richtig», sagte er. «Und es war zu laut. Beides.»
+
+Sie saßen zu viert am Küchentisch, Joaquim, Serafina, Nikos und Kyria Despina, die keinen Grund hatte, dort zu sein, außer dass sie sonst niemanden mehr hatte. Auf dem Tisch lag eine Röhre, eine RL12P35, aus deutschen Wehrmachtsbeständen, die Andreou in Piräus gestohlen hatte. Sie war gesprungen. Es war die vorletzte.
+
+«Ohne Röhren kein Sender», sagte Joaquim. «Ohne Quarze keine sichere Frequenz. Wenn sie uns peilen, müssen wir springen können. Schnell. Jede Nacht eine andere Welle. Dafür brauche ich Quarze, und die gibt es hier nicht mehr.»
+
+«Wo gibt es sie?», fragte Nikos.
+
+Joaquim sah auf die Karte an der Wand. Sein Finger fuhr über das Meer, nach Osten, an den Inseln vorbei, Chios, die türkische Küste, Çeşme, und dann hinunter, an Zypern vorbei, bis zu dem Punkt, an dem das Mittelmeer aufhörte und das Land braun wurde.
+
+«Alexandria», sagte er. «Bei dem Apotheker in der Rue Fouad. Er hat im Winter gemorst, dass die Briten dort Material haben. Funker, Quarze, Röhren. Alles, was wir brauchen. Und dort sind die Leute, die den König mitgenommen haben, die griechische Regierung, die in Kairo sitzt. Wenn das Netz in Griechenland überleben soll, braucht es eine Verbindung dorthin. Nicht über Marseille. Direkt.»
+
+«Es gibt Boote», sagte Nikos langsam. «Kaikis. Fischerboote, die nachts von Euböa ablegen, nach Çeşme hinüber. Von dort geht es weiter, durch die Türkei, nach Syrien, nach Palästina, nach Ägypten. Offiziere fliehen so. Junge Männer, die kämpfen wollen. Es ist gefährlich. Die Hälfte kommt nicht an.»
+
+«Die Hälfte kommt an», sagte Joaquim.
+
+Serafina sah ihn an, und sie wusste, was er dachte, bevor er es sagte. Sie hörte es, wie sie alles hörte, was er dachte, seit der Nacht im Oktober 1934, als der Vater verschwunden war und Joaquim an seine Stelle getreten war.
+
+«Nein», sagte sie.
+
+«Serafina.»
+
+«Nein. Wir sind zusammen gegangen. Aus Lissabon, über die Grenze bei Badajoz, über die Pyrenäen, nach Marseille, hierher. Wir gehen nicht auseinander.»
+
+«Wir sind in Marseille auseinandergegangen», sagte Joaquim sanft. «Du und Lucien.»
+
+Sie schwieg. Es tat weh, weil es stimmte.
+
+«Jemand muss hierbleiben», sagte er. «Der Sender bleibt hier. Die sieben Knoten bleiben hier. Nikos kann senden, aber er hört nicht, was du hörst. Niemand hört, was du hörst. Wenn ich gehe und du bleibst, bleibt das Netz in Athen lebendig. Wenn wir beide gehen, ist es tot.» Er griff über den Tisch und nahm ihre Hand, die Hand, an der der Fingerknöchel vom Morsen immer etwas gerötet war. «Ich komme wieder. Mit Quarzen, mit Röhren, mit einer Verbindung nach Kairo. Und dann ist das Netz nicht mehr nur ein Netz aus Leuten, die sich trösten. Dann ist es etwas, das die Deutschen fürchten müssen.»
+
+«Und wenn du nicht wiederkommst?»
+
+Joaquim antwortete nicht sofort. Er griff in die Brusttasche seines Hemdes und holte etwas heraus, das Serafina noch nie gesehen hatte: einen kleinen, flachen Schlüssel aus Messing, an einem Lederband.
+
+«Der Schlüssel zu Haddads Lager in der Rue d'Aubagne», sagte er. «Dort liegen die Frachtbücher. Das ganze Archiv, das ich nicht bei Zé oder bei Anna habe. Jeder Name seit 1934. Wenn ich nicht wiederkomme, gehört es dir.»
+
+Er legte ihr das Band um den Hals, neben die Kette der Taschenuhr. Das Messing war warm von seinem Körper.
+
+Nikos räusperte sich. «Andreous Schwager hat ein Kaiki in Chalkida. Er fährt Mitte März, bei Neumond.»
+
+«Dann fahre ich Mitte März», sagte Joaquim.
+
+---
+
+In der Nacht, bevor er ging, saßen sie auf der Dachterrasse unter der Wäscheleine, die eine Antenne war, und sahen auf den Fels. Die Fahne war wieder da. Die Deutschen hatten eine neue gehisst, gleich am Tag danach, größer als die alte. Aber die Stadt sah sie nicht mehr an. Serafina hatte es bemerkt, in den Monaten seither: Die Athener sahen nicht mehr zur Akropolis hinauf. Sie sahen auf die Straße, auf ihre Füße, in die Gesichter der anderen. Als hätten sie sich verabredet, dass die Fahne nicht existierte, solange niemand hinsah.
+
+«Weißt du, was mein Vater zu mir gesagt hat, an meinem letzten Geburtstag mit ihm?», fragte Serafina. «Sechzehn war ich. Er hat gesagt: Eine Uhr misst nicht die Zeit. Sie misst, wie lange man auf etwas wartet.»
+
+Joaquim lachte leise. «Das klingt nach António.»
+
+«Ich warte seit sieben Jahren», sagte sie. «Auf ihn. Ich weiß nicht, ob er lebt. Ich weiß nicht, ob die Stimme ohne Farbe er war. Aber ich warte. Und jetzt soll ich auch noch auf dich warten.»
+
+«Ja», sagte Joaquim. «Das sollst du.»
+
+Er nahm ihre Hand, und sie saßen schweigend, und unter ihnen schlief die Stadt, die hungerte und fror und nicht mehr zur Akropolis hinaufsah. Irgendwo in der Plaka hustete ein Kind. Irgendwo zog eine Patrouille vorüber. Irgendwo, in einem Keller in Kokkinia, in einem Kloster bei Theben, in einem Bootsschuppen in Piräus, lauschten Menschen in die Nacht und warteten auf eine Stimme, die ihnen sagte, dass sie nicht allein waren.
+
+«Ich habe Angst», sagte Serafina.
+
+«Ich auch», sagte Joaquim. «Das ist gut. Wer keine Angst hat, hört nicht mehr richtig zu.»
+
+Am Morgen war er fort. Auf dem Küchentisch lag ein Zettel in seiner engen, schrägen Coimbra-Handschrift, unter Enzos Brille:
+
+*Zieh die Uhr auf. Siebzehn Mal. Und eine achtzehnte Umdrehung für mich. – Q.*
+
+Serafina zog die Uhr auf. Siebzehn Mal. Dann hielt sie inne, den Daumen auf der Krone, und spürte den Widerstand der Feder, die schon gespannt war, und sie wusste, dass man eine Uhr nicht überdrehen darf, weil die Feder sonst bricht.
+
+Sie drehte trotzdem ein achtzehntes Mal. Ganz vorsichtig. Nur ein kleines Stück.
+
+Die Feder hielt.
+
+---
+
 # Kapitel 18: Horizonte neuer Möglichkeiten
 
 Der Herbst kam spät nach Athen in jenem Jahr 1942, und als er kam, brachte er keinen Regen, sondern Stille. Die Stadt lag unter einer Decke aus Staub und Hunger. Auf den Straßen patrouillierten fremde Uniformen, an den Mauern klebten Verordnungen in einer Sprache, die nicht die der Stadt war, und in den Schlangen vor den Bäckereien sprach niemand mehr laut.
