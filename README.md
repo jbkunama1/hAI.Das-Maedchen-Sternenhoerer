@@ -68,7 +68,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 17 | Am Ufer des Nils | ✅ ausgebaut |
 | 18 | Horizonte neuer Möglichkeiten | 📝 Rohfassung |
 | 19 | Die letzte Frequenz | ✅ ausgebaut |
-| 20 | Das Herz des Netzes | 📝 Rohfassung |
+| 20 | Das Herz des Netzes | ✅ ausgebaut |
 
 ## 📚 Serie
 
