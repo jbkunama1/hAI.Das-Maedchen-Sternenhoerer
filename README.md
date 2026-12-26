@@ -52,7 +52,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 1 | Der Bernstein-Herbst | ✅ ausgebaut |
 | 2 | Die stillen Uhren | ✅ ausgebaut |
 | 3 | Die Sprache der Wellen | ✅ ausgebaut |
-| 4 | Der Mann ohne Frequenz | ⏳ geplant |
+| 4 | Der Mann ohne Frequenz | ✅ ausgebaut |
 | 5 | Das Radio des Schweigens | 📝 Rohfassung |
 | 6 | Der erste Test | 📝 Rohfassung |
 | 7 | Der Dachboden in Berlin | ⏳ geplant |

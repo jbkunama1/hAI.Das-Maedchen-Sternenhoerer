@@ -1271,6 +1271,272 @@ Sie zählte mit, wie sie es als Kind getan hatte. Und zum ersten Mal seit Wochen
 
 ---
 
+# Kapitel 4: Der Mann ohne Frequenz
+
+Joaquim Mendes Lobo hatte im Leben drei Dinge gelernt, und er hatte sie in der falschen Reihenfolge gelernt.
+
+Zuerst hatte er gelernt, wie man spricht. Dann hatte er gelernt, wie man schweigt. Und erst ganz zuletzt, als er schon glaubte, es sei zu spät für alles, hatte er gelernt, wie man zuhört.
+
+In der Nacht, nachdem das Mädchen aus der Rua da Prata an seine Tür geklopft hatte, zweimal, dann einmal, saß er bis zum Morgengrauen auf seinem Bett und dachte darüber nach, in welcher Reihenfolge sie diese drei Dinge lernen würde. Und ob er das Recht hatte, sie ihr beizubringen.
+
+---
+
+Er war in einem Dorf im Ribatejo aufgewachsen, in der weiten, flachen Ebene am Tejo, wo der Fluss im Winter über die Ufer trat und die Felder in einen grauen, spiegelnden See verwandelte, aus dem nur die Korkeichen ragten wie Ertrinkende. Sein Vater war Pächter gewesen, auf dem Land eines Großgrundbesitzers, den niemand im Dorf je gesehen hatte. Seine Mutter hatte Wäsche für das Gutshaus gewaschen. Sie hatten sieben Kinder gehabt, und drei davon hatten den ersten Winter nicht überlebt.
+
+Joaquim war das vierte. Und er war das, was man im Dorf einen *Fragenden* nannte, halb liebevoll, halb besorgt, so wie man von einem Kind sagte, es habe ein schwaches Herz.
+
+Er wollte wissen, warum der Fluss im Winter stieg. Warum die Störche jedes Jahr auf denselben Kirchturm zurückkamen. Warum die Glocke von Santarém, die man bei Westwind bis ins Dorf hörte, an manchen Tagen lauter klang als an anderen. Und vor allem wollte er wissen, woher die Stimmen kamen.
+
+Es gab nur ein einziges Radio im Dorf. Es stand in der Taverne von Senhor Abílio, ein großer, polierter Kasten aus Nussholz mit einer Stoffbespannung an der Vorderseite, und an Sonntagabenden versammelten sich die Männer davor, um die Fußballergebnisse zu hören oder die Reden aus Lissabon. Kinder durften nicht hinein. Doch Joaquim, acht Jahre alt, kauerte draußen unter dem Fenster, das Ohr an die Holzläden gepresst, und lauschte.
+
+Es war nicht der Inhalt, der ihn fesselte. Die Reden verstand er nicht, und für Fußball interessierte er sich nicht. Es war die Tatsache selbst. Dass ein Mann in Lissabon, hundert Kilometer entfernt, in einen Trichter sprach, und seine Stimme kam hier heraus, in diesem Kasten, in dieser Taverne, in diesem Dorf, in dem nicht einmal die Straße gepflastert war. Ohne Draht. Ohne Kabel. Durch die Luft.
+
+«Wie kommt die Stimme da hinein?», fragte er den Pfarrer, weil der Pfarrer der Einzige im Dorf war, der Bücher besaß.
+
+Der Pfarrer, ein freundlicher, kurzsichtiger Mann, der lieber Bienen züchtete als predigte, sah ihn lange an. Dann ging er in sein Haus und kam mit einem Buch zurück. Es war alt und zerfleddert, und es war auf Französisch, und auf dem Umschlag stand: *La Télégraphie sans fil*.
+
+«Ich kann es nicht lesen», sagte Joaquim.
+
+«Dann lernst du es eben», sagte der Pfarrer.
+
+---
+
+Mit zwölf baute er seinen ersten Empfänger. Er bestand aus einer leeren Sardinendose, einer Spule aus Kupferdraht, die er einem Zaun abgeschwatzt hatte, und einem Kristall aus Bleiglanz, den der Pfarrer ihm aus Lissabon mitgebracht hatte. Er hängte die Antenne in die Krone der höchsten Korkeiche am Feldrand und legte sich nachts mit dem Kopfhörer unter den Baum, den der Pfarrer ihm geliehen hatte, und lauschte.
+
+Zuerst hörte er nichts. Nur das Zirpen der Grillen und das Rauschen des Windes in den Blättern und das ferne Bellen der Hunde vom Gutshof.
+
+Dann, in der vierten Nacht, um halb zwölf, hörte er etwas. Es war leise, so leise, dass er zuerst glaubte, er bilde es sich ein. Ein Klavier. Ein Mann, der in einer fremden Sprache sang. Und darunter ein Knistern und Pfeifen, wie Sterne, die zerbrachen.
+
+Er lag die ganze Nacht unter der Eiche und weinte, und er wusste nicht, warum.
+
+Als er am Morgen nach Hause kam, nass vom Tau, mit Blättern im Haar, schlug ihn sein Vater, weil er die Ziegen nicht gefüttert hatte. Seine Mutter verband ihm die Hand, die er sich an einem Draht aufgerissen hatte, und sagte nichts. Doch am Abend, als sein Vater in der Taverne war, setzte sie sich zu ihm auf die Bank vor dem Haus.
+
+«Was hast du gehört?», fragte sie leise.
+
+«Musik», sagte Joaquim. «Aus Spanien. Oder aus Frankreich. Ich weiß es nicht.»
+
+Seine Mutter nickte lange. Dann sagte sie etwas, das er nie vergessen würde.
+
+«Dann geh dorthin, wo die Musik herkommt, Quim. Hier gibt es nur Wasser und Kork.»
+
+---
+
+Er ging nach Coimbra. Der Pfarrer hatte Briefe geschrieben, an einen Bischof, an einen Professor, an einen Wohltäter, der Stipendien an begabte Bauernsöhne vergab, solange sie fromm waren und nicht zu viele Fragen stellten. Joaquim war begabt. Und er lernte, wie man so tat, als stelle man keine Fragen.
+
+Coimbra war eine Stadt auf einem Hügel, gekrönt von der alten Universität, deren weiße Mauern über dem Fluss Mondego leuchteten. Die Studenten trugen schwarze Umhänge und sangen nachts unter den Fenstern ihrer Geliebten Fado, einen anderen Fado als in Lissabon, getragener, akademischer, mit Gitarren, deren Klang so hell war wie Glas. Joaquim trug den Umhang eines älteren Studenten, der ihn ihm vererbt hatte und der ihm zu groß war. Er sang nie. Er verbrachte seine Nächte im Laboratorium der physikalischen Fakultät, wo ein alter Professor, der in Paris bei Édouard Branly studiert hatte, ihm erlaubte, an den Geräten zu arbeiten.
+
+Dort lernte er alles, was er wissen wollte. Wie die Wellen entstanden. Wie man sie formte, verstärkte, bündelte. Wie man sie auf eine Reise schickte, über Berge und Meere, und wie man sie am anderen Ende wieder einfing. Er lernte die Sprache der Röhren und Spulen und Kondensatoren, und sie war ihm vertrauter als jede menschliche Sprache. Sie log nicht. Sie verlangte nichts. Sie tat, was die Gesetze der Physik ihr vorschrieben, und diese Gesetze galten für den Großgrundbesitzer genauso wie für den Pächtersohn.
+
+Und er lernte zu sprechen.
+
+Das war das Erste der drei Dinge, und es kam unerwartet. Es kam in Gestalt eines Medizinstudenten aus Porto mit rotem Haar und einer Stimme wie eine Kirchenglocke, der Fernando hieß und der eines Abends im Laboratorium auftauchte und fragte, ob man mit einem dieser Apparate auch Flugblätter drucken könne.
+
+«Nein», sagte Joaquim. «Das ist ein Sender. Keine Druckerpresse.»
+
+«Schade», sagte Fernando. «Aber du weißt doch bestimmt, wo man eine Druckerpresse herbekommt. Du siehst aus wie jemand, der weiß, wie Maschinen funktionieren.»
+
+Es war das Jahr 1928. Zwei Jahre zuvor hatten die Generäle in Lissabon die Republik abgeschafft. Im März sollte ein Präsident gewählt werden, und es gab nur einen einzigen Kandidaten. Die Zeitungen nannten es ein Fest der Nation. Fernando nannte es eine Farce, laut, in den Tavernen, mit seiner Kirchenglockenstimme, und die Studenten um ihn herum lachten und nickten und sahen sich danach um, wer zuhörte.
+
+Joaquim fand eine Druckerpresse. Sie stand im Keller eines Buchbinders in der Unterstadt, alt und verrostet, und er brauchte drei Nächte, um sie wieder zum Laufen zu bringen. Fernando schrieb die Texte. Joaquim druckte sie. Und weil er beim Drucken die Texte las, Zeile für Zeile, Buchstabe für Buchstabe, begann er, sie zu verstehen. Und weil er sie verstand, begann er, mit Fernando darüber zu streiten. Und weil er mit Fernando stritt, in den Nächten im Keller, zwischen den Druckbögen und den Farbtöpfen, entdeckte Joaquim Mendes Lobo, der Pächtersohn aus dem Ribatejo, der sein Leben lang nur mit Maschinen gesprochen hatte, dass er eine Stimme hatte.
+
+Eine eigene. Mit Meinungen und Zorn und Hoffnung darin.
+
+Es war ein berauschendes Gefühl. Es war wie die Nacht unter der Korkeiche, als die Musik aus dem Nichts gekommen war.
+
+Es dauerte vier Monate.
+
+---
+
+Sie holten ihn in einer Nacht im Juli, in seinem Zimmer unter dem Dach eines Hauses in der Rua da Matemática. Es war kein lautes Klopfen. Es war ein höfliches, geduldiges Klopfen, dreimal, Pause, dreimal. Das Klopfen von Menschen, die wussten, dass man ihnen öffnen würde. Er öffnete. Am nächsten Morgen stand der alte Professor vor dem Polizeigebäude und protestierte, und man bedeutete ihm höflich, dass er nach Hause gehen solle, wenn er seinen Lehrstuhl behalten wolle.
+
+Fernando hatten sie am Abend davor geholt. Das erfuhr Joaquim erst später. Er erfuhr auch, dass Fernando nichts gesagt hatte. Nicht in der ersten Nacht, nicht in der zweiten. Erst in der dritten, als sie ihm das Wasser gaben, hatte er einen Namen gesagt, und es war Joaquims Name gewesen.
+
+Joaquim hatte ihm nie einen Vorwurf daraus gemacht. Nicht einmal in den schlimmsten Nächten. Er hatte gesehen, wie Fernando danach aussah, ein einziges Mal, auf dem Gang, als man sie aneinander vorbeiführte. Die rote Haarfarbe war noch da. Die Kirchenglockenstimme nicht mehr.
+
+Achtzehn Monate.
+
+Er sprach später nie darüber, nicht einmal mit António Varela, der ihn nie danach fragte. Doch es gab Nächte, in denen er es wieder erlebte, Sekunde für Sekunde, mit einer Genauigkeit, die nur das Gedächtnis eines Menschen hat, der darauf trainiert ist, Messwerte abzulesen.
+
+Er erinnerte sich an die Zelle, die so niedrig war, dass er nicht stehen konnte, und so kurz, dass er nicht liegen konnte. Er erinnerte sich an die Fesseln, die zu eng waren und die man ihm drei Wochen lang nicht abnahm, bis das Fleisch an seinem Handgelenk sich um das Eisen schloss. Er erinnerte sich an das Licht, das nie ausging, und an die Stimmen auf dem Gang, die nie aufhörten, und an die Fragen, immer dieselben Fragen, Tag und Nacht, wer, wo, wann, mit wem.
+
+Und er erinnerte sich an die Stille. Das war das Seltsamste. Dass es inmitten all des Lärms eine Stille gab, die er nie zuvor gekannt hatte. Eine Stille in ihm selbst. Als hätte jemand den Knopf umgedreht und die Frequenz verloren. Als hätte er nur noch Rauschen in sich.
+
+Irgendwann, nach dem zehnten Monat oder dem elften, hörte er auf, auf die Fragen zu antworten. Nicht aus Mut. Nicht aus Trotz. Sondern weil er nicht mehr wusste, wie man es machte. Die Worte waren nicht mehr da. Er öffnete den Mund, und es kam nichts heraus.
+
+Sie schlugen ihn dafür. Dann schlugen sie ihn nicht mehr. Dann, nach achtzehn Monaten, ohne Erklärung, ohne Urteil, ohne Prozess, an einem Morgen im Januar 1930, öffneten sie die Tür und sagten ihm, er könne gehen.
+
+Er ging. Er stand auf der Straße vor dem Gefängnis, in Kleidern, die ihm nicht mehr passten, weil er zwanzig Kilo verloren hatte, mit einer Narbe am Handgelenk, die nie mehr weggehen würde, und er hatte keine Stimme mehr.
+
+Das war das Zweite, was er im Leben lernte. Wie man schweigt.
+
+---
+
+Er ging nicht zurück nach Coimbra. Das Stipendium war gestrichen, der alte Professor emeritiert, Fernando verschwunden, man sagte nach Brasilien, man sagte nach Afrika, man sagte gar nichts. Er ging nicht zurück ins Ribatejo. Er konnte seiner Mutter nicht in die Augen sehen. Er hatte dorthin gehen sollen, wo die Musik herkam, und er hatte nur den Lärm gefunden.
+
+Er ging nach Lissabon, weil Lissabon die einzige Stadt war, die groß genug war, um darin zu verschwinden.
+
+Die ersten Monate schlief er in den Arkaden an der Praça do Comércio, zwischen den Bettlern und den Matrosen, die ihr Schiff verpasst hatten. Er schleppte Kisten auf den Docks, wenn man ihn ließ, und meistens ließ man ihn nicht, weil er zu dünn war und weil er nicht sprach, wenn man ihn etwas fragte. Man hielt ihn für taubstumm. Er widersprach nicht. Er konnte nicht.
+
+Das Einzige, was er aus Coimbra mitgenommen hatte, war ein Radio.
+
+Er hatte es selbst gebaut, im letzten Winter vor der Verhaftung, aus Teilen, die er im Laboratorium zusammengesucht hatte. Es war ein kleines, empfindliches Gerät in einem Gehäuse aus Zedernholz, kaum größer als eine Zigarrenkiste, mit zwei Röhren und einer Spule, die er mit einer Präzision gewickelt hatte, auf die er heute noch stolz war. Er hatte es in der Nacht seiner Verhaftung in einem Versteck unter dem Fußboden seines Zimmers zurückgelassen, und als er nach achtzehn Monaten nach Coimbra zurückkam, nur für einen Tag, nur um seine Sachen zu holen, war es noch da gewesen. Als hätte es auf ihn gewartet.
+
+Er trug es mit sich herum, eingewickelt in ein Hemd, in einem Leinensack. Er schaltete es nie ein. Er konnte es nicht. Er hatte Angst vor dem, was er hören würde. Oder vielleicht hatte er Angst davor, dass er gar nichts hören würde. Dass in ihm nur noch Rauschen war, und im Radio auch.
+
+Im Herbst 1930 hatte er seit drei Tagen nichts gegessen. Und so ging er, den Sack über der Schulter, durch die Baixa, auf der Suche nach einem Laden, der Radios kaufte.
+
+---
+
+Es war ein Uhrmacherladen in der Rua da Prata. Er wusste nicht, warum er ausgerechnet dort hineinging. Vielleicht, weil im Schaufenster neben den Uhren ein altes Radio stand, ein Philips, mit einem Schild, auf dem *Reparaturen* stand. Vielleicht, weil er durch die Scheibe das Ticken hörte, Dutzende von Uhren, die alle gleichzeitig tickten, und weil es ihn an etwas erinnerte, das er vergessen hatte. Vielleicht einfach, weil er nicht mehr weitergehen konnte.
+
+Hinter dem Ladentisch saß ein großer Mann, zu groß für einen Uhrmacher, mit einer Lupe im Auge und großen, behutsamen Händen, die gerade das Werk einer Taschenuhr zusammensetzten.
+
+Joaquim stellte den Sack auf den Ladentisch. Er wickelte das Radio aus dem Hemd. Er schob es über das grüne Filztuch zu dem Mann hinüber.
+
+Der Mann nahm die Lupe aus dem Auge und betrachtete das Radio lange. Er sagte nichts. Er drehte es um, öffnete die Rückwand mit einem kleinen Schraubenzieher, den er aus der Kitteltasche zog, und betrachtete das Innere. Er beugte sich darüber, nah, so nah, dass seine Nase fast die Röhren berührte. Dann setzte er die Lupe wieder ein und betrachtete die Spule.
+
+Joaquim stand da und wartete. Er wartete darauf, dass der Mann einen Preis nannte. Er hätte jeden Preis angenommen.
+
+Doch der Mann nannte keinen Preis. Er sah auf, nahm die Lupe heraus und sah Joaquim an. Lange. Mit einem Blick, der durch ihn hindurchzugehen schien, durch die Kleider, die nicht passten, durch die Haut, die zu blass war, bis zu der Stelle, an der früher seine Stimme gewesen war.
+
+«Wer hat diese Spule gewickelt?», fragte der Mann.
+
+Joaquim öffnete den Mund. Nichts kam heraus.
+
+Der Mann wartete. Er wartete lange, ohne Ungeduld, so wie man wartet, wenn eine Uhr stehen geblieben ist und man weiß, dass sie gleich wieder anspringen wird, wenn man ihr nur Zeit lässt.
+
+Joaquim zeigte mit dem Finger auf sich selbst.
+
+Der Mann nickte langsam. Dann stand er auf, ging in die Werkstatt hinter dem Laden und kam mit einem Teller zurück. Brot, Käse, ein paar Oliven. Er stellte ihn auf den Ladentisch neben das Radio.
+
+«Iss», sagte er. «Und dann komm nach hinten. Ich habe drei Radios, die nicht funktionieren, und ich habe keine Ahnung, warum. Ich bin Uhrmacher. Keine Spulenwickler.»
+
+Er drehte sich um und ging in die Werkstatt. In der Tür blieb er noch einmal stehen.
+
+«Ich heiße António», sagte er. «Du musst mir deinen Namen nicht sagen. Nicht heute. Irgendwann.»
+
+---
+
+Es dauerte vier Monate, bis Joaquim ihm seinen Namen sagte.
+
+Vier Monate, in denen er jeden Morgen um acht in die Rua da Prata kam und jeden Abend um sieben ging. Vier Monate, in denen er in der Werkstatt hinter dem Laden saß, an einer zweiten Werkbank, die António für ihn freigeräumt hatte, und Radios reparierte, die die Kunden brachten, die António nicht reparieren konnte. Vier Monate, in denen António mit ihm sprach, beiläufig, ruhig, über die Uhren, die er reparierte, über das Wetter, über die Sardinen, die im Sommer besser waren als im Winter, über seine Frau aus dem Alentejo, die sang, wenn sie kochte, über seine Tochter, die zwölf Jahre alt war und Dinge hörte, die andere nicht hörten. Er stellte nie eine Frage. Er erwartete nie eine Antwort.
+
+Und Joaquim hörte zu.
+
+Das war das Dritte, was er im Leben lernte. Und es war das Wichtigste. Es war nicht das Zuhören, das er im Laboratorium gelernt hatte, das Zuhören auf Frequenzen und Messwerte und das Pfeifen der Röhren. Es war ein anderes Zuhören. Eines, bei dem man nicht wartete, bis der andere fertig war, um selbst etwas zu sagen. Eines, bei dem man einfach nur da war und die Worte des anderen in sich aufnahm, wie trockene Erde den Regen.
+
+António Varela redete, und Joaquim hörte zu. Und irgendwann, ohne dass er es bemerkte, begann in ihm etwas zu wachsen. Ganz leise. Wie ein Signal, das sich aus dem Rauschen herausschält, wenn man die Antenne nur um einen Fingerbreit dreht.
+
+Eines Abends im Februar, als sie gemeinsam ein altes Telefunken-Gerät zerlegten, dessen Lautsprecher schnarrte wie eine Ziege, sagte António, ohne aufzusehen: «Du weißt, dass man mit so einem Ding nicht nur empfangen kann?»
+
+Joaquim hielt inne.
+
+«Man kann auch senden», fuhr António fort und schraubte weiter. «Mit ein paar Änderungen. Einer anderen Röhre. Einer stärkeren Spule. Einem Schlüssel.» Er legte den Schraubenzieher beiseite und sah ihn an. «Es gibt Leute in dieser Stadt, die wissen wollen, was in den Gefängnissen geschieht. Und es gibt Leute in den Gefängnissen, die wissen wollen, dass jemand draußen an sie denkt.»
+
+Joaquim starrte ihn an.
+
+«Ich bin Uhrmacher», sagte António. «Ich kann keine Spulen wickeln. Nicht so wie du.» Er schob das zerlegte Telefunken über die Werkbank. «Wenn du nicht sprechen kannst, dann lass es senden.»
+
+Joaquim sah auf das Radio. Auf die Röhren und Drähte, die offen vor ihm lagen. Auf die Spule, die man nur ein wenig anders wickeln müsste. Er spürte, wie sich etwas in seiner Brust zusammenzog und gleichzeitig weitete, wie die Lunge eines Ertrinkenden, der zum ersten Mal wieder die Oberfläche durchbricht.
+
+«Joaquim», sagte er.
+
+Seine Stimme war rau und fremd und brach in der Mitte. Es war das erste Wort, das er seit zwei Jahren gesprochen hatte.
+
+António Varela lächelte. Er sagte nichts. Er reichte ihm nur den Schraubenzieher.
+
+---
+
+Er sendete zum ersten Mal im April 1931, aus einem Dachboden in der Mouraria, mit einem Gerät, das er aus drei kaputten Radios zusammengebaut hatte. Er sendete keine Worte. Er war noch nicht so weit. Er sendete Morsezeichen, kurze Nachrichten, die ihm António auf kleine Zettel schrieb und die er in Punkte und Striche verwandelte. Namen. Orte. Daten. *Carlos Silva, Aljube, seit 14. März. Familie braucht Brennholz.* Irgendwo in der Stadt, auf einem anderen Dachboden, in einem anderen Viertel, saß jemand mit einem Kopfhörer und schrieb mit.
+
+Erst im Jahr darauf, im Sommer 1932, sprach er zum ersten Mal ins Mikrofon.
+
+Er tat es um Mitternacht, auf 7,23, einer Frequenz, die zwischen zwei spanischen Stationen lag und die man nur hörte, wenn man genau wusste, wo man suchen musste. Er hatte sich vorher einen Text aufgeschrieben, sorgfältig, Wort für Wort, wie Fernando früher die Flugblätter geschrieben hatte. Doch als er den Schalter umlegte und das rote Lämpchen am Sender aufglühte, sah er auf den Zettel in seiner Hand und konnte ihn nicht lesen. Die Buchstaben verschwammen.
+
+Also sagte er etwas anderes. Er sagte das Einzige, was ihm einfiel. Das, was er in der Zelle gedacht hatte, jeden Tag, jede Nacht, achtzehn Monate lang.
+
+«Hier spricht niemand», sagte er. «Wer zuhört, ist nicht allein.»
+
+Das war alles. Dann schaltete er ab und saß lange zitternd im Dunkeln.
+
+Er sagte es von da an jede Nacht. Es wurde zu seiner Erkennungsmelodie, zu seinem Namen. Niemand im Netz kannte ihn als Joaquim. Sie kannten ihn als *Ninguém*. Niemand.
+
+Der Mann ohne Frequenz.
+
+---
+
+Das alles dachte er in der Nacht, nachdem Serafina Varela an seine Tür geklopft hatte. Er saß auf seinem Bett, im Licht der Petroleumlampe, zwischen den Röhren und Drähten, und dachte an das kleine, ernste Mädchen mit dem grünen Schal, das ihm ins Gesicht gesagt hatte, was er niemandem je erzählt hatte.
+
+*Du hast aufgehört zu sprechen. Als du rausgekommen bist.*
+
+Woher hatte sie es gewusst? António hatte es ihr nicht erzählt, da war er sich sicher. António erzählte nie etwas, das nicht seins war. Und doch hatte sie es gewusst. Nicht ungefähr. Genau. Bis auf das Detail, dass es leichter war, ins Mikrofon zu sprechen als einem Menschen ins Gesicht.
+
+António hatte ihm einmal von ihr erzählt, in den ersten Monaten, als Joaquim noch schwieg. *Sie hört Dinge*, hatte er gesagt. *Nicht mit den Ohren. Sie hört das, was hinter den Worten ist. Wie ein Empfänger, der auf eine Frequenz eingestellt ist, die sonst niemand kennt.* Joaquim hatte damals gedacht, es sei der Stolz eines Vaters. Jetzt wusste er es besser.
+
+Er stand auf und öffnete einen der Fensterläden einen Fingerbreit. Unten in der Gasse war es still. Über den Dächern der Alfama verblasste der Mond, und im Osten, über dem Fluss, begann der Himmel grau zu werden.
+
+Der Mann im hellen Mantel. Er hatte ihn gesehen, von seinem Posten im ersten Stock eines Hauses gegenüber dem Triumphbogen, wo er seit Stunden gewartet hatte, um zu sehen, ob jemand an die Säulen kam. Er hatte ihn sofort erkannt. Es war nicht der Mann mit der goldenen Brille. Es war einer seiner Leute. Ein junger, eifriger Mann, der Oliveira hieß und der in den Tavernen der Mouraria herumsaß und so tat, als sei er Arbeiter, und dessen Hände dafür viel zu weich waren.
+
+Sie beobachteten das Mädchen. Natürlich beobachteten sie es. Sie hatten António geholt, aber den Sender nicht gefunden, und sie wussten, dass es irgendwo einen Sender gab. Und wo hätte António ihn verstecken sollen, wenn nicht in seinem eigenen Haus?
+
+Joaquim schloss den Laden wieder.
+
+Sie war in Gefahr. Sie war in Gefahr, ob er ihr half oder nicht. Wenn er sie fortschickte, würde sie trotzdem jede Nacht vor dem Radio sitzen, das wusste er. Und irgendwann würde sie die Taste finden, die unter dem Deckel lag, und sie würde drücken, ohne zu wissen, wie man ein Signal tarnt, wie man die Frequenz wechselt, wie lange man senden kann, bevor sie einen anpeilen. Und dann würde es wieder ein höfliches Klopfen geben, in der Rua da Prata, um halb fünf.
+
+Wenn er ihr half, würde sie lernen. Und vielleicht, nur vielleicht, würde sie überleben.
+
+---
+
+In den folgenden Wochen sendete er jede Nacht. Um Mitternacht, auf 7,23, wie immer. Doch seine Sendungen wurden länger.
+
+Er sprach nicht mehr nur von Verhaftungen und Gefängnissen. Er sprach von Wellen. Er erzählte, scheinbar ohne Zusammenhang, wie ein Mann, der nachts nicht schlafen kann und ins Leere redet, von der Physik des Äthers. Wie man eine Frequenz erkennt, die von einem Peilwagen überwacht wird, an dem leisen Knacken, das entsteht, wenn sich ein zweiter Empfänger auf dieselbe Welle setzt. Wie man nie länger als sieben Minuten am Stück senden darf. Wie man die Antenne so ausrichtet, dass das Signal nach Norden geht und nicht nach Süden, wo die Polizeizentrale lag. Wie man zwei Frequenzen verabredet und zwischen ihnen springt, nach einem Rhythmus, den nur die beiden Beteiligten kennen. Wie ein Uhrwerk.
+
+Er wusste nicht, ob sie zuhörte. Er hoffte es.
+
+Und dann, in der dritten Woche des Januars 1935, an einem Abend, an dem es so heftig regnete, dass das Wasser die Treppengassen der Alfama hinunterstürzte wie ein Bach, klopfte es an seiner Tür. Zweimal. Dann einmal.
+
+Sie stand da, nass bis auf die Haut, den grünen Schal um die Schultern, und hielt ihm ein Blatt Papier hin, das sie unter dem Mantel trocken gehalten hatte.
+
+Er nahm es. Es war bedeckt mit einer sauberen, runden Schrift. Notizen. Alles, was er in den letzten Wochen gesendet hatte, Wort für Wort. Und dazwischen, in den Rändern, ihre eigenen Anmerkungen. Fragen. Skizzen. Und unten auf der Seite, unterstrichen: *Warum sieben Minuten? Wie lange brauchen sie, um anzupeilen?*
+
+Joaquim sah auf das Blatt. Dann sah er auf das Mädchen.
+
+«Vier bis sechs Minuten», sagte er. «Wenn sie gut sind. Und sie sind gut.»
+
+«Dann sind sieben Minuten zu lang.»
+
+Er öffnete den Mund. Und schloss ihn wieder.
+
+Sie hatte recht. Er hatte es immer gewusst und nie ausgesprochen. Er hatte sich gesagt, dass sieben Minuten ein vertretbares Risiko seien, weil er so viel zu sagen hatte. Weil sieben Minuten das Minimum waren, um wenigstens ein paar Namen durchzugeben. Weil er nicht weniger sagen wollte.
+
+«Du hast recht», sagte er leise.
+
+Serafina nickte, als hätte sie nichts anderes erwartet. Dann sah sie an ihm vorbei in das Zimmer, auf die Röhren und Drähte und das halb zerlegte Radio, das immer noch auf dem Tisch lag.
+
+«Mein Vater hat in seinem Notizbuch eine Mühle erwähnt», sagte sie. «Draußen, hinter Benfica. Eine alte Windmühle auf einem Hügel. Er hat eine Zeichnung gemacht. Mit einer Antenne, die man in die Flügel spannen kann.» Sie sah ihn an. «Von dort oben geht das Signal weiter. Viel weiter. Bis nach Spanien. Vielleicht bis nach Frankreich.»
+
+Joaquim kannte die Mühle. António hatte sie gefunden, im Sommer 1933, auf einem seiner langen Spaziergänge, die er unternahm, wenn ihm die Stadt zu eng wurde. Sie hatten davon gesprochen, eines Tages dort einen stärkeren Sender aufzubauen. Einen, der nicht nur die Stadt erreichte, sondern die Welt. Doch dann war immer etwas dazwischengekommen. Und dann war António verschwunden.
+
+«Du weißt, was du da vorschlägst», sagte er.
+
+«Ja.»
+
+«Du hast deiner Mutter etwas versprochen.»
+
+«Ich habe versprochen, nicht zu senden», sagte Serafina. «Von einer Mühle zu senden habe ich nicht versprochen. Und eine Antenne aufzuhängen auch nicht.» Ein kleines, trotziges Lächeln huschte über ihr Gesicht, so flüchtig, dass er es fast übersehen hätte. Es war Antónios Lächeln. «Außerdem senden ja nicht wir. Die Mühle sendet.»
+
+Joaquim sah sie an, dieses nasse, ernste, unmögliche Mädchen, und spürte, wie sich in seiner Brust wieder etwas weitete, wie damals in der Werkstatt, als António ihm den Schraubenzieher gereicht hatte.
+
+Draußen rauschte der Regen. Unten in der Gasse sang jemand, trotz des Wetters, einen Fado, und die Stimme brach sich an den nassen Mauern und kam vielfach zurück, wie ein Echo, wie ein Chor.
+
+«Komm herein», sagte er. «Du bist nass. Und wir haben viel zu tun.»
+
+Er trat zur Seite und ließ sie herein. Dann schloss er die Tür und schob den Riegel vor.
+
+Und zum ersten Mal seit fünf Jahren hatte Joaquim Mendes Lobo, der Mann, der sich *Niemand* nannte, das Gefühl, dass er nicht mehr allein sendete.
+
+---
+
 # Kapitel 5: Das Radio des Schweigens
 
 Die vorherigen Tage waren in einer Art Wartezeit verstrichen, zwischen dem Vergehen und dem Beginn. Serafina hatte bemerkt, wie sich etwas in der Luft um sie herum veränderte – wie sich die Stille in eine Erwartung verwandelte, als wartete die ganze Welt auf ein Signal, das noch nie gesendet worden war.
