@@ -891,75 +891,383 @@ Die Zeit ging weiter.
 
 # Kapitel 3: Die Sprache der Wellen
 
-Die Nacht in Lissabon gehörte jenen, die nichts zu verlieren hatten – oder alles. Serafina schlenderte durch Gassen, die ihr vertraut waren wie die Linien auf ihrer eigenen Hand. Jeder Stein, jede Wendung kannte sie, doch sie sah sie nun mit anderen Augen: als könne jede Ecke ein Tor sein, jeder Schatten ein Gastgeber für Geschichten, die erzählt werden wollten.
+Der Donnerstag kam grau und windig, und Serafina hatte das Gefühl, dass er sich Zeit ließ.
 
-Sie erreichte das Flussufer, wo die Tagelöhner und Kaufleute noch immer beschäftigt waren, ihre Lasten zu sortieren, zu tauschen, zu versteuern. Das Wasser des Tejo glitt leise am Ufer entlang, ein dunkles Band, das die Stadt mit der Weite des Meeres verband. An diesem Abend lag eine schwere Stille über allem, als hätte die Stadt selbst den Atem angehalten.
+Sie arbeitete den ganzen Vormittag in der Werkstatt, an einer Weckuhr aus Blech, die ein Schuster aus der Rua dos Sapateiros gebracht hatte und die jeden Morgen eine Stunde zu spät klingelte, sodass der Mann seit Wochen zu spät zu seiner Arbeit kam. Es war eine einfache Reparatur, eine verbogene Feder am Läutwerk, doch Serafinas Finger waren unruhig. Zweimal rutschte ihr der Schraubenzieher ab. Einmal stach sie sich mit der Pinzette in den Daumen, und ein einzelner Blutstropfen fiel auf das Zifferblatt, rund und rot wie die Laterne über der Tür der Taverne in der Alfama.
 
-Serafina trat an die Brüstung, ihr Schal wehte leicht im Wind, der vom Meer kam – salzig, unerbittlich, voller Erinnerungen an fernere Länder und zurückgelassene Träume. Unten auf dem Kai kreisten Möwen, ihre Rufe schnitten durch die Nacht wie Messer durch Seide. Ein alter Fischer winkte sie zu, seine Hände waren gealtert wie Rinde, und er rief etwas in einer Sprache, die Serafina nicht verstand, aber deren Rhythmus sie zu spüren glaubte.
+Am Nachmittag stand ihre Mutter in der Tür zur Werkstatt.
 
-«Er erzählt von Reisen», murmelte sie sich selbst zu. «Oder von denen, die nie zurückgekehrt sind.»
+«Wann gehst du?»
 
-Sie wusste, dass sie bald gehen musste. Das spürte sie in jedem Faser ihres Seins, wie eine unsichtbare Zugfeder, die sich zusammenzog. Doch vorerst gab es hier Momente wie diesen – das Rauschen des Wassers, die Stimmen der Stadt, das eigene Pulsieren unter ihrer Haut. Es gab Menschen, die ihr begegneten und die sie brauchten, ohne es zu wissen.
+«Wenn die Fischer heimkehren», sagte Serafina. «Bei Sonnenuntergang.»
 
-Eine junge Mutter schob einen Kinderwagen vor sich her, das Kind schlief friedlich, seine kleinen Händchen krallten sich an den Stoff des Wagens. Serafina konnte nicht widerstehen. Sie setzte sich neben sie auf die Bank, und die Mutter blickte sie fragend an.
+Maria Varela nickte. Sie trat näher und legte etwas auf die Werkbank, neben die Weckuhr. Es war der grüne Schal der Großmutter, frisch gewaschen und gefaltet. Darauf lag ein kleines Stück Brot, in ein sauberes Tuch gewickelt, und eine Münze.
 
-«Er schläft gut», sagte die Mutter, ihre Stimme müde, aber sanft.
+«Für die Straßenbahn, falls du schnell zurückmusst», sagte ihre Mutter. «Und für den Fall, dass du Hunger hast.» Sie zögerte. «Und für den Fall, dass niemand kommt.»
 
-«Süßigkeiten im Gepäck», antwortete Serafina und zog eine kleine, selbstgebundene Tasche hervor, gefüllt mit etwas, das wie Sternenstaub aussah – eigentlich nur Kräuter und Erinnerungen, die sie gesammelt hatte. «Geschichten dazu. Für später.»
+«Es wird jemand kommen.»
 
-Die Mutter lächelte, nahm das Päckchen. «Du sprichst viel für jemanden, der kaum spricht.»
+«Ich weiß.» Ihre Mutter strich mit dem Finger über den Schal, wie sie über das Hemd im Korb gestrichen hatte, vor dem Schalter in der Rua António Maria Cardoso. «Davor habe ich ja Angst.»
 
-«Manchmal sagen die Stille mehr als Worte», erwiderte Serafina. Sie schwieg einen Moment, lauschte dem Wasser, und dann begann sie zu sprechen – nicht zu der Mutter, sondern in die Nacht hinein. Eine Geschichte von einer Stadt aus Bernstein und Glas, von Menschen, die auf der Suche nach Himmel waren, die sie nie fanden, aber dennoch weitersuchten. Ihre Stimme hatte einen Klang, wie wenn Wasser über glatte Steine fließt – rhythmisch, unvermeidlich.
+---
 
-Als sie fertig war, blickte die Mutter sie an, und in ihren Augen lag etwas, das Serafina schon oft gesehen hatte: Anerkennung, als hätte sie etwas gefunden, das sie selbst nicht benennen konnte.
+Der Wind kam vom Meer, als Serafina die Praça do Comércio erreichte. Er fuhr über den riesigen, offenen Platz, an dessen drei Seiten die gelben Arkaden der Ministerien lagen, und trieb Papierfetzen und welkes Laub vor sich her wie eine Herde. In der Mitte des Platzes ritt der bronzene König Dom José auf seinem Pferd ins Leere, grün geworden von zwei Jahrhunderten Salzluft, und unter seinem Sockel duckten sich ein paar Tauben gegen die Böen.
 
-«Danke», sagte die Mutter. «Ich werde sie ihr sagen. Wenn sie groß ist.»
+An der vierten Seite des Platzes, dort, wo es keine Arkaden gab, öffnete sich Lissabon zum Fluss.
 
-Serafina nickte, stand auf und ging weiter. Jedes Mal, wenn sie jemandem eine Geschichte gab, fühlte sie sich selbst leichter, als hätte ein kleiner Teil ihrer Last abgenommen – nicht dass die Last kleiner wurde, aber dass sie nun jemand anderem gehörte, der sie tragen konnte.
+Der Tejo war an dieser Stelle so breit, dass man ihn für das Meer hätte halten können. Grau und unruhig lag er unter dem grauen Himmel, und am anderen Ufer, kaum mehr als ein dunkler Strich, lagen die Hügel von Almada und Barreiro, hinter denen die Sonne bald versinken würde. Breite Marmorstufen führten vom Platz hinab ins Wasser, und am Ende dieser Stufen, dort, wo die Wellen gegen den Stein schlugen, standen zwei schlanke Säulen. Der Cais das Colunas. Hier waren früher die Könige an Land gegangen, wenn sie von ihren Reisen zurückkamen, und die Gesandten fremder Länder, und die Schiffe aus Indien und Brasilien, beladen mit Pfeffer und Zucker und Gold.
 
-Sie erreichte einen kleinen Platz, wo ein alter Mann auf einer Bank saß und in ein leeres Glas starrte. Serafina setzte sich zu ihm, und er musterte sie mit Augen, die tief wirkten, als hätten sie schon zu viel gesehen.
+Jetzt saßen auf den Stufen nur ein paar Tagelöhner, die auf die Fähre warteten, und eine Gruppe Möwen, die sich um einen Fischkopf stritt.
 
-«Du hast das Geschenk», sagte er schließlich, ohne sie direkt anzusehen. «Die Gabe der Geschichten.»
+Serafina setzte sich auf die dritte Stufe von oben, nah genug an den Säulen, um gesehen zu werden, weit genug entfernt, um nicht aufzufallen. Sie zog den grünen Schal fester um die Schultern. Und sie wartete.
 
-Serafina schwieg. Wie sollte sie auch antworten? War es ein Geschenk, oder war es einfach nur das, was sie war? Etwas, das sie nicht wählen konnte, das einfach da war, wie ihre Augenfarbe oder die Form ihrer Nase.
+Die Sonne sank. Der Himmel über Almada färbte sich erst gelb, dann orange, dann in diesem tiefen, traurigen Purpur, das sie aus ihrem Fenster in der Rua da Prata so gut kannte. Auf dem Fluss tauchten die ersten Boote auf. Die Fischer kehrten heim. Sie kamen von der Mündung, von Cascais und Paço de Arcos, in kleinen, bunt bemalten Booten mit hohen, geschwungenen Steven, auf die man Augen gemalt hatte, damit sie im Nebel den Weg fanden. Die Segel waren braun und geflickt, und die Männer an den Rudern sangen, ein langsames, schweres Lied, das über das Wasser trug und sich mit dem Kreischen der Möwen mischte.
 
-«Viele suchen es», fuhr der Mann fort, «aber wenige verstehen, was es bedeutet. Es ist wie ein Radio, das immer eingeschaltet ist, auch wenn niemand hinschaltet. Die Wellen gehen immer hindurch.»
+Serafina schloss die Augen und hörte zu.
 
-Serafina fühlte sich ertappt, bloßgestellt. «Ich weiß nicht, wovon du sprichst.»
+Sie hörte die Geschichten der Fischer, die über das Wasser kamen wie ihr Lied. Der Alte im ersten Boot, der an seinen Sohn dachte, der im Frühjahr nach Angola gegangen war, weil es hier keine Arbeit gab. Der Junge im zweiten Boot, kaum älter als sie selbst, der zum ersten Mal einen ganzen Tag draußen gewesen war und dessen Hände bluteten und der sich nichts anmerken lassen wollte. Ein Mann mit einem roten Tuch um den Kopf, der Fado sang, obwohl die anderen ein anderes Lied sangen, weil er an eine Frau dachte, die er nicht heiraten durfte.
 
-«Doch du weißt es», sagte er und drehte sich zu ihr. «Du gibst sie weiter. Jedes Mal, wenn du sprichst, jemanden tröstest, jemandem Hoffnung schenkst – du sendest aus. Und die Empfänger... sie sind überall. In den dunklen Ecken, in den hellen Zimmern, in den Köpfen der Menschen, die glauben, sie seien allein.»
+Und unter allen Geschichten, wie das Rauschen unter den Stimmen im Radio ihres Vaters, die eine große, gemeinsame Geschichte dieser Stadt: Man arbeitet. Man schweigt. Man wartet darauf, dass es besser wird.
 
-Er schwieg, und Serafina verstand, dass er mehr wusste, als er sagte. Vielleicht wusste er mehr, als er selbst wusste.
+---
 
-«Wer bist du?», fragte sie schließlich.
+Eine junge Frau setzte sich zwei Stufen unter ihr hin. Sie trug ein Kind in einem Tuch vor der Brust, ein Kind von vielleicht einem Jahr, das schlief, die kleinen Fäuste in den Stoff gekrallt. Die Frau sah müde aus, sehr müde, mit Schatten unter den Augen und rissigen Lippen, und sie sah auf den Fluss hinaus, als warte sie auf ein bestimmtes Boot.
 
-«Ein Narr», antwortete er mit einem kurzen Lachen. «Oder vielleicht genau das, was in Zeiten wie diesen bleiben muss.»
+Serafina wusste, dass sie sich nicht ablenken lassen durfte. Sie wusste, dass sie auf die Säulen achten musste, auf jeden, der sich näherte. Doch die Geschichte der Frau war so laut, dass sie sie nicht überhören konnte.
 
-Er stand auf und ging, und Serafina blieb allein auf dem Platz zurück. Das Gewicht ihrer Gabe lastete auf ihr, jetzt wo sie es benannte, jetzt wo jemand es ihr spiegelte. Sie ging weiter, ihre Gedanken kreisten um dieses Radio, diese ständige Sendung – und doch fragte sie sich: Wohin sendete sie? Und wer hörte zu?
+Ihr Mann war Hafenarbeiter gewesen. Im Sommer hatte es einen Streik gegeben, nur drei Tage lang, und ihr Mann hatte nicht einmal mitgestreikt, er war nur an diesem Morgen am falschen Tor gewesen. Seitdem saß er in Peniche, im Fort am Meer, wo man die Männer hinbrachte, über die man nicht sprach. Jeden Donnerstag kam sie hierher, an den Fluss, weil sie sich hier am Wasser kennengelernt hatten. Und weil das Wasser, wie sie sich einredete, irgendwann auch in Peniche ankam.
 
-Die Stadt schien sich ihr entgegenzuwinden, ihre Straßen windeten sich wie Adern durch das Dunkel, und jedes Mal, wenn sie dachte, sie wüsste, wo sie hinwollte, fand sie sich an einem Ort wieder, den sie nicht geplant hatte. So war Lissabon: Eine Stadt, die dich führte, wenn du glaubtest, du führst sie an.
+Serafina rückte eine Stufe tiefer.
 
-Sie erreichte schließlich ihr Ziel, ein kleines Café am Rande des Viertels, wo sie regelmäßig ihre nächtlichen Geschichten teilte. Die Besitzerin, eine Frau Mitte fünfzig mit Armen, die von Jahren des Arbeitens gezeichnet waren, grinste Serafina zu, als sie eintrat.
+«Er schläft gut», sagte die Frau, ohne sich umzudrehen. Ihre Stimme war heiser vom Wind.
 
-«Du siehst aus, als hätte dich jemand geholt und wieder losgelassen», sagte sie und wischte ein Glas, das sie gerade poliert hatte.
+«Er träumt», sagte Serafina. «Man sieht es an den Händen.»
 
-«Vielleicht beides», antwortete Serafina und setzte sich an den Tresen. «Ich brauche einen Platz für die Nacht. Und vielleicht etwas zum Trinken.»
+Die Frau sah auf das Kind hinunter, auf die kleinen Fäuste im Tuch. «Wovon träumt er?»
 
-Die Frau nickte und stellte ein kleines Glas mit dunkler Flüssigkeit vor sie hin. «Hausgemachter Kirschlikör. Wir haben ihn, seit ich mich erinnern kann. Gute Jahre, schlechte Jahre – der Kirschschmeckt immer gleich.»
+Serafina hatte nicht vorgehabt, eine Geschichte zu erzählen. Nicht heute. Nicht hier. Doch die Frage hing in der Luft wie eine Möwe im Wind, und bevor sie es verhindern konnte, begann sie zu sprechen.
 
-Serafina nahm einen Schluck. Die Süße des Kirschs breitete sich in ihrem Mund aus, warm und berauschend, und sie schloss kurz die Augen. In diesem Moment spürte sie wieder diesen Zug in sich, diesen Drang, der sie nach draußen rief, zu den Menschen, zu den Geschichten, die noch erzichtet werden wollten.
+Sie erzählte von einem Jungen, der am Meer lebte und jeden Abend seinem Vater einen Brief schrieb. Er konnte noch nicht schreiben, also faltete er die Briefe aus leerem Papier zu kleinen Schiffen und setzte sie aufs Wasser. Die Mutter lachte über ihn, zärtlich, aber sie lachte. Was sollen leere Schiffe, sagte sie, auf denen nichts steht? Doch der Junge wusste es besser. Denn das Meer war groß, und es verband alle Ufer der Welt, und irgendwo, an einem fernen Strand, hinter hohen Mauern, stand ein Mann am Fenster und sah die kleinen weißen Schiffe auf den Wellen tanzen. Und er wusste, ohne ein einziges Wort zu lesen, was darauf stand.
 
-«Heute Nacht wird jemand zu mir kommen», sagte sie nach einer Weile, «jemand, der eine Geschichte braucht, die er noch nicht gehört hat. Und ich muss bereit sein.»
+Als sie fertig war, sagte die Frau lange nichts. Das Kind regte sich im Schlaf und gab einen kleinen, zufriedenen Laut von sich.
 
-Die Besitzerin musterte sie über den Tresen hinweg. «Du sprichst immer von Nächten. Als ob jede Nacht eine eigene Welt wäre.»
+«Woher kennst du...?», begann die Frau, und dann brach sie ab und schüttelte den Kopf.
 
-«Jede Nacht ist eine Welt», antwortete Serafina. «Und wir sind die Geschichten, die sie erzählen – oder vergessen.»
+«Ich kenne nichts», sagte Serafina. «Ich höre nur zu.»
 
-Sie trank den Rest aus, stellte das Glas ab und stand auf. Draußen begann der Regen erneut, leiser als zuvor, als wäschte er die Stadt aus, um Platz für neue Geschichten zu schaffen. Serafina zog ihren Schal fester um sich, und unter ihrem Mantel spürte sie, wie ihre Gabe begann, sich zu regen – wie ein Vogel, der sich auf den Flügeln räkelt und bereit ist, zu fliegen.
+Die Frau sah sie an, und in ihren Augen standen Tränen, aber sie weinte nicht. Sie nickte nur, langsam, und dann zog sie aus ihrer Tasche ein Stück Papier, ein Einkaufszettel, zerknittert und fleckig. Sie riss ein Stück davon ab, faltete es sorgfältig, mit ihren rissigen Fingern, zu einem kleinen, schiefen Schiff. Dann stand sie auf, ging die Stufen hinunter bis zum Wasser und setzte es auf die Wellen.
 
-Sie betrat die Straßen erneut, und die Stadt empfing sie mit ihren Geräuschen und Gerüchen, mit ihrer unaufhörlichen Bewegung. Und Serafina ging, ihre Augen suchend, ihre Ohren offen, bereit für die nächste Begegnung, die nächste Geschichte, die nächste Nacht.
+Das Schiff schwankte, kippte fast, fing sich wieder. Und dann trieb es hinaus, an den beiden Säulen vorbei, auf den grauen Fluss.
 
-Sie wusste nicht, wohin ihre Schritte sie führen würden. Aber sie wusste auch: Egal wo sie hinführten, ihre Gabe würde mit ihr gehen – wie ein treuer Begleiter, der niemals schlief, niemals ruhte, und immer bereit war, die nächste Geschichte zu erzählen.
+Die Frau kam nicht zurück. Sie ging am Wasser entlang davon, in Richtung Cais do Sodré, das Kind an der Brust, und Serafina sah ihr nach, bis die Dämmerung sie verschluckte.
+
+---
+
+Es wurde dunkel. Die Fischer hatten ihre Boote vertäut und waren in den Gassen verschwunden. Die Laternen auf dem Platz gingen an, eine nach der anderen. Die Tagelöhner waren mit der Fähre fort. Nur die Möwen waren noch da und die beiden Säulen und das Wasser, das gegen den Stein schlug.
+
+Niemand kam.
+
+Serafina wartete. Sie zählte die Schläge der Kirchenglocken. Sechs. Halb sieben. Sieben. Der Wind wurde kälter. Sie aß das Brot, das ihre Mutter ihr mitgegeben hatte, langsam, Bissen für Bissen, damit es länger reichte.
+
+Halb acht.
+
+Vielleicht hatte sie sich verhört. Vielleicht war nicht dieser Donnerstag gemeint gewesen. Vielleicht waren nicht diese Säulen gemeint, sondern andere, irgendwo in der Stadt, von denen sie nichts wusste. Vielleicht war die Stimme im Radio gar nicht für sie bestimmt gewesen. Vielleicht war sie eine Falle. Der Mann mit der goldenen Brille hatte gefragt, ob sie den Kasten gesehen hatte. Vielleicht wusste er längst, wo er war. Vielleicht saß er jetzt irgendwo in einem schwarzen Wagen am Rand des Platzes und wartete, wer an die Säulen kam.
+
+Serafina sah sich um. Der Platz war leer. Nur ein alter Mann saß auf einer der Bänke unter den Arkaden, eine dunkle Gestalt mit einem breitkrempigen Hut, und schien zu schlafen.
+
+Acht Uhr.
+
+Sie stand auf. Ihre Beine waren steif vor Kälte. Sie würde nach Hause gehen und ihrer Mutter sagen, dass niemand gekommen war, und ihre Mutter würde erleichtert sein und es nicht zeigen. Und sie würde in der nächsten Nacht wieder vor dem Radio sitzen, um Mitternacht, auf 7,23, und warten.
+
+Sie ging über den Platz, an der Bank vorbei, auf der der alte Mann saß.
+
+«Wer an den Säulen wartet», sagte der Mann, ohne den Kopf zu heben, «wird von allen gesehen.»
+
+Serafina blieb stehen.
+
+Der alte Mann hob den Kopf. Unter dem breiten Hut kam ein Gesicht zum Vorschein, so zerfurcht wie die Rinde eines Korkbaums, mit einem weißen, ungepflegten Bart und Augen, die im Licht der Laterne fast farblos wirkten. Vor ihm auf dem Boden stand ein leeres Glas. Er sah aus wie einer der vielen Männer, die in den Arkaden schliefen, weil sie nirgendwo sonst hinkonnten. Und vielleicht war er das auch.
+
+«Setz dich», sagte er.
+
+Serafina setzte sich. Nicht neben ihn, sondern ans andere Ende der Bank.
+
+Er betrachtete sie eine Weile, mit dem Kopf leicht zur Seite geneigt, wie ein Vogel, der einen Wurm betrachtet und noch nicht weiß, ob er ihn fressen soll.
+
+«Du hast der Frau eine Geschichte erzählt», sagte er. «Ich habe es gesehen. Ich habe nicht gehört, was du gesagt hast. Aber ich habe ihr Gesicht gesehen.»
+
+«Sie war traurig.»
+
+«Alle sind traurig.» Er lachte, ein kurzes, trockenes Lachen. «Aber nicht alle lassen am Ende ein Papierschiff schwimmen.»
+
+Serafina schwieg.
+
+«Du hast das Geschenk», sagte er schließlich. «Die Gabe der Geschichten.»
+
+«Ich weiß nicht, wovon Sie sprechen.»
+
+«Doch. Du weißt es.» Er drehte sich zu ihr. «Viele suchen es, aber wenige verstehen, was es bedeutet. Es ist wie ein Radio, das immer eingeschaltet ist, auch wenn niemand hinhört. Die Wellen gehen immer hindurch. Jedes Mal, wenn du sprichst, jemanden tröstest, jemandem Hoffnung schenkst – du sendest. Und die Empfänger... sie sind überall. In den dunklen Ecken, in den hellen Zimmern, in den Köpfen der Menschen, die glauben, sie seien allein.» Er machte eine Pause. «Auch in Peniche.»
+
+Serafina zuckte zusammen. Er konnte nicht gehört haben, was sie der Frau erzählt hatte. Er hatte zu weit weg gesessen. Und doch...
+
+«Wer sind Sie?», fragte sie.
+
+«Ein Narr», antwortete er. «Oder vielleicht genau das, was in Zeiten wie diesen bleiben muss.» Er griff nach dem leeren Glas, drehte es in seinen knotigen Fingern, als läge darin noch ein letzter Tropfen. «Früher habe ich Bücher verkauft. Im Chiado. Ein schöner Laden. Mit einem grünen Schild.» Er stellte das Glas wieder ab. «Jetzt verkaufe ich nichts mehr. Jetzt sitze ich nur noch hier und sehe zu, wer an die Säulen kommt.»
+
+«Und wer kommt?»
+
+«Die Falschen, meistens.» Er nickte zur anderen Seite des Platzes hinüber, zur Rua Augusta, zu dem großen Triumphbogen, durch den man in die Baixa gelangte. «Der dort zum Beispiel.»
+
+Serafina folgte seinem Blick. Unter dem Bogen, halb im Schatten, stand ein Mann in einem hellen Mantel und rauchte. Sie hatte ihn nicht bemerkt. Er stand ganz still und schaute in ihre Richtung.
+
+Ihr Herz begann zu rasen.
+
+«Er steht seit einer Stunde dort», sagte der alte Mann ruhig. «Seit du gekommen bist. Er hat dich nicht aus den Augen gelassen.»
+
+«Ich muss gehen.»
+
+«Ja. Das musst du.» Der alte Mann lehnte sich zurück und schob den Hut wieder tiefer ins Gesicht, als wolle er weiterschlafen. «Aber nicht nach Hause. Er wird dir folgen, und dann weiß er, wohin du gehörst. Obwohl er das vermutlich schon weiß.» Er schwieg einen Moment. «Geh nach São Domingos. Zur Ginjinha. Bestell ein Glas mit Kirsche. Und sag der Frau hinter dem Tresen, dass die Uhr stehen geblieben ist.»
+
+«Und dann?»
+
+«Dann hörst du zu», sagte der alte Mann. «Das kannst du doch.»
+
+---
+
+Sie ging nicht direkt nach São Domingos. Etwas in ihr, eine Vorsicht, die sie nicht gekannt hatte, bis sie sie brauchte, riet ihr, einen Umweg zu machen.
+
+Sie ging durch den Triumphbogen, an dem Mann im hellen Mantel vorbei, so nah, dass sie seinen Tabak roch. Sie sah ihn nicht an. Sie ging die Rua Augusta hinauf, zwischen den geschlossenen Läden und den Kaffeehäusern, aus denen Licht und Stimmen fielen. Sie bog in die Rua da Prata ab, an ihrem eigenen Haus vorbei, ohne den Schritt zu verlangsamen, und sah aus dem Augenwinkel, dass oben in der Küche noch Licht brannte. Ihre Mutter wartete.
+
+Hinter sich hörte sie Schritte. Gleichmäßig, geduldig. Sie blieben immer im selben Abstand.
+
+Serafina ging schneller. Sie bog in die Rua dos Correeiros ein, dann in eine schmale Gasse, die so eng war, dass man die Hausmauern zu beiden Seiten gleichzeitig hätte berühren können, wenn man die Arme ausbreitete. Hier roch es nach Abwasser und Katzen. Sie kannte diese Gasse. Als Kind hatte sie hier mit den Nachbarskindern Verstecken gespielt, und sie wusste, dass es auf halber Höhe einen Durchgang gab, einen dunklen Torbogen, der in einen Hinterhof führte, und von dort durch eine Waschküche wieder hinaus auf die Rua dos Douradores.
+
+Sie fand den Torbogen. Sie fand den Hof. Die Waschküche war offen, wie immer, und es roch nach Lauge und nasser Wolle. Eine alte Frau stand dort über einem Zuber und sah auf, als Serafina hereinkam.
+
+Serafina legte den Finger auf die Lippen.
+
+Die alte Frau sah sie an. Lange. Dann nickte sie und drehte sich wieder zu ihrem Zuber um, als wäre niemand da.
+
+Draußen in der Gasse hörte Serafina die Schritte vorbeigehen. Zögern. Stehen bleiben. Dann weitergehen, schneller jetzt, die Gasse hinunter, bis sie im Lärm der Stadt verklangen.
+
+Sie wartete, bis sie ihr Herz wieder unter Kontrolle hatte. Dann ging sie durch die Waschküche hinaus auf die Rua dos Douradores, und von dort, auf Umwegen, über den Rossio, nach São Domingos.
+
+---
+
+Die Ginjinha war keine Taverne. Sie war kaum mehr als ein Loch in der Wand, eine schmale Tür neben der Kirche São Domingos, hinter der ein langer, hölzerner Tresen stand und dahinter Regale voller Flaschen mit einer dunkelroten Flüssigkeit. Es gab keine Stühle. Man stand auf der Straße oder im Türrahmen, trank sein Glas in einem Zug und ging wieder. Arbeiter tranken hier, und Marktfrauen vom Rossio, und Studenten, und manchmal, spät in der Nacht, ein paar Herren in feinen Anzügen, die sich hier zeigten, um zu beweisen, dass sie noch wussten, woher sie kamen.
+
+Hinter dem Tresen stand eine Frau von vielleicht fünfzig Jahren, mit kräftigen, von der Arbeit gezeichneten Armen und einem Gesicht, das aussah, als hätte es schon alles gesehen und über das meiste gelacht. Sie polierte ein Glas, als Serafina hereinkam.
+
+«Du siehst aus, als hätte dich jemand geholt und wieder losgelassen», sagte sie.
+
+«Vielleicht beides», sagte Serafina.
+
+Die Frau grinste. «Was darf es sein?»
+
+«Ein Glas. Mit Kirsche.»
+
+Die Frau nahm eine der Flaschen aus dem Regal und goss ein kleines Glas voll, so voll, dass die dunkelrote Flüssigkeit über den Rand zu laufen drohte. Dann fischte sie mit einem Löffel eine einzelne, eingelegte Sauerkirsche aus einem Krug und ließ sie ins Glas fallen.
+
+«Hausgemacht», sagte sie. «Seit ich mich erinnern kann. Gute Jahre, schlechte Jahre – die Ginja schmeckt immer gleich.»
+
+Serafina nahm einen Schluck. Die Süße breitete sich in ihrem Mund aus, dann die Schärfe des Branntweins, warm und brennend, und sie musste husten. Die Frau lachte.
+
+«Das erste Mal?»
+
+Serafina nickte. Dann stellte sie das Glas ab, sah der Frau in die Augen und sagte leise: «Die Uhr ist stehen geblieben.»
+
+Das Lachen verschwand vom Gesicht der Frau. Nicht plötzlich. Langsam, wie das Licht am Abend über dem Tejo. Sie stellte das Glas ab, das sie poliert hatte, und sah zur Tür, auf die Straße, nach links und rechts. Dann beugte sie sich über den Tresen.
+
+«Welche Uhr?»
+
+«Die Standuhr», sagte Serafina. «Die aus Porto. In der Rua da Prata.»
+
+«Und wer hat sie wieder angestoßen?»
+
+Serafina zögerte. Dann sagte sie: «Ich.»
+
+Die Frau sah sie lange an. Dann nickte sie und griff unter den Tresen. Sie holte ein kleines Stück Papier hervor, nicht größer als eine Briefmarke, und schob es über das Holz.
+
+Darauf stand nur eine Adresse. Eine Gasse in der Alfama, hinter dem Kastell. Eine Hausnummer. Und darunter: *Dritter Stock. Zweimal klopfen. Dann einmal.*
+
+«Trink aus», sagte die Frau. «Und dann geh. Und vergiss mein Gesicht.»
+
+Serafina trank aus. Die Kirsche blieb am Boden des Glases liegen, dunkelrot und glänzend.
+
+---
+
+Das Haus lag in einer der steilsten Gassen der Alfama, so steil, dass statt eines Gehsteigs eine Treppe den Hügel hinaufführte, mit ausgetretenen Stufen und einem eisernen Geländer, das von Tausenden Händen glatt poliert war. Die Häuser standen so eng beieinander, dass sich ihre Balkone fast berührten, und zwischen ihnen hingen Wäscheleinen, an denen Hemden und Laken im Wind flatterten wie Fahnen einer Armee, die längst kapituliert hatte.
+
+Serafina stieg die Treppe hinauf. Ihr Atem ging schnell, und sie wusste nicht, ob es von der Steigung kam oder von etwas anderem.
+
+Das Haus hatte eine grüne Tür, deren Farbe abblätterte. Sie war nicht verschlossen. Dahinter führte eine schmale, dunkle Holztreppe nach oben, und es roch nach Kohl und feuchtem Putz und, ganz schwach, nach etwas anderem. Nach heißem Metall. Nach Lötzinn. Nach dem Geruch, der früher in der Werkstatt ihres Vaters gehangen hatte, in den Nächten, in denen die Tür verschlossen war.
+
+Erster Stock. Zweiter Stock. Dritter Stock.
+
+Eine Tür. Dahinter Stille.
+
+Serafina hob die Hand. Zweimal klopfen. Dann einmal.
+
+Nichts.
+
+Sie wartete. Sie lauschte. Hinter der Tür hörte sie nichts, keine Schritte, keinen Atem, keine Stimme. Und doch spürte sie, dass dort jemand war. So wie man im Dunkeln spürt, dass jemand im Zimmer steht, auch wenn man ihn nicht sieht.
+
+Dann ging die Tür auf, nur einen Spalt breit.
+
+«Du bist spät», sagte eine Stimme.
+
+Es war die Stimme aus dem Radio. Jung, ruhig, mit diesem leichten Zögern vor jedem Satz.
+
+«Jemand ist mir gefolgt», sagte Serafina.
+
+«Ich weiß. Ich habe es gesehen.» Die Tür öffnete sich ein wenig weiter. «Komm herein. Schnell.»
+
+---
+
+Das Zimmer war klein, kleiner als ihre Kammer unter dem Dach in der Rua da Prata. Ein schmales Bett, ein Tisch, ein Stuhl, ein Fenster mit geschlossenen Läden. Auf dem Tisch standen eine Petroleumlampe und ein Teller mit einem Rest Brot. An der Wand hing ein einzelnes Bild, eine verblichene Fotografie von einem Mann und einer Frau vor einem Haus auf dem Land, die steif in die Kamera blickten.
+
+Und überall, auf dem Boden, unter dem Bett, auf dem Fensterbrett, in Kisten und Körben, lagen Teile. Röhren. Spulen. Kondensatoren. Rollen von Draht in allen Stärken. Ein halb zerlegtes Radio, dessen Innereien offen lagen wie die eines geschlachteten Tieres. Ein Lötkolben, der noch warm war.
+
+Der Mann schloss die Tür hinter ihr und schob einen Riegel vor. Dann drehte er sich um.
+
+Er war jünger, als sie erwartet hatte, vielleicht Ende zwanzig, aber mit einem Gesicht, das älter wirkte. Schmal und blass, mit dunklen Augen, die tief in den Höhlen lagen, als hätte er seit Jahren nicht richtig geschlafen. Sein Haar war schwarz und zu lang, als hätte er vergessen, es schneiden zu lassen. Er trug ein Hemd, dessen Ärmel er hochgekrempelt hatte, und auf der Innenseite seines linken Handgelenks sah Serafina eine Narbe. Rund und glatt, wie von einer Fessel, die zu lange zu eng gesessen hatte.
+
+Er sah, wohin sie blickte, und zog den Ärmel herunter.
+
+«Du bist Serafina», sagte er.
+
+Es war keine Frage.
+
+«Und du bist Joaquim.»
+
+Er nickte. Dann ging er zum Fenster, öffnete einen der Läden einen Fingerbreit und sah hinunter in die Gasse. Er stand lange so da. Serafina hörte, wie er lauschte, mit dem ganzen Körper, so wie sie selbst lauschte.
+
+«Niemand», sagte er schließlich und schloss den Laden wieder. «Gut. Du hast ihn abgehängt. Wie?»
+
+«Durch die Waschküche in der Rua dos Correeiros.»
+
+Zum ersten Mal huschte etwas wie ein Lächeln über sein Gesicht. Es war ein kurzes, ungeübtes Lächeln, als hätte er vergessen, wie man es machte. «Dein Vater hat gesagt, du bist klug.»
+
+«Du kennst meinen Vater.»
+
+«Jeder, der mit Radios zu tun hat, kennt deinen Vater.» Er setzte sich auf das Bett und deutete auf den Stuhl. Serafina setzte sich. «Er hat das Gerät gebaut, mit dem ich sende. Er hat mir gezeigt, wie man eine Antenne versteckt, sodass sie niemand findet. Er hat mir...» Er brach ab. Seine Hände, die auf seinen Knien lagen, schlossen sich zu Fäusten. «Er hat mir geholfen, als ich rausgekommen bin. Als niemand sonst mir geholfen hat.»
+
+«Rausgekommen», wiederholte Serafina. «Aus dem Gefängnis.»
+
+Joaquim sah auf sein Handgelenk. Er antwortete nicht.
+
+---
+
+«Lebt er?», fragte Serafina.
+
+Joaquim hob den Blick. «Vor zehn Tagen hat er noch gelebt.»
+
+Die Luft wich aus ihrer Brust. Sie hatte nicht gewusst, wie sehr sie die Luft angehalten hatte, wochenlang, seit dem Klopfen um halb fünf. Jetzt, wo sie wieder atmete, tat es weh.
+
+«Woher weißt du das?»
+
+«Es gibt Wege. Aus dem Aljube kommen manchmal Nachrichten heraus. Mit der Wäsche. Mit den Wärtern, die Familie haben und ein Gewissen.» Er zuckte die Schultern. «Er ist im Aljube. Im zweiten Stock. In einer der Zellen, die sie die Schubladen nennen, weil man darin nicht stehen und nicht liegen kann.» Er sah ihr Gesicht und sprach schneller weiter. «Aber er lebt. Und er hat nichts gesagt. Kein Wort. Keinen einzigen Namen. Das wissen wir, weil niemand von uns abgeholt wurde.»
+
+«Und du?»
+
+«Ich bin noch hier», sagte Joaquim. «Wie du siehst.»
+
+Serafina sah sich in dem kleinen Zimmer um, auf die Röhren und Drähte und das halb zerlegte Radio. «Warum hast du gesendet? An dem Abend. *Die Uhr ist stehen geblieben.* Du wusstest, dass ich zuhöre.»
+
+«Ich wusste es nicht. Ich habe es gehofft.» Er lehnte sich zurück, gegen die Wand. «Dein Vater hat mir einmal gesagt, wenn ihm etwas passiert, gibt es jemanden, der das Radio findet. Er hat nicht gesagt, wer. Nur, dass es jemand ist, der zuhört.» Er sah sie an. «Ich habe jede Nacht gesendet, seit sie ihn geholt haben. Jede Nacht um Mitternacht, auf 7,23. Achtundzwanzig Nächte lang. Und jede Nacht habe ich gedacht, das ist Wahnsinn, das ist Selbstmord, wenn sie das Signal anpeilen, finden sie mich in einer Stunde.» Er lachte leise, ohne Freude. «Aber ich habe weitergemacht. Weil er es auch getan hätte.»
+
+«Und jetzt?»
+
+«Jetzt bist du hier.» Er stand auf, ging zum Tisch und schenkte aus einem Krug Wasser in einen Becher. Er reichte ihn ihr. «Und jetzt musst du wieder nach Hause gehen und das Radio verstecken und vergessen, dass du hier warst.»
+
+Serafina nahm den Becher nicht.
+
+«Nein», sagte sie.
+
+---
+
+Er sah sie an, als hätte sie ihn geohrfeigt.
+
+«Du bist sechzehn», sagte er.
+
+«Und du bist achtundzwanzig. Und? Was hat das Alter damit zu tun?»
+
+«Alles.» Er stellte den Becher hart auf den Tisch, sodass das Wasser über den Rand schwappte. «Weißt du, was sie mit Leuten machen, die senden? Weißt du, was sie mit mir gemacht haben? Ich war zweiundzwanzig. Ich war Student. Ich habe nichts getan, außer ein paar Flugblätter zu drucken, auf denen stand, dass die Wahlen gefälscht waren. Und sie haben mich achtzehn Monate lang...» Er brach ab. Er drehte sich zum Fenster, und Serafina sah, wie seine Schultern zitterten. «Nein. Dein Vater würde mich umbringen, wenn ich dich da hineinziehe.»
+
+«Mein Vater sitzt in einer Schublade im Aljube», sagte Serafina leise. «Und er hat mir einen Zettel hinterlassen mit deinem Namen darauf. *Er ist der Beste von uns. Vertrau ihm.*»
+
+Joaquim stand still. Sehr still.
+
+«Das hat er geschrieben?»
+
+«In seinem Notizbuch. Unter die Frequenz.»
+
+Lange sagte er nichts. Draußen in der Gasse rief eine Frau nach ihrem Kind. Eine Katze fauchte. Irgendwo, weit weg, sang jemand Fado, und die Stimme wehte über die Dächer heran wie Rauch.
+
+Serafina sah ihn an. Sie sah den Rücken, der zu ihr gedreht war, die Schultern, die zitterten, die Narbe am Handgelenk, die sich unter dem Hemdsärmel versteckte. Und sie hörte ihn. Nicht seine Worte. Ihn.
+
+Sie hörte einen Jungen auf einem Hof im Ribatejo, der Radios aus Dosen und Draht baute, weil er wissen wollte, wo die Stimmen herkamen. Sie hörte einen jungen Mann in einem Hörsaal in Coimbra, der zum ersten Mal begriff, dass man mit Wellen die Welt verbinden konnte. Sie hörte eine Druckerpresse in einem Keller. Ein Klopfen in der Nacht, höflich, dreimal, Pause, dreimal. Und dann achtzehn Monate Stille. Eine Stille, so tief und so dunkel, dass er darin vergessen hatte, wie die eigene Stimme klang. Und als er wieder herauskam, sprach er nicht mehr. Wochenlang. Monatelang. Bis ein großer Mann mit behutsamen Händen ihm ein Radio in die Hand gab und sagte: *Wenn du nicht sprechen kannst, dann lass es senden.*
+
+«Du hast aufgehört zu sprechen», sagte Serafina leise. «Als du rausgekommen bist. Du hast nicht mehr gesprochen. Monatelang. Und dann hat mein Vater dir ein Radio gegeben. Und du hast angefangen zu senden, weil das leichter war als sprechen. Weil man im Radio niemandem ins Gesicht sehen muss.»
+
+Joaquim drehte sich um. Sein Gesicht war weiß.
+
+«Woher weißt du das?»
+
+«Ich weiß es nicht», sagte Serafina. «Ich höre es nur.»
+
+Er starrte sie an. Und dann, langsam, setzte er sich auf das Bett, als hätten ihn die Beine im Stich gelassen.
+
+«Er hat es gesagt», flüsterte er. «Dein Vater. Er hat gesagt, du hörst Dinge. Ich dachte, er meint... ich weiß nicht, was ich dachte. Dass du ein gutes Gehör hast. Für Uhren.»
+
+«Ich habe ein gutes Gehör für Uhren», sagte Serafina. «Und für Menschen.»
+
+---
+
+Sie redeten bis tief in die Nacht. Oder vielmehr: Joaquim redete, stockend, zögernd, mit diesen kleinen Pausen vor jedem Satz, und Serafina hörte zu. Er erzählte ihr von dem Netz, das ihr Vater und er und ein paar andere geknüpft hatten. Es war klein, sagte er. Viel kleiner, als die Polizei vermutlich glaubte. Ein paar Sender in Lissabon, einer in Porto, einer in Coimbra. Sie gaben Nachrichten weiter. Wer verhaftet worden war. Wo man ihn hingebracht hatte. Welche Familien Hilfe brauchten. Manchmal schickten sie die Nachrichten weiter nach Spanien, nach Madrid, wo es Menschen gab, die sie an die ausländischen Zeitungen weitergaben.
+
+«Es ist nicht viel», sagte er. «Es ist fast nichts. Ein paar Stimmen im Rauschen.»
+
+«Aber es sind Stimmen», sagte Serafina.
+
+Er sah sie an. Und dann, nach einer langen Pause, sagte er etwas, das sie nie vergessen würde.
+
+«Weißt du, was das Schlimmste war? Im Gefängnis? Nicht die Schläge. Nicht der Hunger. Nicht die Schublade.» Er sah auf seine Hände. «Das Schlimmste war, dass ich dachte, niemand weiß, dass ich da bin. Dass ich verschwunden bin, einfach so, und die Welt dreht sich weiter, und niemand merkt es. Dass ich nicht mehr existiere.» Er sah auf. «Wenn ich sende, dann sende ich nicht für die, die draußen sind. Ich sende für die, die drinnen sind. Damit sie wissen, dass jemand an sie denkt. Auch wenn sie es nie hören.»
+
+Serafina dachte an die Frau mit dem Kind, an das kleine Papierschiff auf dem Wasser.
+
+«Sie hören es», sagte sie. «Irgendwie hören sie es.»
+
+---
+
+Es war nach Mitternacht, als sie aufbrach. Joaquim brachte sie zur Tür.
+
+«Du gehst nicht über den Rossio», sagte er. «Geh über das Kastell hinunter, über die Treppen bei Santa Luzia. Und wenn dir jemand folgt, geh in eine Kirche. In Kirchen folgen sie dir selten. Sie sind abergläubisch.»
+
+Serafina nickte.
+
+Er öffnete die Tür, zögerte und hielt sie noch einmal an.
+
+«Dein Versprechen», sagte er. «Deiner Mutter. Du hast ihr versprochen, nur zuzuhören. Nicht zu senden.»
+
+Sie sah ihn überrascht an. «Woher weißt du das?»
+
+Joaquim lächelte. Diesmal war es ein richtiges Lächeln, nicht mehr ganz so ungeübt. «Weil ich deine Mutter kenne. Und weil jede Mutter in Lissabon dieses Versprechen verlangt.» Er wurde wieder ernst. «Halte es. Fürs Erste. Hör zu. Jede Nacht, um Mitternacht. Ich sende weiter, und du hörst zu, und du lernst. Du lernst, wie die Wellen klingen. Wie man sie unterscheidet. Welche Stimmen echt sind und welche Fallen. Das ist das Wichtigste. Senden kann jeder. Zuhören nicht.»
+
+«Und dann?»
+
+«Dann», sagte Joaquim, «zeige ich dir, wie man spricht.»
+
+Er schloss die Tür. Serafina hörte, wie er den Riegel vorschob.
+
+Sie stieg die dunkle Treppe hinunter und trat hinaus in die Gasse. Der Wind hatte sich gelegt. Über den Dächern der Alfama stand der Mond, fast voll, und tauchte die weißen Hauswände in ein kaltes, silbernes Licht. Unten lag der Tejo, schwarz und glänzend, und irgendwo darauf, dachte Serafina, trieb ein kleines Schiff aus Papier hinaus aufs Meer.
+
+Sie ging über das Kastell hinunter, über die Treppen bei Santa Luzia, wie er gesagt hatte. Niemand folgte ihr. Oder wenn doch, dann hörte sie ihn nicht.
+
+Als sie in die Rua da Prata kam, brannte oben in der Küche noch immer Licht. Und als sie die Tür aufschloss, schlug unten im Laden die Standuhr aus Porto. Tief. Langsam. Gelassen.
+
+Eins.
+
+Sie zählte mit, wie sie es als Kind getan hatte. Und zum ersten Mal seit Wochen hatte sie das Gefühl, dass die Zeit nicht gegen sie lief, sondern mit ihr.
 
 ---
 
