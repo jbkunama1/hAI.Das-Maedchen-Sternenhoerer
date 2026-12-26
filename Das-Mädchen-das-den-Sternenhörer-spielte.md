@@ -4159,29 +4159,305 @@ Und keiner von beiden zählte mehr.
 
 # Kapitel 13: Gewebe wächst
 
-Die Grenzen des Netzwerks verschwammen. Serafina und Joaquim erkannten, dass sie nicht mehr nur ein regionales Phänomen waren, sondern sich über ganze Kontinente ausdehnten. Die Geschichten fanden ihren Weg über Berge, durch Wälder, über Ozeane, von Menschen zu Menschen, die nie voneinander gehört hätten.
+Joaquim Mendes Lobo hatte in seinem Leben viele Dinge gebaut, aber noch nie ein Gedächtnis.
 
-Joaquim begann, eine Art Archiv aufzubauen – nicht nur mit technischen Aufzeichnungen, sondern mit den Geschichten selbst. Er dokumentierte jede Sendung, jede Reaktion, jede Entwicklung. Es war wie die Erstellung einer Bibliothek für unsichtbare Leser, einer Enzyklopädie für Geschichten, die noch geschrieben werden sollten.
+Er hatte Empfänger gebaut aus Sardinendosen und Kupferdraht. Sender aus drei kaputten Radios. Antennen, die man in die Flügel einer Windmühle spannen konnte oder über einen Steinmann auf einem Pass in den Pyrenäen. Er hatte einen Täuschungssender gebaut, der von einer Taschenuhr ausgelöst wurde, und achtzehn kleine Kästen, die in Truhen und Brunnen und Heuböden quer durch Spanien standen. Er verstand, wie man Dinge baute, die sprachen. Und Dinge, die zuhörten.
 
-«Wir müssen sie bewahren», sagte er eines Abends, als sie durch die Stapel seiner Notizen blätterten. «Alle. Selbst die kleinsten. Selbst die scheinbar unbedeutendesten.»
+Aber nach der Nacht des 10. November 1938, nach Annas letzter, zitternder Botschaft aus Berlin, saß er auf dem Dachboden im Panier vor der Karte mit den Stecknadeln und den roten Wollfäden und verstand, dass all das nicht genügte.
 
-«Warum?», fragte Serafina. «Niemand wird sie je lesen.»
+Dinge, die sprachen, verstummten. Dinge, die zuhörten, wurden abgeschaltet. Dinge, die man baute, konnte man zerstören. Die Mühle hinter Benfica stand still. Die Wohnung von Dr. Hirsch war leer. Die Synagoge in der Fasanenstraße war ausgebrannt.
 
-«Vielleicht nicht heute», antwortete Joaquim. «Aber vielleicht morgen. Oder in hundert Jahren. Jede Geschichte ist Teil von etwas Größerem. Und wenn wir sie nicht bewahren, gehen sie verloren.»
+Was blieb, war das, was jemand aufgeschrieben hatte.
 
-Sie verbrachten Monate damit, das Archiv zu organisieren, zu katalogisieren, zu systematisieren. Sie schufen eine Art Gedächtnis für das Netzwerk – nicht nur für die Inhalte, sondern auch für die Menschen, die sie gesendet hatten.
+«Wir müssen sie bewahren», sagte er an einem Abend Ende November, als Serafina und Lucien vom Kai zurückkamen, wo sie die Boote gezählt hatten. Er saß am Tisch, umgeben von Stapeln von Papier. Seine Papierreste aus der Mühle, die er in den Rillen des Mahlsteins versteckt und vor der Flucht nach Elvas herausgeholt hatte. Seine Aufzeichnungen aus Madrid, aus dem Hohlraum unter den Dielen des Dachbodens in Lavapiés. Die Listen aus den achtzehn Knoten. Luciens Zigarettenschachteln. «Alle. Selbst die kleinsten. Selbst die scheinbar unbedeutendsten.»
 
-Die Expansion setzte sich fort. Neue Stimmen tauchten auf: aus Oslo, aus Stockholm, aus Kopenhagen, aus allen skandinavischen Ländern. Ihre Geschichten klangen nach Frost, nach Schnee, nach langen Wintern und hoffnungsvollen Frühlingen. Sie erzählten von Einsamkeit, von Wärme in der Kälte, von der Suche nach Verbindung in einer Welt, die sich oft kalt anfühlte.
+«Warum?», fragte Serafina. Sie setzte sich zu ihm. «Niemand wird sie je lesen.»
 
-Aus Südeuropa kamen Erzählungen voller Leidenschaft, voller Leben, voller einer Intensität, die Serafina und Joaquim beeindruckte. Sie sprachen von Liebe, von Kampf, von Überleben, von der Art, wie Menschen in schweren Zeiten trotzdem lachen konnten.
+«Vielleicht nicht heute», sagte Joaquim. «Aber vielleicht morgen. Oder in hundert Jahren.» Er nahm einen Zettel aus dem Stapel. Er war vergilbt und an den Rändern eingerissen, und darauf stand in seiner winzigen Schrift: *Carlos Silva. Aljube. Seit 14. März 1935. Singt, wenn er glücklich ist, Lieder aus Trás-os-Montes.* «Weißt du, was Anna gesagt hat, als sie das Archiv angefangen hat? Ihr Lehrer, Dr. Hirsch, hat zu ihr gesagt: Wer ordnet uns? Wer legt uns in eine Mappe? Wer sorgt dafür, dass wir nicht verloren gehen?» Er legte den Zettel zurück. «Ich habe darauf nie eine Antwort gehabt. Jetzt habe ich eine. Wir.»
 
-Aus Osteuropa kamen Geschichten voller Melancholie, voller Nostalgie, voller einer Traurigkeit, aber auch einer Stärke, die Serafina tief berührte. Sie erzählten von Verlust, von Trennung, von Entfernung – aber auch von der unzerbrechlichen Verbindung, die trotz allem blieb.
+---
 
-«Es ist wie ein Fluss», sagte Serafina eines Abends, als sie auf einer Karte alle Orte markierten, von denen sie Signale empfingen. «Alle diese kleinen Bäche, alle diese Flüsse, sie fließen alle in denselben Ozean.»
+Er hatte keine Ahnung, wie man ein Archiv anlegt.
 
-«Der Ozean der Geschichten», erwiderte Joaquim. «Der Ozean der Menschlichkeit.»
+Also fragte er Anna.
 
-Und während sie sprachen, während sie zuhörten, während sie schrieben, wussten sie: Das Netzwerk war nicht mehr nur ihr Projekt. Es war ein Phänomen, das sie selbst kaum noch kontrollieren konnten. Es wuchs von selbst, lebte von selbst, atmete von selbst. Sie waren nur noch die Gärtner, die die Pflanzen pflegten, nicht mehr die Erbauer, die die Mauern errichtet hatten.
+Sie meldete sich wieder, Ende November, nach drei Wochen Stille, in denen Joaquim jede Nacht auf ihrer Frequenz gesessen und gewartet hatte. Ihre Hand war ruhiger als in der Nacht der Feuer, aber nicht so ruhig wie früher. Die winzige Pause nach jedem dritten Zeichen war länger geworden. Als müsste sie jedes Mal nachdenken, ob sie weitermachen durfte.
+
+Und ihre Farbe, sagte Serafina, die neben ihm saß, war nicht mehr Bernstein. Nicht mehr Asche. Etwas dazwischen. Wie Bernstein, in dem ein Insekt eingeschlossen ist.
+
+Joaquim fragte sie, wie man ein Archiv anlegt, das niemand finden soll.
+
+Die Antwort kam in Teilen. Über drei Wochen. Jede Nacht ein paar Sätze, nie mehr als vier Minuten. Anna erklärte ihm, was Dr. Hirsch ihr in seinen letzten Monaten im Keller zwischen den Siegelschubladen beigebracht hatte. Wie man Signaturen vergibt, die nur der versteht, der den Schlüssel kennt. Wie man ein Findbuch führt, das aussieht wie etwas anderes. Wie man die Mappen verteilt, an verschiedene Orte, sodass niemand alle auf einmal finden kann. Wie man doppelt führt. Immer doppelt.
+
+*Ein Archiv, das nur an einem Ort ist*, morste sie, *ist kein Archiv. Es ist ein Scheiterhaufen, der auf ein Streichholz wartet.*
+
+Joaquim schrieb jedes Wort mit.
+
+---
+
+Das Findbuch tarnte er als Frachtbuch.
+
+Es war Haddads Idee, des Libanesen aus der Rue d'Aubagne, in dessen Laden Joaquim Radios reparierte. Haddad stellte nie Fragen. Aber er hörte zu, während Joaquim an den Geräten arbeitete, und eines Abends, als Joaquim zu lange über einem Blatt Papier gesessen hatte, statt den Lautsprecher eines alten Telefunken zu reparieren, beugte sich Haddad über seine Schulter.
+
+«Du schreibst wie ein Dichter», sagte er. «Und du rechnest wie ein Ingenieur. Aber du versteckst wie ein Kind.» Er tippte auf das Blatt. «Niemand in diesem Hafen liest Gedichte. Aber jeder liest Frachtbriefe. Und keiner versteht sie.»
+
+Am nächsten Tag brachte er Joaquim einen Stapel leerer Frachtbücher von einer Reederei, die bankrottgegangen war. Dicke, in Leinen gebundene Hefte mit vorgedruckten Spalten. *Schiff. Ladung. Herkunft. Bestimmung. Gewicht. Bemerkungen.*
+
+Joaquim verwandelte sie.
+
+*Schiff* wurde der Name des Knotens. *Ladung* wurde die Art der Botschaft. *Herkunft* wurde der Ort. *Bestimmung* wurde, an wen sie weitergegeben worden war. *Gewicht* wurde das Datum, verschlüsselt nach einem System, das Anna ihm gezeigt hatte und das auf den siebzehn Umdrehungen von Serafinas Taschenuhr beruhte. Und *Bemerkungen* blieb *Bemerkungen*.
+
+In die Spalte *Bemerkungen* schrieb er die Geschichten.
+
+Nicht die ganzen. Das ging nicht. Nur einen Satz. Manchmal nur ein paar Wörter. Das, was einen Namen zu einem Menschen machte. *Singt Lieder aus Trás-os-Montes.* *Hat einen Kanarienvogel namens Pepito.* *Sammelt Granatsplitter, sortiert nach Größe.* *Hat seinen Kindern Bücher gegeben, in denen stand, dass alle Menschen gleich sind.*
+
+Am Ende des ersten Monats waren es drei Frachtbücher. Am Ende des zweiten sieben.
+
+Er führte sie doppelt, wie Anna gesagt hatte. Ein Satz lag bei Haddad, zwischen den echten Frachtbüchern der bankrotten Reederei, im Keller unter dem Laden. Ein Satz lag bei Zé, in einer Seekiste in der Kajüte seines Frachters, der alle drei Wochen nach Funchal fuhr und zurück. Und von jedem neuen Eintrag schickte Joaquim eine Abschrift nach Berlin, in kurzen Morsezeichen, damit Anna ihn in ihre Mappen legen konnte.
+
+Ein Gedächtnis an drei Orten. Kein Scheiterhaufen.
+
+---
+
+Im Dezember kam Dr. Hirsch zurück.
+
+Anna morste es in einer Nacht kurz vor Weihnachten, und ihre Hand zitterte wieder, aber anders als in der Nacht der Feuer. Nicht vor Angst. Vor etwas anderem.
+
+*Er ist zurück. Sie haben ihn am 10. November auf der Straße verhaftet. Mit Tausenden anderen. Sie haben sie nach Sachsenhausen gebracht. Bei Oranienburg. Jetzt lassen sie einige gehen. Wenn sie versprechen, das Land zu verlassen.*
+
+Eine Pause.
+
+*Sie haben ihm die Haare geschoren. Und den Bart. Er sieht aus wie ein Fremder. Sein Glasauge ist verloren. Er hat jetzt eine Klappe aus schwarzem Stoff.*
+
+Pause.
+
+*Er hat mich als Erstes gefragt, ob die Bücher gerettet sind. Ich habe gesagt: ja. Er hat geweint.*
+
+Joaquim saß vor dem Empfänger und starrte auf das Papier. Serafina neben ihm hatte die Hand vor den Mund gepresst. Lucien stand am Fenster und sah hinaus auf die Dächer des Panier.
+
+*Er muss gehen. Bis Ende Januar. Sonst holen sie ihn wieder. Kein Land nimmt ihn. England nicht, Amerika nicht, Frankreich nicht. Nur Shanghai. Dort braucht man kein Visum. Ein Schiff von Genua. Im Januar.*
+
+Pause. Lang.
+
+*Er hat mir die Schlüssel gegeben. Zu seinem Keller. Zu seinen Büchern. Er hat gesagt: Sie sind jetzt die Archivarin, Fräulein Brenner. Ich bin nur noch ein Eintrag.*
+
+Dann, nach einer Weile:
+
+*Bitte schreibt ihn auf. In eure Bücher. Damit er an mehr als einem Ort ist.*
+
+Joaquim nahm das siebte Frachtbuch. Er schlug eine neue Seite auf. Er schrieb, in seiner winzigen Schrift:
+
+*Schiff: Berlin. Ladung: Ein Mensch. Herkunft: Archivstraße, Dahlem. Bestimmung: Shanghai.*
+
+Und in die Spalte *Bemerkungen*:
+
+*Leopold Hirsch. Archivar. Hat ein Auge in Flandern verloren und eines in Sachsenhausen. Hat das Siegel der Gemeinde von Erfurt katalogisiert. Hat dazugeschrieben: Sie waren da.*
+
+Er hielt inne. Dann fügte er hinzu:
+
+*Er ist da.*
+
+---
+
+Im Januar 1939 begannen die Knoten zu verstummen.
+
+Es begann im Süden. Die Generäle hatten im Dezember ihre letzte große Offensive gegen Katalonien begonnen, und die Front, die so lange am Ebro gehalten hatte, brach zusammen wie ein Damm. Tarragona fiel am 15. Januar. Der Schuhmacher, dessen Sender in der Werkstatt hinter dem Laden gestanden hatte, meldete sich am Abend davor ein letztes Mal. *Sie sind in der Stadt. Ich vergrabe das Gerät im Garten. Unter dem Feigenbaum. Falls jemand es eines Tages braucht.*
+
+Joaquim zog die Stecknadel aus der Karte. Tarragona. Er legte sie nicht weg. Er steckte sie in den Rand der Karte, ins Mittelmeer, dorthin, wo kein Land war.
+
+Lleida war schon im April gefallen. Die Apothekerin hatte sich seitdem nicht mehr gemeldet, und Joaquim hatte ihre Nadel trotzdem stecken lassen. Jetzt zog er sie heraus.
+
+Caspe war schon im Frühjahr gefallen. Die Witwe mit den vier Kindern hatte von dort nie wieder gesendet. Joaquim hatte ihre Nadel monatelang stecken lassen, weil er hoffte. Jetzt zog er sie heraus und steckte sie zu den anderen, ins Meer.
+
+Montserrat. Der alte Mönch, der früher Telegrafist bei der Eisenbahn gewesen war, sendete bis zum 25. Januar. Seine letzte Botschaft war ein Gebet. Auf Katalanisch. Lucien übersetzte es nicht. Er sagte, manche Dinge übersetze man nicht.
+
+Am 26. Januar fiel Barcelona.
+
+In dieser Nacht sendete niemand aus Barcelona. Kein einziger der vier Knoten in der Stadt. Kein Funker der Armee. Keine der Stationen, die drei Jahre lang Tag und Nacht gesendet hatten, Reden und Nachrichten und Musik und die Namen der Gefallenen. Es war, als hätte jemand die ganze Stadt von der Frequenz gelöscht.
+
+Joaquim zog vier Nadeln aus der Karte.
+
+Danach saß er lange vor dem Empfänger und hörte nur Rauschen.
+
+---
+
+Die Retirada begann am Tag darauf.
+
+So nannten sie es später. Der Rückzug. Doch es war kein Rückzug. Es war eine Flucht. Eine halbe Million Menschen, die sich über die Pyrenäen nach Frankreich schoben, auf jeder Straße, über jeden Pass, auf jedem Ziegenpfad. Soldaten der geschlagenen Armee, mit und ohne Waffen. Frauen mit Kindern. Alte Männer auf Eselskarren. Verwundete auf Bahren. Bauern mit ihren Kühen. Lehrer mit ihren Büchern. Durch Schnee und Regen und Kälte, im Februar, im härtesten Winter seit Jahren.
+
+Und auf der anderen Seite, in Frankreich, wartete niemand mit offenen Armen.
+
+Die französische Regierung öffnete die Grenze erst, als sie nicht mehr anders konnte. Und dann trieb sie die Menschen an die Strände. An die Strände des Roussillon, bei Argelès-sur-Mer, bei Saint-Cyprien, bei Le Barcarès. Kilometerlange, flache, sandige Strände am Mittelmeer, auf denen im Sommer die Familien aus Perpignan badeten. Dort zogen Soldaten Stacheldraht. Und dahinter, auf dem nackten Sand, ohne Baracken, ohne Zelte, ohne Wasser, ohne Latrinen, im Wind, der vom Meer kam, lagen die Menschen.
+
+Lucien las es in den Zeitungen. Joaquim hörte es im Radio. Und Serafina hörte es in den Stimmen der Spanier am Cours Belsunce, die sich jeden Tag dort versammelten, um nach Namen zu fragen.
+
+«Núria», sagte sie am 10. Februar, als die Nachricht kam, dass die Generäle die Cerdanya erreicht hatten. Dass Puigcerdà gefallen war. Dass die letzten Pässe geschlossen waren. «Sie hat gesagt, sie geht in die Berge. Und sendet von dort.»
+
+Joaquim sah auf die Karte. Auf die letzte Stecknadel in Spanien. Ganz oben, an der Grenze, in den Bergen.
+
+Er hatte seit acht Tagen nichts von ihr gehört.
+
+---
+
+Er fuhr am 14. Februar nach Argelès.
+
+Allein. Serafina wollte mitkommen, doch er sagte nein. Zum ersten Mal, seit sie ihn kannte, sagte er nein, ohne zu zögern, ohne Pause vor dem Wort. Lucien sah ihn an und verstand. Er legte Serafina die Hand auf den Arm.
+
+«Lass ihn», sagte er leise. «Er muss das allein tun.»
+
+Serafina sah ihn an. Dann Joaquim. Und sie hörte ihn. Sie hörte einen jungen Mann, achtzehn Monate in einer Zelle, in der man nicht stehen und nicht liegen konnte. Sie hörte die Fesseln am Handgelenk. Das Licht, das nie ausging. Die Stille in sich selbst. Und sie hörte, dass er nicht wollte, dass sie sah, was er sehen würde, wenn er dort am Stacheldraht stand.
+
+Sie nickte.
+
+---
+
+Joaquim fuhr mit dem Zug nach Perpignan und von dort mit einem Lastwagen, dessen Fahrer Brot für das Lager lieferte. Es war nicht genug Brot. Das sah er sofort. Ein Laib für zwanzig Menschen, hatte der Fahrer gesagt. Vielleicht für dreißig.
+
+Der Strand von Argelès war grau.
+
+Das war das Erste, was er dachte. Nicht der Sand war grau. Der war hell, wie an jedem Strand am Mittelmeer. Aber die Menschen darauf waren grau. Ihre Kleider, ihre Decken, ihre Gesichter. Zehntausende. Vielleicht Hunderttausend. Er konnte das Ende nicht sehen. Sie lagen im Sand, in Löchern, die sie mit bloßen Händen gegraben hatten, um sich vor dem Wind zu schützen. Sie saßen um kleine Feuer aus Treibholz. Sie standen am Stacheldraht und sahen hinaus, auf die Straße, auf die Dörfer, auf Frankreich, das ihnen nicht gehörte.
+
+Am Stacheldraht standen senegalesische Soldaten in Kolonialuniform, mit Gewehren. Sie sahen nicht hin. Sie sahen auf das Meer.
+
+Joaquim ging am Draht entlang. Stunde um Stunde. Er rief einen Namen.
+
+«Núria! Núria Puig!»
+
+Menschen drehten sich nach ihm um. Manche riefen zurück, andere Namen. *Josep! Montserrat! Pere Vidal aus Figueres!* Eine Frau streckte ihm ein Stück Papier durch den Draht, auf dem eine Adresse in Toulouse stand. Er nahm es. Ein alter Mann fragte ihn auf Katalanisch, ob er wisse, ob in Barcelona noch die Straßenbahn fahre.
+
+Und Joaquim stand am Stacheldraht, und plötzlich war er nicht mehr in Argelès. Er war in einem Gang. In einem Gefängnis in Lissabon. Und auf dem Gang liefen Männer an seiner Zelle vorbei, und er rief einen Namen, und niemand antwortete, weil niemand wusste, dass er da war.
+
+Er lehnte die Stirn gegen den Pfosten des Zauns. Der Draht war kalt und rostig.
+
+*Das Schlimmste*, hatte er Serafina einmal gesagt, in seiner Kammer in der Alfama, in der ersten Nacht. *Das Schlimmste war, dass ich dachte, niemand weiß, dass ich da bin.*
+
+Er richtete sich auf. Er ging weiter. Er rief weiter.
+
+«Núria! Núria Puig! Aus der Cerdanya!»
+
+---
+
+Er fand sie am Abend des zweiten Tages.
+
+Nicht er fand sie. Sie fand ihn. Er hörte ein Pfeifen. Kurz, lang, kurz. Pause. Kurz, kurz.
+
+Morsezeichen. Gepfiffen. Durch die Zähne.
+
+*R. N.*
+
+Er blieb stehen. Er drehte sich um.
+
+Sie stand am Draht, zwanzig Meter entfernt. Er erkannte sie zuerst nicht. Die schwarzen Zöpfe waren abgeschnitten, kurz, ungleichmäßig, als hätte sie es selbst mit einem Messer getan. Ihr Gesicht, das in den Bergen braun gewesen war wie Leder, war grau wie das aller anderen. Sie trug einen Männermantel, der ihr bis zu den Knöcheln reichte, und um die Schultern eine Decke. Und unter dem Arm, fest an den Körper gepresst, ein Bündel aus Sackleinen.
+
+Er lief zu ihr. Er griff durch den Draht nach ihren Händen. Sie waren eiskalt und voller Schnitte.
+
+«Núria.»
+
+«Ich habe dich gehört», sagte sie. Ihre Stimme war heiser. «Du rufst schon seit gestern. Ich habe gewartet, bis du nah genug bist.» Sie lächelte, mit aufgesprungenen Lippen. «Ich höre nur Kühe. Und Portugiesen, die meinen Namen falsch aussprechen.»
+
+Er konnte nicht sprechen. Er hielt nur ihre Hände.
+
+«Mein Großvater ist geblieben», sagte sie. «Er wollte nicht gehen. Er hat gesagt, er ist zu alt, und die Kühe brauchen ihn. Meine Großmutter ist bei ihm.» Sie sah auf den Boden. «Ich weiß nicht, was mit ihnen ist.»
+
+Joaquim nickte. Er wusste, wie es war, nicht zu wissen.
+
+«Ich bin über den Pass», sagte Núria. «Über unseren. Den mit dem Steinmann. Mit dreihundert anderen. Ich habe sie geführt. Im Schnee. Drei Tage.» Sie hob das Bündel aus Sackleinen ein wenig an. «Und das hier habe ich mitgenommen.»
+
+Sie wickelte es auf, hier am Stacheldraht, vor den Augen der senegalesischen Soldaten, die nicht hinsahen.
+
+Darin lagen Röhren. Spulen. Ein Gewirr aus Drähten. Eine Morsetaste aus Holz, die Joaquim selbst geschnitzt hatte, im Sommer, auf dem Heuboden. Der Sender. Der achtzehnte Knoten. In Teile zerlegt, jeder einzelne sorgfältig in Stoff gewickelt, damit er nicht zerbrach.
+
+«Ich konnte nicht senden», sagte Núria. «Kein Strom. Keine Antenne. Und sie haben am Pass alles kontrolliert. Ich habe die Teile unter meinen Kleidern versteckt.» Sie sah ihn an, mit ihren grauen, müden, sechzehnjährigen Augen. «Aber ich habe ihn nicht dagelassen. Ich habe ihn nicht dagelassen, Joaquim.»
+
+Joaquim Mendes Lobo, der achtzehn Monate in einer Zelle gesessen und danach nicht mehr gesprochen hatte, stand am Stacheldraht eines Lagers am Strand von Argelès und weinte. Laut. Ohne sich zu schämen. Wie ein Kind.
+
+Núria hielt seine Hände durch den Draht und wartete, bis er fertig war.
+
+---
+
+Es dauerte elf Tage, sie herauszuholen.
+
+Elf Tage, in denen Joaquim in Perpignan in einer Pension wohnte und jeden Tag ans Lager fuhr und Brot und Decken durch den Draht schob. In denen Lucien in Marseille von Büro zu Büro lief, von der Präfektur zum Hilfskomitee der Quäker zum spanischen Konsulat der Republik, das es eigentlich nicht mehr gab. In denen Zé, der Seemann aus Madeira, einen Vertrag aufsetzte, auf dem stand, dass eine gewisse Núria Puig, sechzehn Jahre, als Küchenhilfe auf seinem Frachter angestellt sei, mit Wohnsitz in Marseille. In denen Haddad, der Libanese, einen Stempel besorgte, von dem niemand wissen wollte, woher er kam.
+
+Am zwölften Tag stand Núria vor dem Tor des Lagers, mit dem Bündel aus Sackleinen unter dem Arm und einem Papier in der Hand, das ein gelangweilter Offizier unterschrieben hatte.
+
+Joaquim stand auf der anderen Seite.
+
+Sie gingen zusammen zur Straße, wo der Brotlieferant mit seinem Lastwagen wartete. Núria drehte sich nicht um. Joaquim auch nicht.
+
+Hinter ihnen, auf dem grauen Strand, lagen noch Hunderttausend.
+
+---
+
+In Marseille baute Joaquim den achtzehnten Knoten wieder zusammen.
+
+Er tat es auf dem Dachboden im Panier, auf dem Tisch neben Enzos Sender und dem Lederkoffer, unter der Glühbirne, unter Enzos Brille. Núria saß neben ihm und reichte ihm die Teile, einen nach dem anderen, aus dem Bündel aus Sackleinen. Serafina saß auf dem Sessel mit dem Loch in der Polsterung und sah zu. Lucien stand am Fenster.
+
+Es dauerte die ganze Nacht.
+
+Als er fertig war, schloss Joaquim den Sender an. Er spannte die Antenne zwischen zwei Schornsteinen auf dem Dach des Hauses, so wie Paul in Berlin seine Antenne gespannt hatte, als Wäscheleine getarnt. Er legte den Schalter um.
+
+Die Röhren glommen auf.
+
+Núria legte die Finger auf die Morsetaste aus Holz, die Joaquim auf dem Heuboden geschnitzt hatte. Sie morste. Langsam. Ruhig. Mit der Hand eines Mädchens, das nur Kühe hörte.
+
+*Hier Cerdanya. Hier Núria. Ich bin noch da.*
+
+Auf der Frequenz der Häuser.
+
+Die Antworten kamen nacheinander. Wie Glocken in einem Tal. Bernstein aus Berlin. Grün aus Athen. Violett aus Prag. Silbern aus Warschau. Und andere, neue, die Serafina noch nicht kannte. Ein kühles, klares Blau aus Oslo. Ein tiefes Grau aus Stockholm, wie das Meer im Winter. Ein Gelb aus Kopenhagen, warm, wie eine Lampe in einem Fenster.
+
+*Wir hören dich.*
+
+Joaquim stand auf und trat an die Karte. Er nahm die Stecknadel, die er für die Cerdanya gesteckt hatte, ganz oben an der Grenze in den Bergen. Er zog sie nicht heraus. Er nahm ein Stück weißen Faden, den er von Luciens Mutter aus Aubagne hatte, und band ihn um die Nadel. Dann zog er den Faden über die Karte, über die Pyrenäen, über das Roussillon, bis nach Marseille, und knotete ihn dort fest.
+
+«Sie ist nicht verschwunden», sagte er. «Sie ist nur umgezogen.»
+
+---
+
+Am 28. März 1939 fiel Madrid.
+
+Am 1. April verkündeten die Generäle das Ende des Krieges.
+
+Joaquim zog in dieser Woche die letzten Stecknadeln aus Spanien. Madrid. Valencia. Alicante. Die Dörfer in La Mancha. Er steckte sie alle ins Meer, an den Rand der Karte, zu den anderen. Am Ende waren es siebzehn Nadeln im Meer. Und eine, mit einem weißen Faden, die von den Pyrenäen nach Marseille führte.
+
+Siebzehn, dachte Serafina, als sie sie zählte. So viele wie die Umdrehungen der Uhr.
+
+Joaquim stand lange vor der Karte. Dann setzte er sich an den Tisch und schlug das siebte Frachtbuch auf. Er schrieb, in seiner winzigen Schrift, für jeden der siebzehn Knoten einen Eintrag.
+
+*Schiff: Tarragona. Ladung: Ein Sender. Bestimmung: Unter einem Feigenbaum. Bemerkungen: Falls jemand es eines Tages braucht.*
+
+*Schiff: Montserrat. Ladung: Ein Gebet. Bemerkungen: Manche Dinge übersetzt man nicht.*
+
+*Schiff: Caspe. Ladung: Vier Kinder und die Namen der Gefallenen. Bemerkungen: Sie hat sie aufgeschrieben. Jede Nacht.*
+
+Als er fertig war, klappte er das Buch zu.
+
+«Es ist wie ein Fluss», sagte Serafina leise. Sie war neben ihn getreten und sah auf die Karte, auf die Fäden, die nicht mehr nach Spanien führten, sondern nach Norden und Osten, nach Berlin und Prag und Warschau und Athen, und weiter, nach Oslo und Stockholm und Kopenhagen. «Wenn man an einer Stelle einen Damm baut, sucht sich das Wasser einen anderen Weg.»
+
+Joaquim nickte langsam.
+
+«Früher», sagte er, «dachte ich, wir hätten das Netz gebaut. Du und ich. In der Mühle. Wie man eine Uhr baut. Zahnrad für Zahnrad.» Er sah auf Núria, die vor dem achtzehnten Knoten saß und mit Kopenhagen morste. Auf Lucien, der am Fenster stand und ein Gedicht in eine Zigarettenschachtel schrieb. Auf Enzos Brille auf dem Sender. «Aber wir haben es nicht gebaut. Wir haben es nur gepflanzt. Und jetzt wächst es. Von selbst. Und wir...»
+
+Er brach ab.
+
+«Und wir sind nur noch die Gärtner», sagte Serafina.
+
+Joaquim sah sie an. Dann lächelte er. Es war nicht mehr das ungeübte Lächeln aus der Kammer in der Alfama. Auch nicht das Lächeln eines älteren Bruders. Es war etwas Neues. Das Lächeln von jemandem, der etwas losgelassen hat und merkt, dass es trotzdem nicht fällt.
+
+«Gärtner», wiederholte er. «Ja. Das ist besser als Erbauer.»
+
+Er nahm das siebte Frachtbuch und stellte es ins Regal, zu den anderen sechs. Dann nahm er ein neues aus dem Stapel, den Haddad ihm gebracht hatte. Ein leeres. Das achte.
+
+Er schlug die erste Seite auf.
+
+*Schiff: Marseille. Ladung: Eine Stimme aus den Bergen. Herkunft: Cerdanya. Bestimmung: Alle, die zuhören.*
+
+Und in die Spalte *Bemerkungen*:
+
+*Sie hat ihn nicht dagelassen.*
+
+---
 
 # Kapitel 15: Stimmen der Welt
 
