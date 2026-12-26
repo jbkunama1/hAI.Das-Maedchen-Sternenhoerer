@@ -9,6 +9,7 @@
 ![Zeit](https://img.shields.io/badge/Zeit-1934–1945-8b4513?style=for-the-badge)
 ![Sprache](https://img.shields.io/badge/Sprache-Deutsch-black?style=for-the-badge)
 ![Kapitel](https://img.shields.io/badge/Kapitel-20-blue?style=for-the-badge)
+![Umfang](https://img.shields.io/badge/Umfang-ca.%20302%20Seiten-teal?style=for-the-badge)
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-green?style=for-the-badge)
 
 📻 ✨ 🌊 ⭐ 📖 ⭐ 🌊 ✨ 📻
@@ -16,6 +17,8 @@
 </div>
 
 ---
+
+> 📏 **Umfang:** 20 Kapitel · 90.693 Wörter · ca. **302 Seiten** (bei ca. 300 Wörtern pro Seite; bei 250 Wörtern pro Seite ca. 363 Seiten). Ziel: ca. 400 Seiten. Details in der [Kapiteltabelle](#-kapitel). Stand: 26.12.2026.
 
 ## 📖 Über das Buch
 
