@@ -60,7 +60,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 9 | Salz und Verse | ✅ ausgebaut |
 | 10 | Die Grenze bei Badajoz | ✅ ausgebaut |
 | 11 | Die Stimmen der Pyrenäen | ✅ ausgebaut |
-| 12 | Gewebe der Stimmen | 📝 Rohfassung |
+| 12 | Gewebe der Stimmen | ✅ ausgebaut |
 | 13 | Gewebe wächst | 📝 Rohfassung |
 | 14 | Das verbotene Hören | ⏳ geplant |
 | 15 | Stimmen der Welt | 📝 Rohfassung |

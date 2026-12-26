@@ -3825,35 +3825,337 @@ Und darunter, kleiner:
 
 # Kapitel 12: Gewebe der Stimmen
 
-Die Expansion des Netzwerks geschah wie ein natürliches Wachstum – langsam, unaufhaltsam, organisch. Jede neue Stimme, die sich anschloss, färbte das Ganze ein wenig um, erweiterte die Palette der Geschichten, bereicherte das Gewebe, das Serafina und Joaquim begonnen hatten zu weben.
+Der Bahnhof Saint-Charles lag auf einem Hügel über der Stadt, und um ihn zu verlassen, musste man eine Treppe hinuntersteigen.
 
-Serafina bemerkte es zuerst, als sie begann, die verschiedenen Frequenzen nicht mehr nur als Töne, sondern als Farben wahrzunehmen. Jede Sendung hatte ihre eigene Klangfarbe, ihre eigene Melodie, und wenn sie mehrere gleichzeitig lauschten, entstand etwas wie ein polyphones Kunstwerk – komplex, voller Schattierungen, unergründlich.
+Es war keine gewöhnliche Treppe. Es war eine gewaltige, breite Freitreppe aus hellem Stein, mit Balustraden und Laternen und Statuen von Frauen, die die Kolonien Frankreichs darstellten und mit leeren Augen über die Dächer hinweg auf den Hafen blickten. Hundertvier Stufen. Serafina zählte sie später, als sie sie zum zweiten Mal hinunterging. Beim ersten Mal zählte sie nichts.
 
-«Siehst du es auch?», fragte sie eines Abends Joaquim, als sie drei verschiedene Signale gleichzeitig überwachten.
+Beim ersten Mal stand sie oben, am Rand der Treppe, am Morgen des 4. November 1938, mit nassen Schuhen und einem grünen Schal, der nach Schnee roch und nach Heu, und einem Mann neben sich, der einen Lederkoffer trug, als wäre er aus Glas. Unter ihr lag Marseille. Ein Gewirr aus Dächern, rot und ocker und grau, das sich in alle Richtungen ausbreitete, bis zu den kahlen weißen Hügeln am Horizont. Und dahinter, zwischen den Dächern hindurch, glitzernd in der Morgensonne, so blau, dass es in den Augen schmerzte: das Meer.
 
-«Was?»
+Und am Fuß der Treppe, auf dem Boulevard d'Athènes, zwischen den Taxis und den Gepäckträgern und den Zeitungsverkäufern, stand ein junger Mann mit dunklem, lockigem Haar und einer Jacke, die zu dünn war für November, und sah nach oben.
 
-«Die Farben. Jede Geschichte hat ihre eigene Farbe. Anna... ihre Signale sind wie warmes Bernstein, wie die Sonne über Lissabon. Lucien... der klingt nach türkis, nach Meer und Sand. Und da...»
+Er hielt etwas in der Hand. Eine Zigarettenschachtel.
 
-Sie deutete auf ein neues, schwaches Signal, das gerade erst begann, sich durchzusetzen. «Das ist... grün. Wie junge Blätter. Frisch. Unbekannt.»
+Serafina blieb stehen.
 
-Joaquim musterte sie, dann das Radio. «Du bist anders geworden. Seitdem wir das Netzwerk erweitert haben. Du... siehst es jetzt.»
+Sie kannte das Gesicht. Von dem Foto, das sie seit anderthalb Jahren in der Taschenuhr ihres Großvaters trug. Doch das Foto hatte nicht gezeigt, wie er stand. Wie er das Gewicht auf ein Bein verlagerte und wieder zurück, wie jemand, der seit Stunden wartet und nicht mehr weiß, wohin mit sich. Es hatte nicht gezeigt, dass er die Zigarettenschachtel in der Hand drehte, immer wieder, wie Enzo seine Brille geputzt hatte. Es hatte nicht gezeigt, wie er nach oben sah, die Augen gegen die Sonne zusammengekniffen, und wie sein Gesicht sich veränderte, als er sie entdeckte.
 
-Serafina schwieg. Es war wahr. Ihre Gabe hatte sich verändert. Sie war nicht mehr nur die Senderin, sondern auch die Empfängerin. Die Wahrnehmerin. Sie konnte jetzt nicht nur ihre eigenen Geschichten senden, sondern auch die des Netzwerks, die der anderen.
+Er hob die Hand nicht. Er winkte nicht. Er stand nur da.
+
+Joaquim neben ihr räusperte sich.
+
+«Ich glaube», sagte er trocken, «er wartet darauf, dass du hinuntergehst.»
+
+Serafina ging hinunter.
+
+---
+
+Es war nicht so, wie sie es sich vorgestellt hatte.
+
+Sie hatte es sich oft vorgestellt. In den Nächten auf dem Heuboden der Familie Puig, in den Kellern von Madrid, in den Verstecken in Extremadura, in denen sie nicht schlafen konnte. Sie hatte sich vorgestellt, dass sie die Treppe hinunterlief und er die Arme ausbreitete. Dass sie sich ansahen und sofort wussten. Dass er ein Gedicht sagte, oder sie eine Geschichte.
+
+Stattdessen stand sie am Fuß der Treppe vor ihm, eine Stufe höher als er, sodass ihre Augen auf gleicher Höhe waren, und keiner von beiden sagte etwas.
+
+Er war größer, als sie gedacht hatte. Und dünner. Sein Gesicht war blasser als auf dem Foto, mit Schatten unter den Augen, und um den Mund lag ein Zug, der auf dem Foto nicht da gewesen war. Ein Zug von Enzo. Von dem Hügel der Knochen. Von elf Tagen am Kai.
+
+Und doch erkannte sie ihn.
+
+Nicht am Gesicht. Am Atem. Er atmete so, wie er im Radio geatmet hatte, in den Pausen zwischen den Versen. Kurz. Ein wenig zögernd. Als hole er Luft, bevor er über eine Welle sprang.
+
+«Bonjour», sagte er schließlich.
+
+Es war so lächerlich, dieses eine Wort, nach zweitausend Kilometern und drei Jahren und einem Krieg, dass Serafina lachen musste. Sie lachte laut, unvorsichtig, wie ein Kind, mitten auf dem Boulevard d'Athènes, und die Leute drehten sich nach ihr um.
+
+Lucien sah sie an. Erst verwirrt. Dann, langsam, begann er auch zu lachen.
+
+«Ich hatte mir etwas anderes überlegt», sagte er. «Ein Gedicht. Ich habe es die ganze Nacht geübt. Und jetzt...»
+
+«Und jetzt?»
+
+«Jetzt fällt mir nur Bonjour ein.» Er hob die Zigarettenschachtel, als wäre sie ein Beweisstück. «Ich habe es aufgeschrieben. Hier drin. Falls ich es vergesse.»
+
+Serafina nahm ihm die Schachtel aus der Hand. Sie öffnete sie. Auf der Innenseite stand, in einer zittrigen Schrift:
+
+*Nachricht aus den Pyrenäen. 2. November 1938. Sie kommen.*
+
+Und darunter, kleiner:
+
+*Ich zähle.*
+
+Sie sah ihn an.
+
+«Wie weit bist du gekommen?», fragte sie leise. «Mit dem Zählen?»
+
+Lucien sah auf die Schachtel. Dann auf sie.
+
+«Zwei», sagte er. «Ich bin bei zwei.»
+
+Und dann, endlich, breitete er die Arme aus. Nicht weit. Nur ein wenig. Unsicher, als wüsste er nicht, ob er durfte. Und Serafina trat die letzte Stufe hinunter und ließ sich hineinfallen.
+
+Er roch nach Salz.
+
+Hinter ihnen, auf der großen Treppe, hatte sich Joaquim auf eine Stufe gesetzt, den Lederkoffer auf den Knien, und betrachtete mit großem Interesse die steinerne Statue einer Frau, die die Kolonien in Asien darstellte.
+
+---
+
+Lucien hatte Enzos Dachboden behalten.
+
+Er hatte die Miete weitergezahlt, seit August, von seinem Lohn an den Docks und dem bisschen Geld, das ihm die *Cahiers du Sud* für zwei neue Gedichte gezahlt hatten. Der Vermieter, ein alter Korse mit einem Holzbein, das ihn, wie Lucien sagte, an seinen Großvater erinnerte, hatte nicht nach Enzo gefragt. Er hatte nur die Mütze gezogen, als Lucien ihm im September die Miete brachte, und gesagt: *Pour l'Italien. Paix à son âme.*
+
+Der Dachboden sah genauso aus, wie Serafina ihn sich aus Luciens Sendungen vorgestellt hatte. Wäscheleinen. Taubenschläge. Ein Sessel mit einem Loch in der Polsterung, ähnlich wie der von Anna in Berlin. Ein Tisch mit Röhren und Spulen. Und an einem Draht, von einem Dachbalken herabhängend, das Mikrofon.
+
+Joaquim stellte den Lederkoffer auf den Tisch, neben Enzos Sender, und betrachtete die beiden Geräte nebeneinander, wie ein Vater zwei Kinder betrachtet, die sich zum ersten Mal begegnen.
+
+«Er hat gut gebaut», sagte er leise. «Sehr gut.»
+
+Lucien nickte. Er sagte nichts.
+
+Serafina griff in ihre Schürzentasche und holte Enzos Brille heraus. Die mit dem gesprungenen linken Glas. Sie hatte sie seit August bei sich getragen, in ein Taschentuch gewickelt, neben der Taschenuhr ihres Großvaters.
+
+Sie gab sie Lucien.
+
+Er nahm sie. Er hielt sie lange in der Hand, ohne sie anzusehen. Dann ging er zum Tisch, zu Enzos Sender, und legte sie oben darauf. Genau in die Mitte. Die Bügel ausgeklappt, als blicke die Brille durch das gesprungene Glas auf das Mikrofon.
+
+«Er soll zusehen», sagte Lucien. «Er hat immer zugesehen. Er hat nie selbst gesprochen. Er hat gesagt, er wisse nicht, was er sagen soll.» Er strich mit dem Finger über das gesprungene Glas. «Aber er hat zugesehen.»
+
+---
+
+Joaquim fand in der ersten Woche Arbeit.
+
+Zé, der Seemann aus Madeira, der immer noch alle drei Wochen mit seinem Frachter zwischen Funchal und Marseille pendelte, kannte einen Mann in der Rue d'Aubagne, einem Libanesen namens Haddad, der einen Laden für Radios und Grammophone und Nähmaschinen hatte und einen Gehilfen brauchte, der keine Papiere verlangte, weil er selbst keine hatte. Joaquim reparierte bei ihm Radios. Er verdiente fast nichts. Er schlief in einem Hinterzimmer über dem Laden, zwischen Kisten voller Ersatzteile. Und am Abend kam er auf den Dachboden im Panier und setzte sich an den Tisch neben Enzos Sender.
+
+Es war gefährlich. Das wussten sie alle. Die französische Polizei kontrollierte die Papiere der spanischen Flüchtlinge, die seit Monaten über die Pyrenäen kamen, und es hieß, man wolle Lager einrichten, an den Stränden im Roussillon, für die, die keine Arbeit hatten. Serafina und Joaquim hatten keine gültigen Papiere. Sie hatten nur das, was Zé ihnen besorgt hatte: zwei Ausweise, auf denen stand, dass sie Seeleute aus Madeira seien, Geschwister, und auf denen die Fotos so schlecht waren, dass man darauf jeden hätte erkennen können.
+
+«Dann sind wir eben Geschwister», hatte Joaquim gesagt, als Zé ihm die Ausweise gab. Er hatte Serafina angesehen, mit seinem älteren-Bruder-Lächeln. «Das waren wir ja schon lange.»
+
+---
+
+Die Farben kamen in der zweiten Woche.
+
+Es war ein Abend, an dem sie drei Signale gleichzeitig überwachten. Joaquim hatte Enzos Sender und seinen eigenen aus dem Lederkoffer miteinander verbunden, sodass sie auf zwei Frequenzen gleichzeitig hören konnten, und Lucien hatte einen dritten Empfänger aus dem Laden von Haddad mitgebracht, ein altes Philips-Gerät mit einem Gehäuse aus Bakelit. Sie saßen zu dritt am Tisch, jeder mit einem Kopfhörer, unter der Glühbirne, die von einem Dachbalken hing, neben Enzos Brille.
+
+Und Serafina, die die Augen geschlossen hatte, um besser zu hören, sah plötzlich etwas.
+
+Es war nicht wirklich ein Sehen. Es war eher so, wie man im Dunkeln die Wärme eines Ofens spürt, bevor man ihn berührt. Oder wie man in einer fremden Stadt riecht, dass das Meer nah ist, bevor man es sieht. Die Stimmen in ihrem Kopfhörer hatten plötzlich eine Farbe.
+
+«Siehst du es auch?», fragte sie leise.
+
+Joaquim nahm einen Hörer ab. «Was?»
+
+«Die Farben.» Sie öffnete die Augen nicht. «Jede Stimme hat ihre eigene Farbe. Anna...» Sie lauschte. Auf dem ersten Empfänger morste Berlin, mit dieser ruhigen, gleichmäßigen Hand, mit der winzigen Pause nach jedem dritten Zeichen. «Anna ist wie Bernstein. Warm. Wie die Sonne über Lissabon am Abend, wenn sie durch das Fenster in der Rua da Prata fällt. Wie Honig, der sich langsam über eine Holzplatte zieht.»
+
+Sie lauschte weiter.
+
+«Und Lucien...» Sie lächelte, ohne die Augen zu öffnen. Lucien saß neben ihr, ganz still. «Lucien ist türkis. Wie das Wasser in den Calanques, das er beschrieben hat. Wie das Meer, wenn die Sonne darauf scheint und man bis auf den Grund sieht.»
+
+Lucien wurde rot. Joaquim sah es und grinste.
+
+«Und da...» Serafina zog die Stirn kraus. Auf dem dritten Empfänger, dem alten Philips aus Haddads Laden, tauchte ein neues Signal auf. Schwach. Zögernd. Eine Stimme in einer Sprache, die sie nicht kannte. «Das ist... grün. Wie junge Blätter. Frisch. Unbekannt.»
+
+Joaquim beugte sich über den Philips und las die Frequenz ab. Er drehte an der Feinabstimmung. Die Stimme wurde deutlicher. Eine Männerstimme. Langsam. Sehr deutlich, als spräche jemand, der weiß, dass man ihn nicht versteht, und der trotzdem nicht aufhört.
+
+«Griechisch», sagte Joaquim nach einer Weile. «Ich glaube, das ist Griechisch.»
+
+«Athen», sagte Lucien. «Anna hat letzte Woche von einem Mann in Athen gesprochen. Ein Lehrer. Er hat ihre Signale gehört und sich gemeldet. Er spricht kein Französisch. Nur Griechisch und ein bisschen Deutsch.»
+
+Serafina öffnete die Augen. Sie sah Joaquim an.
+
+Joaquim sah sie an, lange. Dann das Radio. Dann wieder sie.
+
+«Du bist anders geworden», sagte er langsam. «Seit Spanien. Seit wir das Netz erweitert haben. Du... siehst es jetzt.»
+
+Serafina schwieg. Er hatte recht. Etwas hatte sich verändert. Früher hatte sie die Geschichten der Menschen gehört, einzeln, eine nach der anderen, wie die Uhren im Laden ihres Vaters. Jetzt hörte sie sie zusammen. Wie ein Orchester. Wie ein Gewebe, in dem jeder Faden eine eigene Farbe hatte und zusammen ein Muster ergab, das keiner der Fäden allein sehen konnte.
 
 «Vielleicht», sagte sie leise, «war das immer so. Vielleicht war ich nur zu beschäftigt, um es zu sehen.»
 
-Die folgenden Wochen wurden zu einer intensiven Wahrnehmungsphase. Serafina begann, die verschiedenen Stimmen nicht nur als Einzelpersonen, sondern als Teil eines größeren Ganzen zu hören. Sie hörte, wie Annas Geschichten aus Berlin sich mit Luciens Erzählungen aus Marseille verwoben, wie neue Stimmen aus Athen, Prag und Warschau sich in dieses Gewebe einwebten, wie es sich ausdehnte, wie es sich verdichtete.
+---
 
-«Es ist wie ein Spinnennetz», sagte Joaquim, während sie auf einer Karte die Orte markierten, von denen sie Signale empfingen. «Jeder Faden ist wichtig. Keiner darf reißen.»
+In den folgenden Tagen hörte sie das Gewebe wachsen.
 
-«Aber sie reißen doch», erwiderte Serafina. «Manchmal. Wenn jemand aufhört zu senden. Wenn jemand... verschwindet.»
+Sie hörte, wie sich Annas Geschichten aus Berlin, bernsteinfarben und warm, mit Luciens Gedichten aus Marseille verwoben, türkis und salzig. Wie das Grün aus Athen dazukam, und ein tiefes, dunkles Violett aus Prag, eine Frauenstimme, die von einem Buchladen in der Altstadt erzählte, dessen Besitzer jeden Abend die verbotenen Bücher hinter die erlaubten stellte. Wie ein fahles, zitterndes Silber aus Warschau dazukam, ein Student, der auf Polnisch und gebrochenem Deutsch von seiner Großmutter erzählte, die jeden Freitagabend Kerzen anzündete und dabei ein Lied sang, das er nicht verstand. Wie die Knoten in Spanien, die achtzehn, die Joaquim gebaut hatte, ihre eigenen Farben hatten, rostrot und ocker und staubig gelb, wie die Erde von Aragón. Und darunter, ganz unten, ganz leise, ein klares, kühles Weiß. Núria in den Pyrenäen. Wie Schnee.
 
-Sie sprach von den Stimmen, die plötzlich verstummten – von Menschen, die sie nie persönlich kannten, deren Geschichten sie aber liebgewonnen hatten. Es waren kleine Verluste, die sich aber ansammelten, zu einer Melodie der Trauer, die manchmal durch die Nächte schallte.
+Joaquim breitete eine Karte von Europa auf dem Tisch aus, eine alte Schulkarte, die Lucien auf dem Flohmarkt am Cours Julien gekauft hatte, und markierte die Orte, von denen sie Signale empfingen. Mit Stecknadeln. Für jede Stimme eine.
 
-«Das ist Teil davon», sagte Joaquim. «Das Leben. Die Verbindung. Und auch die Trennung. Manchmal... manchmal muss jemand gehen, damit jemand anderes kommt.»
+Lissabon. Leer jetzt. Eine Stecknadel ohne Faden. Aber sie steckte noch.
 
-Sie saßen lange schweigend da, lauschten dem Radio, das nun ein permanentes Rauschen produzierte, aber in diesem Rauschen waren Töne, Melodien, Geschichten. Es war der Puls des Netzwerks, der Herzschlag einer neuen Welt.
+Berlin. Marseille. Athen. Prag. Warschau. Madrid, Barcelona, Valencia. Caspe, Montserrat, Tarragona, Lleida. Die Cerdanya.
+
+Und dann, im Lauf der Wochen, mehr. Eine Stimme aus Amsterdam. Eine aus Brüssel. Eine aus Wien, die sich nur einmal meldete und dann nie wieder. Eine aus einem Dorf in Kalabrien. Eine aus Algier, die Lucien sofort erkannte, weil sie das Französisch der Docker aus der Joliette sprach.
+
+Joaquim spannte Fäden zwischen den Nadeln. Rote Wollfäden aus einem Knäuel, das Lucien von seiner Mutter aus Aubagne mitgebracht hatte. Von Berlin nach Marseille. Von Marseille nach Athen. Von Athen nach Prag.
+
+«Es ist wie ein Spinnennetz», sagte er, als er fertig war, und betrachtete die Karte. «Jeder Faden ist wichtig. Keiner darf reißen.»
+
+«Aber sie reißen doch», sagte Serafina leise.
+
+Sie sah auf die Nadel in Wien. Auf den Faden, der von dort nach Berlin führte und nicht weiter.
+
+«Manchmal», sagte sie. «Wenn jemand aufhört zu senden. Wenn jemand verschwindet.»
+
+---
+
+Lucien zeigte ihr den Kai.
+
+Es war ein Sonntagmorgen, der erste kalte Morgen des Winters. Der Mistral blies von Norden, scharf und klar, und fegte den Himmel blank, sodass er aussah wie frisch gewaschenes Glas. Am Vieux-Port schaukelten die Fischerboote an ihren Leinen, und die Fischverkäuferinnen am Quai des Belges riefen ihre Ware aus, in einem Provenzalisch, das klang wie Möwengeschrei.
+
+Lucien führte sie an den Quai du Port. An eine Stelle, die aussah wie jede andere am Kai. Ein paar Poller. Ein eiserner Ring in der Mauer. Eine Treppe aus Stein, die zum Wasser hinunterführte.
+
+«Hier», sagte er.
+
+Serafina blieb neben ihm stehen. Sie sah auf das Wasser. Auf die Hafeneinfahrt zwischen den beiden Festungen, Saint-Jean und Saint-Nicolas. Auf das offene Meer dahinter.
+
+«Elf Tage», sagte Lucien. «Er stand elf Tage hier. Auf seinem Holzbein. Ich habe ihm jeden Morgen Kaffee gebracht. Meine Mutter hat ihm jeden Abend Suppe gebracht. Er hat nichts gegessen. Er hat nur gezählt.»
+
+«Ich weiß», sagte Serafina.
+
+Lucien sah sie an. «Ich habe dir nie gesagt, dass er es war. In der Sendung. Ich habe gesagt: ein alter Mann.»
+
+«Ich weiß», sagte Serafina wieder. «Ich habe es gehört.»
+
+Er schwieg. Dann setzte er sich auf die oberste Stufe der Steintreppe, die zum Wasser führte. Serafina setzte sich neben ihn. Unter ihnen klatschte das Wasser gegen den Stein, grün und kalt und voller Licht.
+
+Die Fischerboote fuhren hinaus. Eines nach dem anderen, mit knatternden Motoren und flatternden Wimpeln, an der Festung Saint-Jean vorbei, auf das offene Meer.
+
+Lucien begann zu zählen. Leise. Auf Französisch. *Un. Deux. Trois.*
+
+Serafina zählte mit. Auf Portugiesisch. *Quatro. Cinco. Seis.*
+
+Sie zählten alle. Vierzehn Boote an diesem Morgen.
+
+«Und am Abend», sagte Lucien, «kommen wir wieder her und zählen, wie viele zurückkommen.»
+
+«Und wenn eines fehlt?»
+
+Er sah auf das Meer hinaus, auf die Hafeneinfahrt, auf die Stelle, an der das Blau des Hafens in das Blau des offenen Wassers überging.
+
+«Dann zählen wir weiter», sagte er. «Zu zweit. Das ist leichter als allein.»
+
+---
+
+Am 10. November 1938 riss ein Faden.
+
+Es war kurz nach Mitternacht. Sie saßen zu dritt auf dem Dachboden, unter der Glühbirne, neben Enzos Brille, und warteten auf Anna. Sie meldete sich jeden Donnerstag, pünktlich, um halb eins, nach ihrem Kalender. Seit drei Jahren hatte sie nicht ein einziges Mal gefehlt.
+
+Halb eins. Nichts.
+
+Zwölf Uhr fünfunddreißig. Nichts.
+
+Zwölf Uhr vierzig.
+
+Dann kam sie. Und Serafina wusste, bevor sie das erste Zeichen entziffert hatte, dass etwas nicht stimmte.
+
+Die Farbe war falsch.
+
+Annas Signal war immer bernsteinfarben gewesen. Warm. Wie Honig. Jetzt war es grau. Kalt. Wie Asche. Wie der Rauch über Badajoz, an jenem Nachmittag im August, als sie mit dem Zug in Elvas angekommen waren.
+
+Und die Hand war falsch. Die ruhige, gleichmäßige Hand, mit der winzigen Pause nach jedem dritten Zeichen. Sie zitterte. Die Zeichen kamen zu schnell, zu hastig, ineinander verschwommen, als drücke jemand die Taste, der seit Stunden nicht geschlafen hatte und dessen Finger nicht mehr gehorchten.
+
+Joaquim schrieb mit. Lucien übersetzte, flüsternd.
+
+*Sie brennen. Die Synagogen. Alle. In der ganzen Stadt. In der Fasanenstraße. In der Prinzregentenstraße. In der Lindenstraße. Sie werfen die Scheiben ein. Die Geschäfte. Die Wohnungen. Sie holen die Männer. Hunderte. Tausende. Auf der Straße liegt Glas. Überall Glas. Es glitzert im Licht der Feuer wie Kristall.*
+
+Eine Pause. Lang. Zu lang.
+
+*Die Feuerwehr steht daneben. Sie löschen nur die Häuser daneben. Damit das Feuer nicht übergreift. Auf die richtigen Häuser.*
+
+Pause.
+
+*Dr. H. ist nicht in seiner Wohnung. Die Tür ist eingetreten. Seine Bücher liegen auf der Straße. Ich weiß nicht, wo er ist.*
+
+Pause.
+
+*Ich habe seine Bücher aufgesammelt. So viele ich tragen konnte. Sie sind jetzt auf dem Dachboden. Bei den Mappen.*
+
+Dann, nach einer langen, langen Pause, in der Serafina die Taschenuhr ihres Großvaters so fest umklammerte, dass sich der Rand in ihre Handfläche grub:
+
+*Hört ihr mich?*
+
+Joaquim griff nach dem Mikrofon. Seine Hand zitterte. Doch Serafina war schneller.
+
+«Wir hören dich», sagte sie. Auf Französisch. Langsam. Deutlich. «Anna. Wir hören dich. Du bist nicht allein.»
+
+Sie wusste nicht, ob Anna sie hörte. Ob ihr Empfänger eingeschaltet war. Ob sie noch auf dem Dachboden saß oder schon fort war, unten auf der Straße, zwischen dem Glas.
+
+Doch dann, nach einer Weile, kam ein letztes Zeichen.
+
+*Je vous entends.*
+
+Und dann nichts mehr.
+
+---
+
+Sie saßen bis zum Morgengrauen auf dem Dachboden. Niemand sprach. Joaquim saß vor der Karte und starrte auf die Stecknadel in Berlin, auf die roten Wollfäden, die von dort nach Marseille führten, nach Athen, nach Prag, nach Warschau. Lucien saß im Sessel mit dem Loch in der Polsterung und hielt Enzos Brille in der Hand. Serafina saß am Tisch, den Kopfhörer auf den Ohren, und lauschte dem Rauschen.
+
+Es war nicht mehr dasselbe Rauschen.
+
+Früher, in der Mühle, in Madrid, auf dem Heuboden der Familie Puig, war das Rauschen ein Meer gewesen, aus dem die Stimmen auftauchten wie Inseln. Jetzt hörte sie darin etwas anderes. Ein Knistern. Wie Glas, das unter Schritten bricht. Wie Feuer, das man nicht löscht.
+
+«Das ist Teil davon», sagte Joaquim schließlich. Seine Stimme war heiser. «Das Leben. Die Verbindung. Und auch die Trennung.» Er sah nicht von der Karte auf. «Manchmal muss jemand gehen, damit...»
+
+«Nein», sagte Serafina.
+
+Er sah auf.
+
+«Nein», sagte sie wieder. «Sag das nicht. Niemand muss gehen. Niemand muss verschwinden, damit jemand anderes kommen kann. Das ist nicht Teil davon. Das ist das, wogegen wir senden.»
+
+Sie nahm den Kopfhörer ab. Sie stand auf. Sie ging zur Karte und legte den Finger auf die Stecknadel in Berlin.
+
+«Anna sammelt Bücher von der Straße», sagte sie. «Während die Synagogen brennen. Sie sammelt die Bücher eines Mannes, der verschwunden ist, und trägt sie auf ihren Dachboden, zu den Mappen. Damit sie nicht verloren gehen.» Sie sah Joaquim an. «Das ist Teil davon. Das. Nicht das Verschwinden. Das Aufsammeln.»
+
+Joaquim sah sie lange an. Dann nickte er. Langsam.
+
+Lucien stand auf. Er legte Enzos Brille zurück auf den Sender, in die Mitte, die Bügel ausgeklappt. Dann trat er neben Serafina an die Karte.
+
+«Dann sammeln wir auf», sagte er leise.
+
+---
+
+Am Abend gingen sie zum Kai.
+
+Es war kalt. Der Mistral hatte sich gelegt, und über dem Vieux-Port lag ein feiner, salziger Dunst, in dem die Laternen am Quai du Port verschwommen leuchteten wie Monde. Die Fischerboote kamen zurück. Eines nach dem anderen, mit müden Motoren und eingeholten Wimpeln, an der Festung Saint-Jean vorbei.
+
+Lucien zählte. Serafina zählte mit.
+
+Vierzehn. Alle.
+
+Sie saßen auf der obersten Stufe der Steintreppe, nebeneinander, und sahen auf das Wasser hinunter, das jetzt schwarz war und glänzte wie Öl. Serafina hatte die Taschenuhr ihres Großvaters herausgenommen und zog sie auf. Siebzehn Umdrehungen. Lucien sah ihr zu.
+
+«Warum siebzehn?», fragte er.
+
+«Mein Vater hat es immer so gemacht», sagte Serafina. «Und sein Vater vor ihm. Ich weiß nicht, warum. Vielleicht, weil es genau so viele sind, wie die Feder braucht. Vielleicht, weil es eine Primzahl ist. Vielleicht einfach, weil man irgendwo aufhören muss zu zählen.»
+
+Sie ließ den Deckel aufspringen. Im Inneren, im Licht der Laterne, sah man die Dinge, die sie dort aufbewahrte. Den Zettel ihres Vaters. *7,23 – Mitternacht – Joaquim.* Annas Brief. *Ich sehe das Licht am Horizont.* Das Zugbillet aus Elvas mit dem Namen eines Lehrers. Und das Foto. Zwei junge Männer auf einer Kaimauer.
+
+Lucien sah das Foto. Er sagte nichts. Aber Serafina hörte, wie er den Atem anhielt.
+
+«Er hat es mir gegeben», sagte sie. «In Madrid. Damit ich weiß, wie du aussiehst. Er hat gesagt, du hättest es mir nie geschickt. Weil du zu eitel bist. Weil du Angst hattest, dass ich enttäuscht bin.»
+
+Lucien schwieg lange.
+
+«Und?», fragte er schließlich, sehr leise. «Bist du es?»
+
+Serafina klappte die Uhr zu. Sie hielt sie ans Ohr. Sie tickte.
+
+Dann sah sie ihn an. In dem verschwommenen Licht der Laterne, im salzigen Dunst über dem Vieux-Port, an der Stelle, an der ein alter Mann elf Tage lang gestanden und gezählt hatte.
+
+Sie sah keine Farbe. Zum ersten Mal, seit die Farben gekommen waren, sah sie bei einem Menschen keine Farbe. Nur ihn. Sein Gesicht, blass und müde, mit dem Zug von Enzo um den Mund. Seine Augen, die auf ihre Antwort warteten wie ein alter Mann auf ein Boot.
+
+«Du bist nicht türkis», sagte sie.
+
+Er sah sie verwirrt an.
+
+«Im Radio bist du türkis», sagte Serafina. «Wie das Meer. Aber hier...» Sie streckte die Hand aus und berührte sein Gesicht. Es war kalt vom Abendwind. «Hier bist du nur du.»
+
+Er schloss die Augen.
+
+Und dann, an der Stelle, an der sein Großvater gezählt hatte, auf der obersten Stufe einer Steintreppe, die zum Wasser hinunterführte, küsste Lucien Ferrand das Mädchen aus Lissabon.
+
+Er schmeckte nach Salz.
+
+Sie schmeckte, sagte er später, nach Bernstein.
+
+Und keiner von beiden zählte mehr.
+
+---
 
 # Kapitel 13: Gewebe wächst
 
