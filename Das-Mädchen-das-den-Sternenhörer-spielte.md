@@ -587,7 +587,309 @@ Als die Nachbarn gegangen waren und das Licht im Laden bernsteinfarben wurde, wi
 Dann hielt sie sie ans Ohr und lauschte.
 
 
-# Kapitel 2: Die Sprache der Wellen
+# Kapitel 2: Die stillen Uhren
+
+Am dritten Tag nach der Verhaftung öffnete Maria Varela den Laden wieder.
+
+Sie tat es um acht Uhr morgens, wie ihr Mann es zwanzig Jahre lang getan hatte. Sie schob den eisernen Riegel zurück, hängte das Schild mit der Aufschrift *Aberto* an die Tür und stellte sich hinter den Ladentisch, die Hände auf das grüne Filztuch gelegt, als wäre es ein Altar. Sie trug ihr dunkelblaues Sonntagskleid. Serafina verstand erst später, warum: Es war das Kleid, in dem man auch zu Beerdigungen ging, und zu Gericht, und zu allen Gelegenheiten, bei denen man zeigen musste, dass man sich nicht beugen ließ.
+
+Serafina stand in der Tür zur Werkstatt und sah ihr zu.
+
+«Du willst wirklich aufmachen?»
+
+«Die Uhren gehen ja auch weiter», sagte ihre Mutter, ohne sich umzudrehen. «Warum sollten wir stehen bleiben?»
+
+«Aber wer soll sie reparieren?»
+
+Jetzt drehte sich ihre Mutter um. Sie sah Serafina lange an, mit jenem Blick, den Serafina von den Frauen aus dem Alentejo kannte, die im Sommer auf den Feldern standen und den Himmel nach Regen absuchten, obwohl sie wussten, dass keiner kommen würde.
+
+«Du», sagte sie.
+
+---
+
+Am ersten Tag kam niemand.
+
+Die Menschen gingen am Schaufenster vorbei, in der Rua da Prata, wie an jedem Tag. Doch sie gingen schneller als sonst. Manche wechselten die Straßenseite, kurz bevor sie das Haus erreichten. Andere blieben stehen, betrachteten die Uhren im Fenster, als suchten sie etwas Bestimmtes, und gingen dann weiter, ohne hereinzukommen. Serafina hörte ihre Geschichten durch das Glas hindurch, so deutlich, als spräche jeder Einzelne laut: *Nicht hier. Nicht jetzt. Man weiß ja nie, wer zusieht.*
+
+Am zweiten Tag kam der Notar, Senhor Albuquerque, um seine Taschenuhr abzuholen, die hohe, nervöse, die seit Wochen auf dem Regal gewartet hatte. Er bezahlte, ohne nach dem Preis zu fragen, legte das Geld abgezählt auf den Tisch und vermied es, Maria in die Augen zu sehen. An der Tür blieb er kurz stehen, die Hand auf der Klinke.
+
+«Es tut mir leid, Dona Maria», sagte er leise. «Wirklich. Ihr Mann war... ist... ein ehrbarer Handwerker.»
+
+Dann war er fort, und Serafina hörte, wie er draußen auf dem Gehsteig tief durchatmete, wie jemand, der einen Raum verlässt, in dem es nach Krankheit riecht.
+
+Am dritten Tag kam die alte Witwe Carvalho aus der Rua dos Correeiros mit einer Wanduhr unter dem Arm, die so alt war, dass ihr Zifferblatt gelb wie Elfenbein geworden war. Sie stellte sie auf den Ladentisch und sagte, ohne Umschweife: «Sie geht nach. Fünf Minuten am Tag. Mein Mann hat sie António immer gebracht. Jetzt bringe ich sie Ihnen.»
+
+Maria nickte und nahm die Uhr entgegen, als hätte man ihr ein Kind in die Arme gelegt.
+
+Als die Witwe gegangen war, trug Serafina die Uhr in die Werkstatt.
+
+---
+
+Die Werkstatt war aufgeräumt. Serafina hatte zwei Tage gebraucht, um die Tausende kleiner Teile wieder in die hundert Schubladen zu sortieren, und sie wusste, dass sie Fehler gemacht hatte. Das System ihres Vaters war nie aufgeschrieben worden. Es lebte in seinem Kopf und in seinen Händen, und beides war fort.
+
+Sie setzte sich auf seinen Schemel. Er war zu hoch für sie, und sie musste die Füße auf die unterste Querstrebe stellen, um nicht in der Luft zu baumeln. Sie zog die Lampe heran, nahm die Lupe aus der Schachtel und klemmte sie sich ins Auge, so wie er es getan hatte. Die Welt wurde schief und fremd, und das Innere der Wanduhr sprang ihr entgegen, riesig, ein Gebirge aus Messing und Stahl.
+
+Sie hatte ihm tausendmal zugesehen. Sie wusste, wie man ein Gehäuse öffnete, wie man das Pendel aushängte, wie man das Werk herausnahm. Sie wusste, dass es Rädchen gab, die man nicht berühren durfte, und Federn, die einem ins Gesicht springen konnten, wenn man sie unachtsam löste. Aber Zusehen und Tun waren zwei verschiedene Länder, und zwischen ihnen lag eine Grenze, die man nicht einfach überschreiten konnte.
+
+Sie arbeitete bis in die Nacht. Sie zerkratzte sich die Finger an einer Schraube und verlor ein winziges Zahnrad, das sie eine Stunde lang auf dem Boden suchte, auf allen vieren, mit einer Kerze in der Hand, bis sie es schließlich in einer Ritze zwischen den Dielen fand. Zweimal war sie kurz davor, aufzugeben. Zweimal hörte sie seine Stimme, so deutlich, als säße er neben ihr: *Eine Uhr hat keine Eile, Sera. Warum solltest du welche haben?*
+
+Gegen Mitternacht fand sie den Fehler. Ein Zahn am Steigrad war abgenutzt, kaum sichtbar, nur ein winziger Grat, der bei jeder Umdrehung den Gang des Werks um einen Bruchteil verzögerte. Fünf Minuten am Tag. Sie hatte keine Ahnung, wie man ein Steigrad ersetzte. Aber in der dritten Schublade von links, in der zweiten Reihe, fand sie eine kleine Pappschachtel mit Ersatzrädern, und auf dem Deckel stand in der Schrift ihres Vaters: *Carvalho, Wanduhr, falls sie wiederkommt.*
+
+Serafina saß lange da und starrte auf die Schachtel.
+
+Er hatte es gewusst. Er hatte gewusst, dass die Uhr eines Tages wiederkommen würde. Und er hatte vorgesorgt.
+
+Sie fragte sich, für wie viele andere Dinge er noch vorgesorgt hatte.
+
+---
+
+Ihre Mutter saß in der Küche, als Serafina nach oben kam. Auf dem Tisch stand eine Kerze, und daneben lag ein Brief, den sie offenbar zu schreiben begonnen und wieder verworfen hatte. Serafina konnte die ersten Worte lesen: *Sehr geehrter Herr Direktor –*. Dann nichts mehr. Nur ein Tintenfleck, wo die Feder zu lange auf dem Papier geruht hatte.
+
+«Hast du sie repariert?», fragte ihre Mutter.
+
+«Ich glaube schon.» Serafina setzte sich ihr gegenüber. «Er hatte schon ein Ersatzteil bereitgelegt. Mit ihrem Namen drauf.»
+
+Ihre Mutter lächelte. Es war das erste Lächeln seit drei Tagen, und es war kein frohes Lächeln. «Das sieht ihm ähnlich. Er denkt immer an die Uhren. Nie an sich selbst.»
+
+Sie schwiegen eine Weile. Die Kerze flackerte. Unten im Laden schlug die Standuhr aus Porto zwölf, tief und langsam, und Serafina zählte mit, wie sie es als Kind getan hatte.
+
+Mitternacht.
+
+Sie dachte an den Zettel in der Taschenuhr. *7,23. Mitternacht. Joaquim.* Sie hatte ihn seit drei Tagen bei sich getragen, in der Tasche ihrer Schürze, und jede Nacht um diese Zeit war sie aufgewacht, mit klopfendem Herzen, und hatte nicht gewusst, was sie tun sollte. Der Holzkasten war verschwunden. Und ohne Ohr konnte man nicht hören.
+
+«Mãe», sagte sie leise. «Hast du es gewusst?»
+
+Ihre Mutter sah auf. «Was?»
+
+«Das Radio. In der Werkstatt. Dass er... dass er mit den Leuten in der Alfama...»
+
+Maria Varela legte die Feder beiseite. Sie faltete die Hände auf dem Tisch, die rauen, roten Hände einer Frau, die ihr Leben lang Wäsche gewaschen und Brot geknetet und Böden geschrubbt hatte, und sah lange auf sie hinunter.
+
+«Ich habe es nicht gewusst», sagte sie schließlich. «Ich habe es gehört.»
+
+Serafina hielt den Atem an.
+
+«Du glaubst, du bist die Einzige in diesem Haus, die Dinge hört, Sera?» Ihre Mutter schüttelte langsam den Kopf. «Ich habe zwanzig Jahre neben diesem Mann geschlafen. Ich höre, wenn er nachts aufsteht. Ich höre, wenn er die Tür zur Werkstatt schließt. Ich höre das Pfeifen und das Rauschen und die fremden Stimmen. Und ich höre, wenn er um zwei Uhr morgens zurückkommt und so leise die Treppe hinaufgeht, dass die zehnte Stufe nicht seufzt.»
+
+«Warum hast du nichts gesagt?»
+
+«Weil es seine Geschichte war.» Ihre Mutter sah ihr in die Augen. «Und weil er recht hatte. Weil irgendjemand es tun muss. Weil man nicht immer nur zuhören kann, während sie die Nachbarn abholen, einen nach dem anderen.»
+
+Sie stand auf, ging zum Herd und kam mit zwei Tassen zurück. Kaffee, schwarz, so stark, dass er bitter war wie Medizin. Sie stellte eine vor Serafina hin.
+
+«Ich will nicht, dass du in seine Fußstapfen trittst», sagte sie. «Hörst du? Das will ich nicht. Ich habe schon einen verloren.»
+
+«Er ist nicht verloren.»
+
+«Nein.» Ihre Mutter setzte sich wieder. «Noch nicht.»
+
+---
+
+Am nächsten Morgen gingen sie in die Rua António Maria Cardoso.
+
+Jeder in Lissabon kannte die Adresse, auch wenn niemand sie gern aussprach. Ein unscheinbares Gebäude im Chiado, mit hohen Fenstern und einer schweren Holztür, vor der zwei Wachen standen. Von außen sah es aus wie ein Ministerium oder eine Bank. Nur die Menschen, die davor warteten, verrieten, was es wirklich war.
+
+Es waren Frauen, vor allem. Frauen in dunklen Kleidern, mit Körben am Arm, in denen sie Brot oder Wäsche oder Briefe trugen. Sie standen in einer langen, stillen Reihe am Gehsteig, und keine sprach mit der anderen. Doch Serafina hörte sie. Sie hörte jede einzelne Geschichte, und die Geschichten waren alle gleich und doch alle verschieden. Ein Sohn. Ein Ehemann. Ein Bruder. Ein Verlobter, mit dem man im Frühjahr hätte heiraten wollen. Abgeholt in der Nacht, mit einem höflichen Klopfen. Seither keine Nachricht.
+
+Sie warteten vier Stunden. Die Sonne wanderte über die Dächer, und der Schatten des Gebäudes kroch über den Gehsteig und wieder zurück. Ihre Mutter stand die ganze Zeit aufrecht, den Korb mit dem frischen Hemd und dem Brot und den Socken an den Körper gepresst, und bewegte sich nur, wenn die Reihe einen Schritt vorrückte.
+
+Dann waren sie an der Reihe.
+
+Ein Beamter hinter einem Schalter, jung, mit pomadisiertem Haar und einem Gesicht, das so glatt war, dass keine Geschichte daran haften blieb. Er hörte sich den Namen an, schlug in einem dicken Buch nach, fuhr mit dem Finger die Zeilen hinunter.
+
+«Varela, António. Uhrmacher. Rua da Prata.» Er nickte. «Er befindet sich in Untersuchungshaft.»
+
+«Wo?», fragte ihre Mutter.
+
+«Darüber darf ich keine Auskunft geben.»
+
+«Kann ich ihn sehen?»
+
+«Besuche sind während der Untersuchung nicht gestattet.»
+
+«Kann ich ihm diese Sachen geben?» Sie hob den Korb.
+
+Der Beamte warf einen kurzen Blick darauf. «Sie können sie hierlassen. Sie werden geprüft.»
+
+«Wird er sie bekommen?»
+
+Der Beamte sah auf. Zum ersten Mal sah er ihr in die Augen, und Serafina hörte in diesem kurzen Blick etwas, das sie überraschte. Keine Grausamkeit. Etwas anderes. Eine Müdigkeit, so tief, dass sie fast wie Scham klang.
+
+«Sie werden geprüft», wiederholte er.
+
+Ihre Mutter stellte den Korb auf den Schalter. Sie strich das Hemd darin glatt, eine kleine, zärtliche Bewegung, als strichen ihre Finger über die Schulter ihres Mannes. Dann drehte sie sich um und ging, und Serafina folgte ihr.
+
+Draußen auf der Straße, auf der Höhe des Largo do Chiado, blieb ihre Mutter plötzlich stehen. Sie lehnte sich gegen eine Hauswand, schloss die Augen, und für einen Moment glaubte Serafina, sie würde zusammenbrechen. Doch sie brach nicht zusammen. Sie stand nur da, mit geschlossenen Augen, und atmete. Einmal. Zweimal. Dreimal.
+
+Dann öffnete sie die Augen wieder, richtete ihr Kleid und sagte: «Wir kommen nächste Woche wieder.»
+
+---
+
+Sie kamen in der nächsten Woche wieder. Und in der übernächsten. Und in der Woche danach.
+
+Jedes Mal standen sie in der Reihe. Jedes Mal gab ihnen der Beamte mit dem pomadisierten Haar dieselbe Antwort. Und jedes Mal stellte ihre Mutter einen Korb auf den Schalter, mit einem frischen Hemd und Brot und einmal, als der November kalt wurde, mit einer Wolldecke, die sie in drei Nächten gestrickt hatte.
+
+In der vierten Woche geschah etwas Neues.
+
+Als sie aus dem Gebäude traten, stand ein Mann am Straßenrand. Er trug einen Gabardinemantel und einen grauen Hut, und als er den Kopf drehte, sah Serafina das Blitzen einer Brille mit Goldrand. Er lehnte an einem schwarzen Wagen und rauchte. Als er sie sah, nickte er höflich und nahm den Hut ab.
+
+«Dona Maria. Fräulein Serafina.»
+
+Ihre Mutter blieb stehen. Ihre Hand schloss sich um Serafinas Arm.
+
+«Ich hoffe, man behandelt Sie zuvorkommend», sagte der Mann. «Wir sind keine Unmenschen, wissen Sie. Wir tun nur unsere Arbeit. So wie Ihr Mann seine Arbeit getan hat.» Er zog an seiner Zigarette. «Er ist ein bemerkenswerter Handwerker. Wirklich. Ich habe mir seine Werkstatt sehr genau angesehen. Diese Ordnung. Diese Geduld.» Er lächelte. «Es wäre ein Jammer, wenn so viel Talent verloren ginge.»
+
+«Was wollen Sie?», fragte ihre Mutter. Ihre Stimme war ruhig. Nur Serafina hörte, wie viel Kraft diese Ruhe kostete.
+
+«Nichts, Dona Maria. Gar nichts.» Er warf die Zigarette auf den Gehsteig und trat sie mit der Schuhspitze aus. «Nur eine kleine Frage, rein aus Neugier. In der Werkstatt Ihres Mannes fehlte etwas. Ein Kasten. Aus Holz, etwa so groß.» Er deutete die Größe mit den Händen an, ungefähr wie ein Brotlaib. «Sie haben ihn nicht zufällig gesehen?»
+
+«Nein», sagte ihre Mutter.
+
+Der Mann sah Serafina an. «Und Sie, Fräulein?»
+
+Serafina spürte die Taschenuhr ihres Großvaters in ihrer Schürzentasche. Sie spürte das kleine gefaltete Papier darin, so deutlich, als würde es glühen.
+
+«Nein, Senhor», sagte sie.
+
+Der Mann mit der goldenen Brille betrachtete sie eine ganze Weile. Dann setzte er den Hut wieder auf.
+
+«Natürlich nicht», sagte er freundlich. «Natürlich nicht. Aber falls er Ihnen doch einmal begegnen sollte... Sie wissen ja, wo Sie mich finden.»
+
+Er stieg in den Wagen und fuhr davon.
+
+Auf dem ganzen Heimweg sagte ihre Mutter kein Wort. Doch als sie die Tür des Ladens hinter sich geschlossen hatten, als die zweiundvierzig Uhren sie mit ihrem vertrauten Ticken empfingen, drehte sie sich zu Serafina um, und in ihren Augen lag eine Frage, die sie nicht aussprach.
+
+Serafina antwortete nicht. Sie konnte nicht. Denn sie wusste die Antwort selbst nicht.
+
+Wo war der Kasten?
+
+---
+
+Die Antwort kam im Dezember, und sie kam von einer Uhr.
+
+Es war eine kalte Nacht, kurz vor Weihnachten. Die Stadt war geschmückt, so gut es ging in einem Jahr, in dem es wenig zu feiern gab. In den Fenstern der Baixa standen Krippen mit kleinen Tonfiguren, und auf der Praça do Comércio verkauften Händler geröstete Kastanien aus rußigen Blechöfen, deren Rauch süß und bitter in den Gassen hing.
+
+Serafina konnte nicht schlafen. Sie hatte seit Wochen nicht richtig geschlafen. Jede Nacht um Mitternacht wachte sie auf, wenn die Standuhr aus Porto schlug, und lag dann wach und lauschte dem Rauschen in ihrem Kopf, das kein Radio war, nur die Erinnerung an eines.
+
+In dieser Nacht stand sie auf und ging hinunter in den Laden.
+
+Es war dunkel. Nur das Licht der Straßenlaterne fiel durch das Schaufenster und malte lange, silberne Streifen auf den Boden. Die Uhren tickten. Zweiundvierzig Stimmen, und Serafina kannte jede. Sie ging zwischen ihnen hindurch, berührte hier ein Gehäuse, dort ein Glas, wie man in der Dunkelheit die Hände von Freunden sucht.
+
+Vor der Standuhr aus Porto blieb sie stehen.
+
+Sie hatte nie richtig hingesehen. Die Uhr war immer da gewesen, so lange sie denken konnte, ein großer, dunkler Kasten aus Kastanienholz, fast so hoch wie die Decke, mit einem Zifferblatt aus bemaltem Messing und einem Pendel, das hinter einer Glasscheibe hin und her schwang. Ihr Vater hatte gesagt, sie habe einem Weinhändler aus Porto gehört, der sie ihm statt einer Bezahlung überlassen hatte. Er hatte sie nie verkauft. Er hatte nie einen Preis an sie gehängt.
+
+Serafina legte die Hand an das Holz. Es war warm, wärmer als die Luft im Laden. Und unter ihrer Handfläche spürte sie den Schlag des Pendels, tief und langsam.
+
+Zu langsam.
+
+Das hatte sie immer gedacht. Schon als Kind. Die Standuhr aus Porto schlug langsamer als alle anderen Uhren im Laden, und doch ging sie nie nach. Ihr Vater hatte darüber gelacht, wenn sie ihn danach gefragt hatte. *Sie ist eben gelassen, Sera. Sie weiß, dass die Zeit ohnehin vergeht.*
+
+Aber jetzt, mit der Hand am Holz, mit dem Ohr nah am Gehäuse, hörte Serafina etwas, das sie nie zuvor gehört hatte. Unter dem Schlag des Pendels lag ein zweiter Klang. Hohl. Ein Echo, das nicht ins Innere einer Uhr gehörte. Als wäre unter dem Uhrwerk mehr Raum, als ein Uhrwerk brauchte.
+
+Sie kniete sich hin. Der Sockel der Uhr war ein schwerer, viereckiger Kasten, mit geschnitzten Ornamenten verziert, Weinranken und Trauben. Sie tastete das Holz ab, Zentimeter für Zentimeter, die Ranken, die Blätter, die Trauben. Und an der Rückseite, dort, wo die Uhr gegen die Wand stand und niemand je hinsah, fand ihr Finger eine Traube, die sich bewegte.
+
+Sie drückte.
+
+Ein leises Klicken. Und eine Platte im Sockel schwang nach außen, nicht größer als ein Buch.
+
+---
+
+Darin lag der Holzkasten.
+
+Sorgfältig in Wachstuch gewickelt, mit einem Bindfaden verschnürt, so wie die Päckchen, die ihr Vater in der Alfama übergeben hatte. Daneben eine zusammengerollte Antenne aus Kupferdraht, dünn wie ein Haar. Und daneben ein Heft.
+
+Kein Heft voller Zahlen. Dieses hier war anders. Ein schmales, in Leinen gebundenes Notizbuch, dessen Ecken abgegriffen waren. Serafina nahm es heraus und schlug es auf, im silbernen Licht der Straßenlaterne.
+
+Auf der ersten Seite stand, in der kleinen, präzisen Schrift ihres Vaters: *Für Sera. Falls ich nicht da bin.*
+
+Ihre Hände zitterten so sehr, dass sie das Heft auf den Boden legen musste, um weiterblättern zu können.
+
+Es waren Zeichnungen. Schaltpläne, sorgfältig mit Lineal und Tusche gezogen, mit kleinen Beschriftungen in Portugiesisch und manchmal in Französisch. *Röhre. Spule. Kondensator. Antenne.* Pfeile, die zeigten, wohin der Strom floss. Daneben, in den Rändern, kurze Erklärungen, so geschrieben, wie er mit ihr gesprochen hatte, wenn sie als Kind auf der Schwelle gesessen hatte: *Die Welle ist wie das Pendel, Sera. Sie schwingt hin und her. Je schneller sie schwingt, desto höher der Ton. Die Zahl auf der Skala sagt dir, wie schnell.*
+
+Und dann, auf den letzten Seiten, eine Liste. Keine Namen. Nur Zahlen und Uhrzeiten, und daneben kleine Zeichen, die Serafina nicht verstand. Ein Kreis. Ein Dreieck. Ein Stern.
+
+Ganz unten, unterstrichen: *7,23 – Mitternacht – J. Er ist der Beste von uns. Vertrau ihm.*
+
+Und darunter, mit einer anderen Feder, offenbar später hinzugefügt, ein einzelner Satz:
+
+*Eine gute Uhr braucht den Uhrmacher nur am Anfang. Danach geht sie von selbst.*
+
+---
+
+Serafina wusste nicht, wie lange sie auf dem kalten Boden des Ladens kniete. Irgendwann hörte sie Schritte auf der Treppe. Die dritte Stufe. Die siebte. Die zehnte, die seufzte.
+
+Ihre Mutter blieb in der Tür zum Laden stehen. Sie trug ein Wolltuch über dem Nachthemd, und ihr Haar hing offen über die Schultern, grauer, als Serafina es in Erinnerung hatte. Sie sah den offenen Sockel. Sie sah den Kasten in Wachstuch. Sie sah das Heft in Serafinas Händen.
+
+Lange sagte sie nichts.
+
+Dann kam sie langsam näher und kniete sich neben ihre Tochter auf den Boden. Sie nahm das Heft, blätterte darin, Seite um Seite, und als sie zu der ersten Seite zurückkam, zu den Worten *Für Sera. Falls ich nicht da bin*, legte sie die Hand darauf, als könnte sie die Schrift wärmen.
+
+«Dieser Mann», flüsterte sie. «Dieser sture, unmögliche, wunderbare Mann.»
+
+«Mãe...»
+
+«Ich weiß.» Ihre Mutter klappte das Heft zu und legte es Serafina in den Schoß. «Ich weiß, was du tun willst. Ich habe es in deinem Gesicht gesehen, seit sie ihn mitgenommen haben.»
+
+«Ich will nur zuhören», sagte Serafina. «Nur einmal. Nur wissen, ob er noch da ist. Dieser Joaquim.»
+
+Ihre Mutter sah sie an, und in ihrem Blick lag alles, was sie in den letzten Wochen nicht gesagt hatte. Die Angst. Die Wut. Die Liebe. Und darunter etwas, das Serafina nicht erwartet hatte: Stolz.
+
+«Einmal», sagte Maria Varela. «Nur zuhören. Nicht senden. Versprich es mir.»
+
+«Ich verspreche es.»
+
+Es war das erste Versprechen, das Serafina ihrer Mutter gab und von dem sie in diesem Moment schon wusste, dass sie es brechen würde.
+
+---
+
+Sie trugen den Kasten gemeinsam in die Werkstatt. Ihre Mutter zog die Vorhänge vor das Hoffenster, und Serafina befestigte die Antenne, wie es auf der Zeichnung im Heft stand, nicht an der Wäscheleine von Dona Lurdes, sondern am alten Regenrohr, das an der Hauswand entlang nach oben lief, bis zum Dach. Ihre Finger waren steif vor Kälte. Zweimal fiel ihr der Draht herunter.
+
+Dann saßen sie nebeneinander vor dem Kasten, im Licht einer einzigen Kerze.
+
+Serafina schlug das Heft auf der Seite mit der Skizze auf. *Der linke Knopf ist der Strom. Der rechte ist die Frequenz. Langsam drehen. Wellen sind scheu.*
+
+Sie drehte den linken Knopf. Ein leises Summen. Hinter dem Gitter an der Vorderseite begannen die Röhren zu glimmen, orangefarben, warm, wie die Glut in einem Ofen.
+
+Dann drehte sie den rechten Knopf. Langsam. Ganz langsam. Die kleine Nadel auf der runden Skala wanderte über die Zahlen. 6,8. 7,0. 7,1.
+
+Rauschen. Das große, graue Meer.
+
+7,2.
+
+Ein Pfeifen, hoch und klagend. Ihre Mutter zuckte zusammen.
+
+7,23.
+
+Unten im Laden begann die Standuhr aus Porto zu schlagen. Tief und langsam. Einmal. Zweimal. Serafina zählte mit, wie sie es als Kind getan hatte. Zehn. Elf.
+
+Zwölf.
+
+Und dann, als der letzte Schlag verklungen war, im Rauschen, aus dem Nichts, so leise, dass sie zuerst glaubte, sie bilde es sich ein: eine Stimme. Eine Männerstimme, jung, ruhig, mit einem leichten Zögern vor jedem Satz, als wöge sie jedes Wort, bevor sie es aussprach.
+
+«Hier spricht niemand. Wer zuhört, ist nicht allein. Die Uhr ist stehen geblieben, aber die Zeit geht weiter. Donnerstag. Am Fluss. Wo die zwei Säulen stehen. Wenn die Fischer heimkehren.»
+
+Dann nur noch Rauschen.
+
+Serafina saß regungslos. Neben ihr hatte ihre Mutter die Hand vor den Mund gepresst.
+
+*Die Uhr ist stehen geblieben.* Er wusste es. Wer auch immer da sprach, er wusste, was in der Rua da Prata geschehen war. Und er sprach zu ihr. Oder zu jemandem wie ihr. Zu jedem, der zuhörte.
+
+Sie drehte das Radio ab. Die Röhren verglommen langsam, wie Augen, die sich schließen. In der Stille hörte sie die zweiundvierzig Uhren im Laden, und zum ersten Mal seit Wochen klang ihr Ticken nicht hohl und verloren.
+
+Es klang wie ein Herzschlag. Viele Herzschläge. Und einer davon war ihr eigener.
+
+«Donnerstag», sagte ihre Mutter nach langer Zeit. Es war keine Frage.
+
+«Donnerstag», sagte Serafina.
+
+Draußen, über den Dächern von Lissabon, begann es zu schneien. Es schneite fast nie in Lissabon. Doch in dieser Nacht fielen ein paar Flocken, vereinzelt, zögernd, als wären sie sich nicht sicher, ob sie hier willkommen waren. Sie schmolzen, bevor sie das Pflaster berührten.
+
+Serafina sah ihnen lange nach. Dann nahm sie die Taschenuhr ihres Großvaters aus der Schürze und zog sie auf. Siebzehn Umdrehungen.
+
+Die Zeit ging weiter.
+
+# Kapitel 3: Die Sprache der Wellen
 
 Die Nacht in Lissabon gehörte jenen, die nichts zu verlieren hatten – oder alles. Serafina schlenderte durch Gassen, die ihr vertraut waren wie die Linien auf ihrer eigenen Hand. Jeder Stein, jede Wendung kannte sie, doch sie sah sie nun mit anderen Augen: als könne jede Ecke ein Tor sein, jeder Schatten ein Gastgeber für Geschichten, die erzählt werden wollten.
 
@@ -661,7 +963,7 @@ Sie wusste nicht, wohin ihre Schritte sie führen würden. Aber sie wusste auch:
 
 ---
 
-# Kapitel 3: Das Radio des Schweigens
+# Kapitel 5: Das Radio des Schweigens
 
 Die vorherigen Tage waren in einer Art Wartezeit verstrichen, zwischen dem Vergehen und dem Beginn. Serafina hatte bemerkt, wie sich etwas in der Luft um sie herum veränderte – wie sich die Stille in eine Erwartung verwandelte, als wartete die ganze Welt auf ein Signal, das noch nie gesendet worden war.
 
@@ -735,7 +1037,7 @@ Joaquim musterte sie an, und in seinen Augen lag etwas, das Serafina noch nie ge
 
 Sie schalteten den Sender auf volle Leistung, und die Nacht erfüllte sich mit ihrer Stimme, mit Joaquims Gegenpunkt, mit Geschichten, die sich durch die Dunkelheit mogelten und Herzen erreichten, die sie nie für möglich gehalten hätten. Und als die ersten Sterne am Himmel erschienen, wussten Serafina und Joaquim: Dies war erst der Beginn. Dass es weitere Nächte geben würde, weitere Begegnungen, weitere Wege, auf denen Geschichten sich durch die Nacht mogelten – und wer wusste, welche Schicksale sie lenken würden, bevor die Sonne erneut über Lissabon aufging.
 
-# Kapitel 4: Der erste Test
+# Kapitel 6: Der erste Test
 
 Die Tage in der alten Mühle vergingen wie in einem Traum. Serafina und Joaquim verbrachten ihre Stunden damit, den Sender einzurichten, die Frequenzen zu justieren, die alten Drähte zu säubern. Jede Bewegung, jede Einstellung fühlte sich wichtig an, als wären sie das Herzstück einer Welt, die sich erst formen sollte.
 
@@ -803,7 +1105,7 @@ Sie blieben beide schweigend am Fenster stehen, während der Sender hinter ihnen
 
 ---
 
-# Kapitel 5: Das Echo im Dunkel
+# Kapitel 8: Das Echo im Dunkel
 
 Die Wochen nach ihrem ersten Broadcast aus der Mühle vergingen wie in einem Zustand zwischen Traum und Wachsein. Serafina und Joaquim trafen sich jeden Abend, und gemeinsam arbeiteten sie daran, ihr Signal zu verfeinern. Sie justierten Frequenzen und erlernten die feine Kunst der Funkübertragung in einer Zeit, in der jede Sendung ein Akt der Auflehnung sein konnte.
 
@@ -857,7 +1159,7 @@ Sie stellten den Sender auf eine neue Frequenz ein, eine, die alle ihre Partner 
 
 ---
 
-# Kapitel 6: Gewebe der Stimmen
+# Kapitel 12: Gewebe der Stimmen
 
 Die Expansion des Netzwerks geschah wie ein natürliches Wachstum – langsam, unaufhaltsam, organisch. Jede neue Stimme, die sich anschloss, färbte das Ganze ein wenig um, erweiterte die Palette der Geschichten, bereicherte das Gewebe, das Serafina und Joaquim begonnen hatten zu weben.
 
@@ -889,7 +1191,7 @@ Sie sprach von den Stimmen, die plötzlich verstummten – von Menschen, die sie
 
 Sie saßen lange schweigend da, lauschten dem Radio, das nun ein permanentes Rauschen produzierte, aber in diesem Rauschen waren Töne, Melodien, Geschichten. Es war der Puls des Netzwerks, der Herzschlag einer neuen Welt.
 
-# Kapitel 7: Gewebe wächst
+# Kapitel 13: Gewebe wächst
 
 Die Grenzen des Netzwerks verschwammen. Serafina und Joaquim erkannten, dass sie nicht mehr nur ein regionales Phänomen waren, sondern sich über ganze Kontinente ausdehnten. Die Geschichten fanden ihren Weg über Berge, durch Wälder, über Ozeane, von Menschen zu Menschen, die nie voneinander gehört hätten.
 
@@ -915,7 +1217,7 @@ Aus Osteuropa kamen Geschichten voller Melancholie, voller Nostalgie, voller ein
 
 Und während sie sprachen, während sie zuhörten, während sie schrieben, wussten sie: Das Netzwerk war nicht mehr nur ihr Projekt. Es war ein Phänomen, das sie selbst kaum noch kontrollieren konnten. Es wuchs von selbst, lebte von selbst, atmete von selbst. Sie waren nur noch die Gärtner, die die Pflanzen pflegten, nicht mehr die Erbauer, die die Mauern errichtet hatten.
 
-# Kapitel 8: Stimmen der Welt
+# Kapitel 15: Stimmen der Welt
 
 Der Höhepunkt kam, als das Netzwerk begann, sich über die ursprünglichen Grenzen Europas auszudehnen. Geschichten kamen aus fernen Ländern, aus Kontinenten, die Serafina und Joaquim nur aus Büchern kannten.
 
@@ -949,7 +1251,7 @@ Joaquim musterte sie, dann das Radio, das nun ein ständiges Summen produzierte,
 
 ---
 
-# Kapitel 9: Horizonte neuer Möglichkeiten
+# Kapitel 18: Horizonte neuer Möglichkeiten
 
 Der Herbst kam spät nach Athen in jenem Jahr 1942, und als er kam, brachte er keinen Regen, sondern Stille. Die Stadt lag unter einer Decke aus Staub und Hunger. Auf den Straßen patrouillierten fremde Uniformen, an den Mauern klebten Verordnungen in einer Sprache, die nicht die der Stadt war, und in den Schlangen vor den Bäckereien sprach niemand mehr laut.
 
@@ -1038,7 +1340,7 @@ Joaquim las ihn zweimal. Dann deckte er sie mit seinem Mantel zu, setzte sich an
 
 ---
 
-# Kapitel 10: Das Herz des Netzes
+# Kapitel 20: Das Herz des Netzes
 
 Die folgenden Jahre veränderten Serafina und Joaquim mehr, als sie erwartet hatten. Sie wurden zu Zuschauern geworden, zu Archivaren, zu Ahnen. Das Netzwerk, das sie aufgebaut hatten, hatte jetzt sein Eigenleben entwickelt. Es war kein Werkzeug mehr, sondern ein Wesen.
 

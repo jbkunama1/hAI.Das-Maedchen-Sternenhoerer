@@ -8,7 +8,7 @@
 ![Genre](https://img.shields.io/badge/Genre-Historischer%20Roman-8a2be2?style=for-the-badge)
 ![Zeit](https://img.shields.io/badge/Zeit-1934–1945-8b4513?style=for-the-badge)
 ![Sprache](https://img.shields.io/badge/Sprache-Deutsch-black?style=for-the-badge)
-![Kapitel](https://img.shields.io/badge/Kapitel-10-blue?style=for-the-badge)
+![Kapitel](https://img.shields.io/badge/Kapitel-20-blue?style=for-the-badge)
 ![Lizenz](https://img.shields.io/badge/Lizenz-MIT-green?style=for-the-badge)
 
 📻 ✨ 🌊 ⭐ 📖 ⭐ 🌊 ✨ 📻
@@ -45,18 +45,30 @@ Lissabon, 1934: Die 16-jährige **Serafina**, Tochter eines Uhrmachers, trägt e
 
 ## 📑 Kapitel
 
-| Nr. | Titel |
-|---|---|
-| 1 | Der Bernstein-Herbst |
-| 2 | Die Sprache der Wellen |
-| 3 | Das Radio des Schweigens |
-| 4 | Der erste Test |
-| 5 | Das Echo im Dunkel |
-| 6 | Gewebe der Stimmen |
-| 7 | Gewebe wächst |
-| 8 | Stimmen der Welt |
-| 9 | Horizonte neuer Möglichkeiten |
-| 10 | Das Herz des Netzes |
+Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-400-seiten.md).
+
+| Nr. | Titel | Status |
+|---|---|---|
+| 1 | Der Bernstein-Herbst | ✅ ausgebaut |
+| 2 | Die stillen Uhren | ✅ ausgebaut |
+| 3 | Die Sprache der Wellen | 📝 Rohfassung |
+| 4 | Der Mann ohne Frequenz | ⏳ geplant |
+| 5 | Das Radio des Schweigens | 📝 Rohfassung |
+| 6 | Der erste Test | 📝 Rohfassung |
+| 7 | Der Dachboden in Berlin | ⏳ geplant |
+| 8 | Das Echo im Dunkel | 📝 Rohfassung |
+| 9 | Salz und Verse | ⏳ geplant |
+| 10 | Die Grenze bei Badajoz | ⏳ geplant |
+| 11 | Die Stimmen der Pyrenäen | ⏳ geplant |
+| 12 | Gewebe der Stimmen | 📝 Rohfassung |
+| 13 | Gewebe wächst | 📝 Rohfassung |
+| 14 | Das verbotene Hören | ⏳ geplant |
+| 15 | Stimmen der Welt | 📝 Rohfassung |
+| 16 | Die Stadt unter dem Hakenkreuz | ⏳ geplant |
+| 17 | Am Ufer des Nils | ⏳ geplant |
+| 18 | Horizonte neuer Möglichkeiten | 📝 Rohfassung |
+| 19 | Die letzte Frequenz | ⏳ geplant |
+| 20 | Das Herz des Netzes | 📝 Rohfassung |
 
 ## 📚 Serie
 
