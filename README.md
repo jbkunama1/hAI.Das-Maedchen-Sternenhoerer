@@ -65,7 +65,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 14 | Das verbotene Hören | ✅ ausgebaut |
 | 15 | Stimmen der Welt | ✅ ausgebaut |
 | 16 | Die Stadt unter dem Hakenkreuz | ✅ ausgebaut |
-| 17 | Am Ufer des Nils | ✅ ausgebaut |
+| 17 | Das Licht über Alexandria | ✅ ausgebaut |
 | 18 | Horizonte neuer Möglichkeiten | ✅ ausgebaut |
 | 19 | Die letzte Frequenz | ✅ ausgebaut |
 | 20 | Das Herz des Netzes | ✅ ausgebaut |
