@@ -6687,6 +6687,54 @@ Auf dem Tisch in der Küche lag Joaquims Frachtbuch mit den hundertsechsundvierz
 
 ---
 
+Am dritten Tag nach dem Ende der Kämpfe, an einem grauen Januarmorgen, klopfte es an der Tür der Dachwohnung. Nicht dreimal kurz, dreimal lang, dreimal kurz. Einfach so, wie jemand klopft, der keine Zeichen kennt.
+
+Serafina öffnete. Vor ihr stand ein Mann in britischer Uniform mit griechischen Abzeichen, mager, unrasiert, den Arm in einer schmutzigen Schlinge. Er hatte einen Schnurrbart, der ihn älter machen sollte. Sie kannte ihn nicht. Aber sie hörte ihn, und sie hörte einen Brunnen und eine Platane und eine Frau, die jeden Morgen Wasser holte.
+
+«Michalis», sagte sie.
+
+Er starrte sie an. «Woher …»
+
+«Joaquim», rief Serafina in die Wohnung, ohne den Blick von ihm zu nehmen. «Die Platane ist da.»
+
+Joaquim kam aus der Küche, mit dem Lötkolben in der Hand, und blieb stehen. Die beiden Männer sahen sich an, lange, über die Schwelle hinweg, und Serafina hörte in beiden dasselbe: den Bauch der *Evangelistria*, den Fischgestank, das lautlose Lachen zwischen den Netzen. *Mir sind die Teile ausgegangen.*
+
+Michalis war im November mit der Brigade aus Italien gekommen, über Tarent, über das Meer, nach Piräus. Er hatte in Rimini gekämpft. Er hatte geglaubt, er komme nach Hause. Und dann war er im Dezember durch Athen gegangen, mit dem Gewehr, gegen Männer, die genauso redeten wie er, und von denen einer ihm am Weihnachtsabend in Koukaki in den Arm geschossen hatte.
+
+«Ich wollte nicht kommen», sagte er, als er am Küchentisch saß, mit Kyria Despinas Salbeitee in der gesunden Hand. «Nicht so. Nicht mit diesem Arm. Nicht nach dem, was wir im Dezember getan haben.»
+
+«Was habt ihr getan?», fragte Nikos leise.
+
+Michalis sah auf den Tee. «Was alle getan haben.»
+
+Joaquim stand auf, ging zum Sender, nahm die verbeulte Tabaksdose, die seit dem Herbst 1943 jede Nacht neben Enzos Brille gelegen hatte, und stellte sie vor Michalis auf den Tisch.
+
+Michalis berührte sie nicht. Er sah sie nur an.
+
+«Ich habe sie jeden Freitag gesendet», sagte Joaquim. «Ladung Nummer neun. Zwei Jahre lang. Und Serafina auch. Und die Knoten in Kalamata und bei Tripoli haben sie weitergegeben. Deine Mutter weiß, dass sie kommt.»
+
+«Woher wisst ihr das?»
+
+Serafina holte das Wachstuchheft und schlug die Seite auf. *Die Platane hat gehört. Die Erde wird erwartet.* Und darunter, vom November 1943: *Die Mutter geht jeden Morgen zum Brunnen. Sie wartet.*
+
+Michalis las es. Er las es dreimal. Dann legte er die gesunde Hand auf die Dose, und Serafina hörte, wie etwas in ihm, das im Dezember zerbrochen war, nicht heil wurde, aber sich zusammenfügte, wie die Teile eines Uhrwerks, die man auf ein Tuch legt, bevor man sie wieder einsetzt.
+
+«Ich habe im Dezember gedacht», sagte er, «dass ich nicht mehr weiß, wofür ich gekämpft habe. Dass alles umsonst war. Dass wir nur noch Griechen sind, die auf Griechen schießen.»
+
+«Und jetzt?», fragte Joaquim.
+
+Michalis nahm die Dose und steckte sie in die Brusttasche seiner Uniform, links, über dem Herzen.
+
+«Jetzt weiß ich wieder, wohin ich gehe», sagte er.
+
+Er fuhr im Februar zum Peloponnes, mit einem Lastwagen, der Mehl nach Tripoli brachte. Zwei Wochen später kam über den Knoten bei Kalamata eine letzte Meldung, in derselben zittrigen, ungeübten Faust wie zwei Jahre zuvor:
+
+*LADUNG NR. 9 ZUGESTELLT. DIE PLATANE DANKT.*
+
+Joaquim schrieb sie in das Frachtbuch, in die Spalte mit den zugestellten Ladungen. Es war die hundertsiebenundvierzigste.
+
+---
+
 Im Februar sprach Joaquim zum ersten Mal aus, was Serafina seit Wochen hörte.
 
 Sie saßen auf der Dachterrasse, in Mäntel gewickelt, Serafina mit dem grünen Schal, und sahen auf den Fels. Die blau-weiße Fahne hing schlaff in der Windstille. Unten in der Kydathineon-Straße spielten Kinder mit einem Ball aus Lumpen.
@@ -6787,6 +6835,46 @@ Sie sagten lange nichts. Am Quai du Port gingen Menschen vorbei, Fischer, Soldat
 
 ---
 
+In den Nächten im April saßen sie auf Luciens Dachboden über dem Café am Cours Julien und hörten Berlin sterben.
+
+Es kam nicht als Nachricht. Die Nachrichten kamen über die BBC, über Radio Paris, über die Zeitungen, die die Leute in den Cafés am Cours Julien laut vorlasen: Die Rote Armee an der Oder. Die Rote Armee in den Vororten. Die Rote Armee am Alexanderplatz. Es kam als Schweigen. Serafina wartete jede Nacht um Mitternacht auf Bernstein, auf Annas kleine, saubere Faust, und jede Nacht kam weniger.
+
+Am 16. April kam eine ganze Meldung. *KELLER. GROSSMUTTER. KRAUSE. WASSER FÜR DREI TAGE. DAS ARCHIV IST AN SIEBEN ORTEN.*
+
+Am 21. April kam ein halber Satz. *ARTILLERIE SEIT HEUTE MORGEN. PANKOW*
+
+Am 23. April kam nichts.
+
+Am 24. April kam nichts.
+
+Paul Brenner saß jede Nacht neben ihr, auf dem Boden, mit dem Rücken an der Wand, und sagte nichts. In diesen Nächten sah er aus wie der Junge, der er gewesen war, als Anna ihn als Nummer 713 in ihren Bestand aufgenommen hatte, damit wenigstens irgendwo stand, dass es ihn gegeben hatte. Er hatte Les Milles überlebt, die Flucht über die Pyrenäen, die Razzien, den Winter in Haddads Lager. Jetzt saß er auf dem Dachboden und wartete auf seine Schwester, und Serafina hörte ihn, und sie hörte, dass er nicht betete, sondern zählte. Wie Lucien. Die Stunden seit der letzten Meldung.
+
+«Sie hat die Zahl Sieben gewählt», sagte er in der fünften Nacht, ohne dass ihn jemand gefragt hatte. «Sieben Orte. Wissen Sie, warum?»
+
+Serafina schüttelte den Kopf.
+
+«Als wir Kinder waren, in der Wohnung in Prenzlauer Berg, hatten wir einen Kanarienvogel. Er hieß Sieben, weil er der siebte Vogel war, den unser Vater gekauft hatte. Die anderen sechs waren gestorben. Sieben hat elf Jahre gelebt.» Er lachte leise. «Anna glaubt an so etwas. Sie würde es nie zugeben. Sie ist Archivarin. Aber sie glaubt daran.»
+
+«Ich auch», sagte Serafina.
+
+«Ich weiß», sagte Paul. «Deshalb sitze ich hier und nicht im Bett.»
+
+Am 28. April kam ein einzelnes Zeichen. Ein langer Strich. Das Zeichen für *empfangen*, oder für *T*, oder für gar nichts, für eine Hand, die auf die Taste fällt, weil sie zu müde ist.
+
+Serafina schrieb es auf. Sie zeigte es Paul. Er sah es lange an.
+
+«Das ist ihre Hand», sagte er. «Sie lebt.»
+
+«Woher weißt du das?»
+
+«Weil sie die Taste losgelassen hat», sagte Paul. «Ein Toter lässt nicht los.»
+
+Lucien, der hinter ihnen am Fenster stand, drehte sich um und sah ihn an, und Serafina hörte, dass er an seinen Großvater dachte, an die elf Tage, an die Boote, die zurückkamen, eines nach dem anderen.
+
+Dann warteten sie weiter.
+
+---
+
 Haddads Lager in der Rue d'Aubagne roch nach Lötzinn und Staub und Pfefferminztee, wie immer.
 
 Haddad selbst war grauer geworden, aber er stand vom Hocker auf, als sie hereinkamen, und umarmte Serafina, und dann zeigte er auf die Regale.
@@ -6814,6 +6902,36 @@ Serafina gab die Antwort. Sie gab sie langsam, damit jedes Zeichen ankam.
 *HIER MARSEILLE. PAUL LIEST MIT. NUMMER 713 LEBT. ARCHIVIERT.*
 
 Eine lange Pause. Dann, von Anna, zwei Zeichen, die nicht im Code standen und die Anna nie gesendet hätte, wenn der Krieg nicht vorbei gewesen wäre. Ein Lachen. Ein Morse-Lachen, HI HI, wie Funker es machen, wenn sie nicht wissen, wie man über Funk weint.
+
+---
+
+Die *Madalena* war ein alter Frachter aus Funchal, der Korinthen und Kork von Marseille nach Lissabon brachte und Sardinen und Wein zurück, und Zé war ihr Bootsmann. Er stand am Fallreep, als Serafina an Bord kam, mit ihrem kleinen Koffer, dem grünen Schal und Nikos' Odyssee unter dem Arm, und er nahm ihr den Koffer ab, ohne ein Wort, und dann nahm er sie in die Arme, und er roch nach Teer und Tabak und Madeira, wie damals in Marseille, als er ihre ersten Briefe nach Lissabon mitgenommen hatte.
+
+«Menina», sagte er. «Du bist erwachsen geworden.»
+
+«Du bist alt geworden», sagte Serafina.
+
+Zé lachte, das tiefe Madeira-Lachen, das sie seit neun Jahren nicht gehört hatte, nur in den Briefen gelesen, die er über das Meer getragen hatte.
+
+Lucien stand am Kai, mit dem grünen Schal, den sie ihm wiedergegeben hatte und den er ihr jetzt noch einmal zurückgab. «Damit du weißt, wie ich rieche», sagte er, wie sie es im November 1940 gesagt hatte, und sie lachte und weinte gleichzeitig.
+
+«Ich komme zurück», sagte sie. «Nach einer Nacht.»
+
+«Ich weiß», sagte Lucien. «Ich zähle.»
+
+Sie fuhren fünf Tage. Durch die Straße von Gibraltar, an der spanischen Küste entlang, an Cádiz vorbei, wo Serafina an der Reling stand und an Núria dachte und an die Casa de Campo und an den Jungen aus Galicien mit dem Kanarienvogel Pepín, der jetzt in Buenos Aires saß. Am Abend des 7. Mai kam über das Bordradio die Nachricht, dass Deutschland in Reims kapituliert habe. Die Matrosen tranken. Zé trank nicht. Er stand neben Serafina am Bug und sah nach Osten, wo es schon dunkel war.
+
+«Weißt du, was ich in den Nächten gemacht habe, all die Jahre?», fragte er. «Auf den Schiffen, zwischen Lissabon und Marseille, mit den Briefen und den Flüchtlingen unten im Laderaum?»
+
+«Was?»
+
+«Ich habe Radio gehört. Euch. Niemand.» Er zog an seiner Zigarette. «Ich habe nie gesendet. Ich kann nicht morsen, ich bin zu dumm dafür. Aber ich habe zugehört. Und wenn die Flüchtlinge Angst hatten, unten im Bauch des Schiffes, dann habe ich ihnen den Kopfhörer gegeben, und sie haben euch gehört. Hier spricht niemand. Wer zuhört, ist nicht allein.» Er warf die Zigarette ins Meer. «Ich glaube, das hat mehr Leuten das Leben gerettet als meine Papiere.»
+
+Serafina nahm seine Hand. Sie war rau und warm, eine Seemannshand.
+
+«Wie viele?», fragte sie.
+
+Zé zuckte die Schultern. «Ich habe nicht gezählt. Ich bin kein Fischer aus Marseille.» Er grinste. «Aber es waren genug.»
 
 ---
 
