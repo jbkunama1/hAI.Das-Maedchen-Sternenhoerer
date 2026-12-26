@@ -3427,6 +3427,402 @@ Und hinter ihr, über dem Caia, über den Olivenhainen, über der Ebene des Alen
 
 ---
 
+# Kapitel 11: Die Stimmen der Pyrenäen
+
+## I. Serafina
+
+Sie gingen nachts, elf Nächte lang.
+
+Tagsüber lagen sie in Verstecken, die die Brüder Abílio und Tomé kannten wie andere Leute die Zimmer ihres eigenen Hauses. In einer Höhle über einem ausgetrockneten Bachbett. Im Keller einer verlassenen Ölmühle. Unter einem Felsvorsprung in den Hügeln der Sierra de San Pedro, wo es nach Thymian und Ziegen roch und die Hitze zwischen den Steinen stand wie in einem Backofen. Sie schliefen nicht. Sie dösten, in Schweiß gebadet, und schreckten bei jedem Geräusch hoch. Ein Vogel. Ein fallender Stein. Das ferne Brummen eines Motors auf einer Straße, die sie nicht sehen konnten.
+
+Nachts gingen sie. Über Feldwege und Ziegenpfade, durch Korkeichenwälder und Stoppelfelder, auf denen das Getreide nicht geerntet worden war, weil die Männer, die es hätten ernten sollen, nicht mehr da waren. Abílio ging voran, Tomé am Ende, und dazwischen Joaquim mit dem Lederkoffer und Serafina mit dem grünen Schal, den sie sich um den Kopf gewickelt hatte, damit niemand ihr Gesicht sah.
+
+Sie kamen durch Dörfer. Nicht hinein. Vorbei. Am Rand, im Schatten der Mauern, mit angehaltenem Atem. Und Serafina hörte sie.
+
+Sie hörte ein Dorf, in dem niemand mehr sprach. Kein Hund bellte, kein Kind weinte, kein Fenster war erleuchtet. Nur die Kirchenglocke schlug, jede Stunde, als läutete sie für niemanden. Sie hörte ein anderes Dorf, in dem die Leute auf der Plaza tanzten, zu einer Kapelle, die einen Marsch spielte, und Fahnen schwenkten, rot und gelb, und darunter, unter der Musik, unter dem Jubel, hörte sie die Angst. Die Angst von Menschen, die tanzten, weil man gesehen hatte, wer nicht tanzte. Sie hörte ein Dorf, das brannte.
+
+In der vierten Nacht kamen sie an einer Mauer vorbei, am Rand eines Friedhofs. Die Mauer war frisch gekalkt, weiß, und an einer Stelle, ungefähr in Brusthöhe, war der Kalk abgesplittert, in einer langen, unregelmäßigen Reihe von Löchern.
+
+Abílio ging schneller. Serafina blieb stehen.
+
+«Komm», flüsterte Joaquim.
+
+Sie kam nicht. Sie stand vor der Mauer und hörte zu. Und sie hörte nichts. Das war das Schlimmste. Zum ersten Mal in ihrem Leben stand sie an einem Ort und hörte keine einzige Geschichte. Als hätte jemand die Frequenz gelöscht.
+
+Joaquim nahm ihren Arm und zog sie weiter.
+
+Sie sprach in dieser Nacht nicht mehr. Und in der nächsten auch nicht.
+
+---
+
+In der sechsten Nacht schaltete Joaquim den Sender ein.
+
+Sie lagen in einer Hirtenhütte aus aufgeschichteten Steinen, hoch über einem Tal, durch das eine Landstraße führte. Auf der Landstraße fuhren Lastwagen, die ganze Nacht, mit abgeblendeten Scheinwerfern, nach Osten, in Richtung Mérida. Joaquim hängte die Antenne in einen Ginsterbusch, schloss den Akkumulator an und setzte den Kopfhörer auf. Er sendete nicht. Er hörte nur.
+
+Nach einer Weile nahm er einen der Hörer ab und reichte ihn Serafina.
+
+Es war Lucien. Auf der Frequenz der Häuser, nach Annas Kalender. Er las ein Gedicht vor. Nicht sein eigenes. Eines von Antonio Machado, dem spanischen Dichter, den Lucien liebte, über die Felder von Kastilien und die Pappeln am Duero und einen Weg, der entsteht, indem man ihn geht.
+
+*Caminante, no hay camino, se hace camino al andar.*
+
+Wanderer, es gibt keinen Weg. Der Weg entsteht beim Gehen.
+
+Dann, auf Portugiesisch, in seinem gebrochenen, weichen, runden Portugiesisch, das er beim Kartenspielen in einer Bar am Vieux-Port gelernt hatte:
+
+«Für die, die gerade gehen. Wo auch immer ihr seid. Ich zähle.»
+
+Serafina presste den Hörer an ihr Ohr. Und zum ersten Mal seit der Mauer am Friedhof weinte sie. Leise. In den Schal. Damit die Brüder es nicht hörten.
+
+Joaquim tat so, als schliefe er.
+
+---
+
+Am Morgen des zwölften Tages erreichten sie die Linien.
+
+Sie erreichten sie, ohne es zu wissen. Sie gingen durch einen Olivenhain, im ersten grauen Licht, nach einer Nacht, in der sie einen Fluss durchwatet hatten, den Abílio den Guadiana nannte, und plötzlich stand ein Mann vor ihnen, zwischen den Bäumen, in einem blauen Overall, mit einem Gewehr, das er auf Joaquims Brust richtete.
+
+«Alto! ¿Quién vive?»
+
+Halt! Wer da?
+
+Abílio hob die Hände. Tomé hob die Hände. Joaquim hob die Hände, und der Lederkoffer fiel zu Boden und sprang auf, und die Wäsche quoll heraus und die Bücher und, zwischen ihnen, die Röhren und Spulen des Senders.
+
+Der Mann im Overall starrte auf den Koffer. Dann auf Joaquim. Dann auf Serafina.
+
+Hinter ihm tauchten andere auf. Fünf. Zehn. Junge Männer, manche kaum älter als Serafina, in Overalls und Hemden und einer in einem alten Frack, den er offenbar in einem Herrenhaus gefunden hatte, alle mit Gewehren, alle mit roten oder schwarzen Halstüchern. Sie umringten sie. Einer zielte mit einer Pistole auf Serafinas Kopf.
+
+«Spione», sagte er.
+
+«Nein», sagte Serafina.
+
+Er sah sie an. Er war jung, mit einem dünnen Schnurrbart und Augen, die seit Tagen nicht geschlafen hatten. Und Serafina hörte ihn. Sie hörte einen Bauernjungen aus der Gegend von Don Benito, der nie lesen gelernt hatte und der im Juli mit einer Sense in der Hand losgezogen war, um die Republik zu verteidigen, die ihm versprochen hatte, dass er eines Tages ein eigenes Stück Land haben würde. Sie hörte seine Mutter, die er seit Wochen nicht gesehen hatte. Sie hörte seine Angst, so groß, dass sie ihn zittern ließ.
+
+«Du heißt Paco», sagte Serafina auf Spanisch. Es war schlecht, ihr Spanisch, aber es reichte. «Deine Mutter backt jeden Samstag Brot mit Anis. Du hast es seit sechs Wochen nicht gegessen.»
+
+Der junge Mann starrte sie an. Die Pistole sank ein paar Zentimeter.
+
+«Woher...?»
+
+«Ich weiß es nicht», sagte Serafina. «Ich höre es nur.»
+
+Joaquim, neben ihr, schloss die Augen und atmete aus.
+
+---
+
+## II. Joaquim
+
+Madrid im November 1936 klang wie eine Uhr, die man zu fest aufgezogen hatte.
+
+Es tickte. Laut, hart, gehetzt, zu schnell. Jeder Herzschlag der Stadt war ein Schuss, eine Explosion, das Kreischen eines Flugzeugs, das tief über die Dächer der Gran Vía hinwegschoss. Die Generäle standen vor den Toren. In der Casa de Campo, im Park westlich der Stadt, im Universitätsviertel, wo Studenten und Professoren Barrikaden aus Büchern gebaut hatten. Die Regierung war nach Valencia geflohen. Und in der Stadt, auf den Plakaten an den Hauswänden, auf den Spruchbändern über den Straßen, in den Liedern, die man nachts in den Kellern sang, stand ein einziger Satz.
+
+*¡No pasarán!*
+
+Sie werden nicht durchkommen.
+
+Joaquim baute Radios.
+
+Er baute sie in einem Keller unter einem Kino an der Calle de Fuencarral, zusammen mit einem Dutzend anderer Männer und zwei Frauen, Elektrikern und Ingenieuren und Studenten der Physik, die das Kommando der Verteidigung hier zusammengezogen hatte. Sie bauten Empfänger für die Front, damit die Milizen in den Gräben die Befehle hörten. Sie bauten Sender für die Stäbe. Sie reparierten, was die Bomben zerstörten. Joaquim arbeitete achtzehn Stunden am Tag, und es war das erste Mal seit Coimbra, dass er mit anderen Menschen in einem Raum saß und an Röhren und Spulen arbeitete und nicht allein war.
+
+Es gefiel ihm. Das war das Seltsame. Inmitten des Krieges, inmitten der Bomben, in einem Keller, in dem es nach Lötzinn und Angstschweiß roch, gefiel es ihm.
+
+Und nachts sendete Serafina.
+
+Nicht für das Kommando. Nicht für die Propagandaabteilung, die von ihr verlangt hatte, Reden zu halten, Siegesmeldungen zu verlesen, die Arbeiter der Welt zur Solidarität aufzurufen. Sie hatte abgelehnt. Höflich, aber so bestimmt, dass der Kommissar, ein schwitzender Mann mit einer Ledermütze, sie lange angestarrt und dann gesagt hatte: Dann eben nicht. Aber nicht auf unserer Welle.
+
+Also sendete sie auf ihrer eigenen. Aus einem Dachboden über einer Bäckerei in Lavapiés, mit dem Lederkoffer, den Joaquim jede Nacht dorthin trug. Auf der Frequenz der Häuser. Um Mitternacht.
+
+*Aquí habla nadie. Quien escucha no está solo.*
+
+Hier spricht niemand. Wer zuhört, ist nicht allein.
+
+Sie erzählte Geschichten. Von den Menschen in den Kellern. Von einer alten Frau in Argüelles, die jeden Abend ihren Vogelkäfig mit hinunter in den Luftschutzkeller nahm, damit der Kanarienvogel nicht allein war. Von einem Jungen in Cuatro Caminos, der Granatsplitter sammelte und sie in einer Zigarrenkiste aufbewahrte, sortiert nach Größe, weil er Geologe werden wollte. Von den Studenten im Universitätsviertel, die zwischen den Bücherbarrikaden lagen und in den Feuerpausen lasen, was sie gerade als Deckung benutzten. Kant. Cervantes. Ein Lehrbuch der Zoologie.
+
+Sie erzählte keine Siege. Sie erzählte Menschen.
+
+Und dann, in der dritten Woche, geschah etwas, womit Joaquim nicht gerechnet hatte.
+
+Es kam eine Antwort. Nicht aus Marseille, nicht aus Berlin. Aus der Casa de Campo. Von der anderen Seite der Front.
+
+Es war ein Morsezeichen, ungeschickt, langsam. Ein Funker der anderen Seite, der auf ihre Frequenz gestoßen war.
+
+*Ich bin aus Galicien*, morste er. *Ich bin nicht freiwillig hier. Meine Mutter hat auch einen Kanarienvogel. Wie heißt der von der alten Frau?*
+
+Serafina sah Joaquim an. Joaquim sah den Koffer an.
+
+«Wenn sie erfahren, dass wir mit der anderen Seite...», begann er.
+
+«Er hat nach dem Namen eines Kanarienvogels gefragt», sagte Serafina leise. «Nicht nach Stellungen. Nicht nach Waffen.» Sie beugte sich zum Mikrofon. «Er heißt Pepito.»
+
+Am nächsten Abend kam die Antwort. *Der meiner Mutter heißt Pepín. Fast gleich.*
+
+Und am Abend darauf kam noch eine. Und noch eine. Funker aus den Gräben in der Casa de Campo, auf beiden Seiten, die ihre Frequenz gefunden hatten und die nachts, zwischen den Gefechten, zuhörten. Die keine Befehle wollten, keine Parolen, keine Siegesmeldungen. Die hören wollten, dass es irgendwo in dieser Stadt eine alte Frau gab, die ihren Vogel nicht allein ließ.
+
+Joaquim schrieb alles auf. Auf Papierreste, wie in der Mühle. Er versteckte sie in einem Hohlraum unter den Dielen des Dachbodens.
+
+Und zum ersten Mal hatte er Angst. Nicht vor der Polizei von Salazar. Nicht vor den Generälen. Sondern vor den Männern mit den Ledermützen auf seiner eigenen Seite. Den Kommissaren. Den Männern, die wussten, dass es im Krieg nur zwei Seiten gab, und die nicht verstehen würden, warum ein Mädchen aus Lissabon um Mitternacht mit dem Feind über Kanarienvögel sprach.
+
+---
+
+## III. Serafina
+
+Enzo fanden sie im März 1937, bei Guadalajara.
+
+Oder vielmehr: Enzo fand sie. Er stand eines Abends in der Tür des Dachbodens über der Bäckerei in Lavapiés, abgemagert, mit einem Verband um den Kopf und einer Brille, deren linkes Glas gesprungen war, in der Uniform der Internationalen Brigaden, und sagte auf Französisch: «Lucien hat gesagt, ich soll nach der Uhr fragen. Ich habe nach der Uhr gefragt. Ein Bäcker hat mich hergeschickt.»
+
+Serafina hatte ihn nie gesehen. Doch sie erkannte ihn sofort. An der Art, wie er die Brille abnahm und putzte, nervös, gründlich, mit einem schmutzigen Taschentuch, obwohl das Glas gesprungen war und kein Putzen der Welt es wieder ganz machen würde.
+
+«Enzo», sagte sie.
+
+Er sah auf. «Er hat dir von mir erzählt.»
+
+«Nein», sagte Serafina. «Ich habe es nur gehört.»
+
+Enzo starrte sie an. Dann lachte er, dasselbe laute, erschöpfte Lachen, das Lucien in einem seiner Gedichte beschrieben hatte, *wie eine Tür, die im Sturm aufschlägt*.
+
+«Er hat recht», sagte er. «Er hat verdammt noch mal recht. Du bist genauso, wie er gesagt hat.»
+
+---
+
+Er blieb drei Tage. Er war auf Fronturlaub, nach der Schlacht bei Guadalajara, in der das Bataillon Garibaldi, in dem er kämpfte, gegen die italienischen Truppen gestanden hatte, die Mussolini den Generälen geschickt hatte. Italiener gegen Italiener, auf einer verschneiten Hochebene nordöstlich von Madrid.
+
+Er erzählte davon nicht viel. Nur eine Sache. Wie sie Lautsprecher an die Front gebracht hatten, große, trichterförmige Lautsprecher auf einem Lastwagen, und wie sie nachts über die Linien hinweg zu den Soldaten auf der anderen Seite gesprochen hatten. Auf Italienisch. Im Dialekt von Turin, von Mailand, von Neapel, von Sizilien.
+
+«Wir haben ihnen gesagt, dass sie nicht für Italien kämpfen», sagte Enzo. «Dass sie für Mussolini kämpfen. Dass wir auch Italiener sind. Dass ihre Mütter zu Hause auf sie warten.» Er nahm die Brille ab. «Hunderte sind herübergekommen. Mitten in der Nacht. Durch den Schnee. Mit erhobenen Händen.»
+
+Er putzte die Brille.
+
+«Einer von ihnen war aus meinem Viertel in Turin», sagte er. «Aus der Via Nizza. Seine Mutter hat in der Bäckerei an der Ecke gearbeitet, in der ich jeden Morgen mein Brot gekauft habe, bevor ich fliehen musste.» Er setzte die Brille wieder auf. «Er hat geweint wie ein Kind, als er mich erkannt hat. Er hat gesagt, er hätte die Stimme im Lautsprecher erkannt. Er hat gesagt, sie klang wie zu Hause.»
+
+Serafina sagte nichts. Sie dachte an den Funker aus Galicien und seinen Kanarienvogel.
+
+«Lucien sagt, du sendest Geschichten», sagte Enzo. «Für beide Seiten.»
+
+«Für die, die zuhören.»
+
+«Das ist gefährlich.» Er sah sie an, durch das gesprungene Glas. «Nicht wegen der Generäle. Wegen unserer Leute. Es gibt hier welche, die das nicht verstehen. Die nur zwei Farben kennen.» Er zögerte. «In Barcelona kämpfen sie schon gegeneinander. Die Anarchisten und die Kommunisten. In derselben Stadt. Auf derselben Seite.»
+
+«Ich weiß», sagte Serafina.
+
+«Und trotzdem machst du weiter.»
+
+«Ja.»
+
+Enzo nickte langsam. Dann griff er in die Brusttasche seiner Uniform und holte etwas heraus. Ein Foto. Klein, zerknittert, an den Ecken eingerissen. Es zeigte zwei junge Männer auf einer Kaimauer, vor einem Hafen, im Hintergrund eine Festung und Fischerboote. Einer war Enzo, mit seiner dicken Brille und seinem Schnurrbart, der nie richtig wachsen wollte. Der andere war größer, schlanker, mit dunklem, lockigem Haar und einem Lächeln, das halb verlegen, halb spöttisch war, als wollte er gleich etwas sagen, das er nicht ganz ernst meinte.
+
+«Damit du weißt, wie er aussieht», sagte Enzo. «Er hätte es dir nie geschickt. Er ist zu eitel. Er hat Angst, dass du enttäuscht bist.»
+
+Serafina nahm das Foto. Sie sah es lange an. Dann steckte sie es in die Taschenuhr ihres Großvaters, zu dem Zettel ihres Vaters und Annas Brief und dem Zugbillet mit dem Namen des Lehrers aus Badajoz.
+
+«Ich bin nicht enttäuscht», sagte sie.
+
+---
+
+## IV. Joaquim
+
+Das Netz wuchs wie Wurzeln.
+
+Das war das Bild, das Anna benutzte, in ihren Botschaften aus Berlin, die seltener wurden, vorsichtiger, kürzer. *Ihr seid wie Wurzeln. Man sieht euch nicht. Aber wo ihr seid, bricht der Stein.*
+
+Im Sommer 1937 verließen Joaquim und Serafina Madrid. Der Kommissar mit der Ledermütze hatte sie zweimal vorgeladen. Beim zweiten Mal hatte er Joaquims Papierreste auf dem Tisch liegen, die Aufzeichnungen über die Funker auf der anderen Seite, und hatte gefragt, was das sei. Joaquim hatte gesagt: ein Archiv. Der Kommissar hatte gesagt: ein Beweis. Ein Freund aus dem Keller unter dem Kino, ein Ingenieur aus Bilbao, hatte sie in der Nacht darauf gewarnt.
+
+Sie gingen nach Osten. Nach Aragón, nach Katalonien. Und überall, wo sie hinkamen, ließen sie etwas zurück.
+
+Einen Empfänger in einem Bauernhaus bei Caspe, wo eine Witwe mit vier Kindern lebte, deren Mann bei Teruel gefallen war, und die jede Nacht die Namen der Gefallenen hörte und aufschrieb. Einen Sender in einem Kloster in den Bergen bei Montserrat, wo ein alter Mönch, der früher Telegrafist bei der Eisenbahn gewesen war, nachts zwischen den Gebeten die Frequenz der Häuser betreute. Ein Gerät im Hinterzimmer einer Apotheke in Lleida. Eines in der Werkstatt eines Schuhmachers in Tarragona.
+
+Es waren keine großen Sender. Keine Stationen. Kleine, unscheinbare Kästen, die man in einer Truhe verstecken konnte, unter einem Heuhaufen, in einem Brunnen. Joaquim baute sie aus allem, was er fand. Aus den Trümmern ausgebombter Radiogeschäfte. Aus den Funkgeräten abgeschossener Flugzeuge. Aus einem Grammophon, das ein Gutsbesitzer zurückgelassen hatte, als er nach Frankreich floh.
+
+Und jeder Kasten hatte einen Menschen, der ihn bediente. Einen Menschen, der zuhörte. Und der weitergab.
+
+Knoten, nannte Anna sie. Wie in einem Netz.
+
+Im Frühjahr 1938, als die Generäle in Aragón durchbrachen und das Land der Republik in zwei Teile schnitten, Katalonien im Norden, den Rest im Süden, waren es achtzehn Knoten. Und als die Telefonleitungen gekappt waren und die Kurierwege abgeschnitten und die Brücken gesprengt, waren es manchmal die einzigen Wege, auf denen eine Mutter in Valencia erfuhr, dass ihr Sohn in Barcelona noch lebte.
+
+Der letzte Knoten, den Joaquim baute, lag ganz im Norden. In den Pyrenäen.
+
+Es war ein Hof auf achtzehnhundert Metern Höhe, über einem Tal in der Cerdanya, nur wenige Kilometer von der französischen Grenze entfernt. Ein steinernes Haus mit einem Schieferdach, umgeben von Weiden, auf denen Kühe grasten, deren Glocken man über das ganze Tal hörte. Darin lebte eine Familie namens Puig. Ein alter Schäfer, der kaum sprach. Seine Frau, die Käse machte. Und ihre Enkelin Núria, sechzehn Jahre alt, mit schwarzen Zöpfen und einem Gesicht, das von der Bergsonne so braun war wie Leder, und die jeden Pfad über die Grenze kannte, jeden Pass, jeden Felsen, hinter dem man sich vor einer Patrouille verstecken konnte.
+
+Joaquim baute den Sender in den Heuboden über dem Stall. Die Antenne spannte er zwischen zwei Lärchen, die am Hang über dem Hof standen. Und Núria lernte das Morsealphabet in vier Tagen.
+
+«Du bist schneller als Serafina», sagte Joaquim.
+
+«Serafina hört Dinge», sagte Núria. «Ich höre nur Kühe.» Sie grinste. «Das ist einfacher.»
+
+Von dem Hof der Familie Puig aus erreichte das Signal Marseille ohne Mühe. Lucien war nur noch eine Nacht entfernt, eine Welle, ein Atemzug. Und an klaren Nächten, wenn der Wind von Norden kam, glaubte Joaquim, die Lichter von Frankreich zu sehen, auf der anderen Seite der Berge, wie Sterne, die zu tief standen.
+
+---
+
+## V. Serafina
+
+Die Nachricht von Enzo kam im August 1938.
+
+Sie kam nicht über Funk. Sie kam in einem Brief, den ein Brigadist aus Lyon mit einem zerschossenen Arm auf den Hof der Familie Puig brachte. Er war auf dem Weg nach Frankreich, zur Behandlung, und er hatte den Brief drei Wochen lang in seiner Brusttasche getragen, seit dem Tag am Ebro, in der Sierra de Pàndols, auf einem Hügel, den die Brigadisten nur noch den Hügel der Knochen nannten.
+
+Darin lag eine Brille. Mit einem gesprungenen linken Glas.
+
+Und ein Zettel, in einer schnellen, schiefen, nervösen Schrift, auf Französisch:
+
+*Für Lucien. Falls. Sag ihm, er soll aufhören zu zählen. Ich bin nicht verloren. Ich bin nur nicht zurückgekommen. Das ist ein Unterschied. Und sag ihm, er soll das Gedicht endlich senden. Das in seiner Jackentasche. Das, das er für sie geschrieben hat. Er ist ein Idiot. Dichter. Dasselbe.*
+
+Serafina saß lange mit dem Zettel auf dem Heuboden. Die Kühe läuteten im Tal. Die Sonne ging hinter den Bergen unter, und der Himmel färbte sich erst gelb, dann orange, dann in diesem tiefen, traurigen Purpur, das sie aus ihrem Fenster in der Rua da Prata kannte.
+
+Sie dachte an den Großvater, der elf Tage am Kai gestanden hatte. An den alten Mann am Vieux-Port, der zählte. An Lucien, der das Meer hasste und nie aufgehört hatte, darüber zu schreiben.
+
+Wie sagt man einem Menschen, dass einer nicht zurückgekommen ist?
+
+---
+
+Sie sagte es ihm um Mitternacht.
+
+Sie hatte keine Worte vorbereitet. Sie hatte es versucht, den ganzen Abend, und jedes Wort war falsch gewesen. Also saß sie vor dem Mikrofon auf dem Heuboden der Familie Puig, mit Enzos Brille in der Hand, und Joaquim neben ihr, und Núria in der Luke, die die Wache hielt, und wartete, bis Lucien sich meldete.
+
+Er meldete sich pünktlich, wie immer. Mit einem Gedicht. Einem kurzen, über den Sommer in Marseille, über die Hitze auf den Kais und die Kinder, die von der Kaimauer ins Wasser sprangen.
+
+Dann war es still.
+
+«Lucien», sagte Serafina.
+
+Er antwortete nicht sofort. Sie hörte ihn atmen, durch das Rauschen hindurch. Und sie wusste, dass er es bereits gehört hatte. Nicht die Worte. Die Stimme. Den Ton, mit dem sie seinen Namen gesagt hatte. Er war wie sie. Er hörte das, was hinter den Worten war.
+
+«Sag es», sagte er leise.
+
+Sie sagte es.
+
+Sie sagte es auf Französisch, langsam, deutlich, ohne Umschweife. Wie Ramón in Badajoz. Wie die Namen, die sie in Elvas gesendet hatte. Kurz. Klar. Damit es nicht verschwindet. Sie sagte ihm, wo. Sie sagte ihm, wann. Sie las ihm den Zettel vor, Wort für Wort, mit seiner schnellen, schiefen, nervösen Schrift.
+
+*Ich bin nicht verloren. Ich bin nur nicht zurückgekommen. Das ist ein Unterschied.*
+
+Dann wartete sie.
+
+Das Rauschen dauerte lange. So lange, dass Joaquim neben ihr die Hand hob und auf seine Uhr zeigte. Vier Minuten. Serafina schüttelte den Kopf.
+
+Dann kam Luciens Stimme. Sie war heiser und brüchig, wie Dona Rosas Kichern, wie eine Tür, die im Sturm aufschlägt.
+
+«Er hat recht», sagte er. «Ich bin ein Idiot.»
+
+Und dann hörte Serafina, wie er etwas aus einer Tasche zog. Papier. Gefaltet. Oft gefaltet. Sie hörte das Rascheln durch zweitausend Kilometer Rauschen.
+
+«Ich habe es zwei Jahre lang getragen», sagte er. «Ich habe darauf gewartet, dass der richtige Moment kommt. Ein Moment, in dem es nicht... in dem nichts... in dem kein Krieg ist.» Er lachte, ein kurzes, nasses Lachen. «Enzo hätte gesagt, so einen Moment gibt es nicht. Enzo hätte gesagt: Es gibt nur jetzt.»
+
+Er las es ihr vor.
+
+*Salz und Verse.*
+
+Erst auf Französisch. Dann auf Portugiesisch, in seinem weichen, runden, gebrochenen Portugiesisch. Es war ein Gedicht über eine Straße aus Wasser. Über zwei Häuser an ihren beiden Enden. Über eine Stimme, die nachts über das Meer kommt und nach Salz schmeckt und nach Bernstein und nach etwas, für das es in keiner Sprache ein Wort gibt, außer in einer, und dieses Wort lässt sich nicht übersetzen.
+
+Serafina hörte es mit geschlossenen Augen.
+
+Als er fertig war, legte Joaquim den Schalter um. Ohne zu fragen. Sieben Minuten. Zu lang. Viel zu lang.
+
+Núria in der Luke drehte sich um. Sie sah Serafina an, die mit geschlossenen Augen auf dem Heu saß, Enzos Brille in der einen Hand, und die andere auf das Herz gepresst.
+
+«Ist das der aus Marseille?», flüsterte sie.
+
+Joaquim nickte.
+
+«Und sie?»
+
+Joaquim sah Serafina an, lange. Dann lächelte er. Es war das Lächeln eines älteren Bruders, halb belustigt, halb besorgt.
+
+«Dichter», sagte er, «sind gefährlicher als Peilwagen.»
+
+---
+
+## VI. Serafina
+
+Am 28. Oktober 1938 zogen die Internationalen Brigaden durch Barcelona.
+
+Es war ihr Abschied. Die Regierung der Republik hatte sie nach Hause geschickt, in der Hoffnung, dass die Generäle und ihre deutschen und italienischen Verbündeten dasselbe tun würden. Sie taten es nicht. Doch die Brigaden zogen ab. Und an diesem Tag marschierten sie ein letztes Mal über die Diagonal, unter einem Regen aus Blumen und Papierschnipseln, an Hunderttausenden vorbei, die weinten und winkten und Lieder sangen in einem Dutzend Sprachen.
+
+Serafina hörte es im Radio, auf dem Heuboden der Familie Puig. Eine Frau sprach. Eine Abgeordnete, deren Namen Serafina nicht verstand. Sie sprach zu den Brigadisten, und ihre Stimme war so voller Kraft, dass das Signal im Kopfhörer zu zittern schien.
+
+*Ihr seid Geschichte. Ihr seid Legende.*
+
+Serafina dachte an Enzo. An seine gesprungene Brille.
+
+*Wir werden euch nicht vergessen.*
+
+Sie nahm den Kopfhörer ab.
+
+Unten im Hof stand Núria und sattelte zwei Maultiere. Joaquim stand neben ihr und band den Lederkoffer fest. Der alte Schäfer saß auf der Bank vor dem Haus und rauchte und sah den Bergen zu, wie er es immer tat. Seine Frau hatte ihnen Käse eingepackt und Brot und eine Flasche Schnaps, für die Kälte.
+
+«Es wird schneien», sagte Núria, als Serafina in den Hof kam. «Oben am Pass. Heute Nacht vielleicht. Morgen sicher. Wir müssen jetzt gehen. Oder wir müssen bis zum Frühling warten.»
+
+Serafina sah nach oben. Zu den Gipfeln, die schon weiß waren, über den Lärchen, über den Weiden, über dem Hang mit der Antenne. Dahinter lag Frankreich. Und dahinter Marseille.
+
+«Wir gehen jetzt», sagte sie.
+
+Joaquim sah auf. «Und die Knoten? Die achtzehn Knoten? Wer...»
+
+«Sie brauchen uns nicht mehr», sagte Serafina. «Sie wissen, wie man zuhört. Und wie man weitergibt.» Sie sah zum Heuboden hinauf, wo der Sender stand. «Núria bleibt. Und die Witwe in Caspe. Und der Mönch in Montserrat. Und die anderen.»
+
+Núria nickte. Sie sagte nichts. Sie zog nur den Riemen um den Koffer fester, mit einem Ruck, wie man es bei Dingen tut, die man nicht loslassen will.
+
+---
+
+Sie brauchten zwei Tage bis zum Pass.
+
+Núria führte sie. Über Pfade, die keine Pfade waren, über Geröllfelder und Grashänge und an den Rändern von Schluchten entlang, in denen das Wasser so tief unten rauschte, dass man es nur hörte, nicht sah. Die Maultiere trugen den Koffer und den Proviant. Joaquim ging hinter Núria, stumm, mit gesenktem Kopf. Serafina ging am Ende.
+
+Am zweiten Abend begann es zu schneien.
+
+Erst nur ein paar Flocken, vereinzelt, zögernd, wie damals in Lissabon in jener Dezembernacht, als sie die Stimme im Radio zum ersten Mal gehört hatte. Dann mehr. Dann so viel, dass Serafina Joaquims Rücken vor sich nicht mehr sah, nur noch einen grauen Schatten in einem weißen Wirbel.
+
+Sie erreichten den Pass in der Nacht.
+
+Es war ein Sattel zwischen zwei Gipfeln, ein schmaler, windgepeitschter Grat, auf dem ein Steinmann stand, ein aufgeschichteter Haufen aus Felsbrocken, den die Schmuggler und Schäfer seit Jahrhunderten bei jeder Überquerung um einen Stein vergrößerten. Auf der einen Seite lag Spanien. Auf der anderen Frankreich.
+
+Núria blieb stehen. Sie legte einen Stein auf den Steinmann. Dann drehte sie sich um.
+
+«Hier», sagte sie. «Weiter gehe ich nicht. Unten im Tal ist ein Dorf. Saint-Pierre. Fragt nach dem Bäcker. Er heißt Bonnet. Er bringt euch zur Bahn.»
+
+Serafina umarmte sie. Núria roch nach Schnee und Heu und Kühen.
+
+«Wirst du weitersenden?», fragte Serafina.
+
+«Jede Nacht», sagte Núria. «Bis sie kommen. Und wenn sie kommen, gehe ich in die Berge. Und sende von dort.» Sie grinste, mit Schnee in den Zöpfen. «Ich höre nur Kühe. Das ist einfacher.»
+
+Dann drehte sie sich um und ging den Pfad hinunter, zurück nach Spanien, mit den beiden Maultieren, und der Schnee verschluckte sie, bevor sie die erste Biegung erreicht hatte.
+
+---
+
+Joaquim öffnete den Lederkoffer auf dem Grat, im Windschatten des Steinmanns. Seine Finger waren steif vor Kälte. Er brauchte lange, um den Akkumulator anzuschließen. Die Antenne warf er einfach über den Steinmann, ein Draht über einen Haufen Steine, auf zweitausend Metern Höhe, im Schneesturm.
+
+«Eine Minute», sagte er. «Mehr nicht. Ich weiß nicht, ob der Akkumulator noch hält.»
+
+Serafina kniete sich in den Schnee. Sie nahm das Mikrofon. Es war so kalt, dass es an ihren Fingern klebte.
+
+Die Röhren glommen auf, orangefarben, warm, ein winziges Feuer im weißen Wirbel.
+
+Serafina sah auf die Taschenuhr ihres Großvaters. Sie zog sie auf. Siebzehn Umdrehungen. Dann sprach sie.
+
+Nicht auf Portugiesisch. Nicht auf Spanisch. Auf Französisch.
+
+«Lucien. Hier spricht niemand. Wir sind auf dem Pass. Auf dem Grat zwischen den beiden Ländern. Es schneit.»
+
+Sie holte Luft. Der Wind riss sie ihr fast aus dem Mund.
+
+«Wir kommen.»
+
+Dann, nach einem Augenblick, auf Portugiesisch, weil das letzte Wort nur in dieser einen Sprache existierte:
+
+«Saudade.»
+
+Joaquim legte den Schalter um. Die Röhren verglommen.
+
+Sie warteten nicht auf eine Antwort. Es gab keine Zeit. Sie packten den Koffer, so schnell ihre steifen Finger es erlaubten, und Serafina legte einen Stein auf den Steinmann, und Joaquim legte einen Stein daneben, und dann gingen sie den Pfad hinunter, nach Norden, nach Frankreich, in den Schnee hinein.
+
+Hinter ihnen, auf dem Grat, verschwand der Steinmann im Weiß. Und mit ihm die Spuren ihrer Füße.
+
+Doch irgendwo, zweitausend Kilometer entfernt, in einer Kammer unter einem Dach im Panier über dem Vieux-Port, saß ein junger Mann mit dunklem, lockigem Haar vor einem Empfänger, den ein Elektriker aus Turin gebaut hatte, und schrieb auf die Innenseite einer Zigarettenschachtel, in einer Schrift, die zitterte:
+
+*Nachricht aus den Pyrenäen. 2. November 1938. Sie kommen.*
+
+Und darunter, kleiner:
+
+*Ich zähle.*
+
+---
+
 # Kapitel 12: Gewebe der Stimmen
 
 Die Expansion des Netzwerks geschah wie ein natürliches Wachstum – langsam, unaufhaltsam, organisch. Jede neue Stimme, die sich anschloss, färbte das Ganze ein wenig um, erweiterte die Palette der Geschichten, bereicherte das Gewebe, das Serafina und Joaquim begonnen hatten zu weben.
