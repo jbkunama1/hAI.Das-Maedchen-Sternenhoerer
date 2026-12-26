@@ -63,7 +63,7 @@ Ausbau auf 20 Kapitel (ca. 400 Seiten), siehe [Kapitelplan](notizen/kapitelplan-
 | 12 | Gewebe der Stimmen | ✅ ausgebaut |
 | 13 | Gewebe wächst | ✅ ausgebaut |
 | 14 | Das verbotene Hören | ✅ ausgebaut |
-| 15 | Stimmen der Welt | 📝 Rohfassung |
+| 15 | Stimmen der Welt | ✅ ausgebaut |
 | 16 | Die Stadt unter dem Hakenkreuz | ⏳ geplant |
 | 17 | Am Ufer des Nils | ⏳ geplant |
 | 18 | Horizonte neuer Möglichkeiten | 📝 Rohfassung |

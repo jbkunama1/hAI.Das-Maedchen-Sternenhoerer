@@ -4859,35 +4859,401 @@ Sie sah lange auf das Blatt. Dann strich sie das Wort *geantwortet* durch, mit e
 
 # Kapitel 15: Stimmen der Welt
 
-Der Höhepunkt kam, als das Netzwerk begann, sich über die ursprünglichen Grenzen Europas auszudehnen. Geschichten kamen aus fernen Ländern, aus Kontinenten, die Serafina und Joaquim nur aus Büchern kannten.
+Die Nachricht aus Athen kam in der Nacht des 28. Oktober 1940, und sie war grün.
 
-Aus Asien kamen Stimmen voller Weisheit, voller Philosophie, voller einer Tiefe, die sie beeindruckte. Sie erzählten von alten Traditionen, von neuen Wegen, vom Gleichgewicht zwischen Vergangenheit und Zukunft.
+Serafina hörte die Farbe, bevor sie die Worte verstand. Sie saß auf dem Dachboden im Panier, den Kopfhörer auf den Ohren, und lauschte auf die Frequenz der Häuser, wie jede Nacht. Neben ihr saß Paul Brenner an Enzos Sender, der jetzt sein Sender war, und morste mit Berlin. Joaquim saß über den Frachtbüchern. Núria schlief auf einer Matratze unter den Taubenschlägen. Lucien war am Hafen, wie fast jede Nacht in diesen Wochen.
 
-Aus Amerika kamen Geschichten voller Optimismus, voller Hoffnung, voller einer Energie, die ansteckend war. Sie sprachen von Chancen, von neuen Beginnen, von der Art, wie Menschen die Zukunft gestalten konnten, anstatt sie nur zu erleben.
+Und dann, mitten in das Rauschen hinein, kam das Grün. Das frische, junge, unbekannte Grün, das sie vor zwei Jahren zum ersten Mal gehört hatte, in einer Novembernacht, als Joaquim die Karte an die Wand gehängt hatte. Der Lehrer aus Athen.
 
-Aus Afrika kamen Erzählungen voller Rhythmus, voller Leben, voller einer Vitalität, die Serafina tief bewegte. Sie erzählten von Gemeinschaft, von Zusammenhalt, von der Art, wie Menschen trotz allem zusammenhielten.
+Aber an diesem Abend war es kein ruhiges Grün. Es flackerte. Wie Blätter in einem Sturm.
 
-«Wir haben es geschafft», sagte Joaquim eines Abends, als sie die neuesten Signale aus den verschiedenen Kontinenten verarbeiteten. «Wir haben ein weltweites Netzwerk geschaffen.»
+Er sprach Deutsch. Er sprach immer Deutsch, wenn er schnell sein musste, weil er Französisch nur lesen konnte. Ein langsames, sorgfältiges, altmodisches Deutsch, das er, wie er einmal erzählt hatte, in den Zwanzigerjahren in Heidelberg gelernt hatte, wo er Philologie studiert hatte, bei einem Professor, der Homer auswendig konnte.
 
-Serafina musterte ihn. «Das war nie das Ziel. Nie.»
+*Hier Athen. Hier Nikos. Heute Morgen um drei Uhr hat der italienische Gesandte unserem Ministerpräsidenten ein Ultimatum überreicht. Italienische Truppen sollen griechisches Gebiet besetzen dürfen. Der Ministerpräsident hat geantwortet. Mit einem Wort.*
 
-«Nein», antwortete er. «Aber es ist das Ergebnis. Und ich... ich bin stolz darauf.»
+Pause.
 
-Sie saßen lange zusammen, sprachen über die Reise, die sie unternommen hatten, über die Menschen, die sie getroffen hatten, über die Geschichten, die sie gehört und weitergegeben hatten. Und sie wussten: Sie waren Teil etwas Größeren. Etwas, was die Grenzen von Ländern, Kontinenten, Kulturen überwand.
+*Nein.*
 
-Die Kraft des Netzwerks lag nicht in der Technik, nicht in der Sendeleistung, nicht in der Reichweite. Sie lag in den Geschichten, in den Menschen, in der Verbindung, die zwischen den Sendern und Empfängern entstand.
+Pause.
 
-«Jede Geschichte ist ein Brückstein», sagte Serafina. «Jedes Wort ist ein Verbindungsstück. Und wenn wir sie zusammensetzen, entsteht etwas... etwas Neues. Etwas, das keiner von uns allein geschaffen hätte.»
+*Um halb sechs haben die Italiener die Grenze in Epirus überschritten. Aus Albanien. Die ganze Stadt ist auf der Straße. Die Glocken läuten. Die Menschen singen. Sie rufen dieses eine Wort. Ochi. Nein. Ich habe noch nie eine Stadt so gehört.*
 
-Joaquim nickte. «Ein Netzwerk. Ein Geflecht. Ein Gewebe.»
+Pause. Länger.
 
-Und so war es. Ein unsichtbares Netzwerk, das sich über die ganze Welt erstreckte, das Menschen verband, die nie voneinander gehört hätten, Geschichten teilte, die sonst verloren gegangen wären, Hoffnung spendete, wo sie gebraucht wurde.
+*Wir sind nur drei. Ich und zwei meiner Schüler. Wir haben einen Sender, den ich aus einem Physiklabor geborgt habe. Wir können nicht alle Nachrichten weitergeben. Es kommen zu viele. Aus Epirus. Aus den Bergen. Von den Inseln. Wir brauchen Hilfe.*
 
-Serafina spürte, wie sich etwas in ihr auflöste – die Last, die Verantwortung, das Gefühl, dass alles von ihr abhing. Sie war nicht mehr die alleinige Erbin dieses Netzwerks. Sie war nur noch ein Teil davon. Einer von vielen.
+Und dann, ganz am Ende, ein Satz, den Serafina nie vergessen würde. Nicht wegen der Worte. Wegen der Farbe, in der er kam. Ein Grün, das so hell war, dass es fast weiß wurde.
 
-«Und jetzt?», fragte sie. «Was kommt jetzt?»
+*Wer zuhört, ist nicht allein. Das habt ihr uns beigebracht. Jetzt brauchen wir jemanden, der uns zuhört.*
 
-Joaquim musterte sie, dann das Radio, das nun ein ständiges Summen produzierte, aber in diesem Summen waren Stimmen, Geschichten, Leben. «Jetzt beginnt das eigentliche Leben. Jetzt beginnt das Netzwerk, sein Eigenleben zu führen.»
+---
+
+Sie redeten die ganze Nacht.
+
+Joaquim breitete die Karte auf dem Tisch aus, die alte Schulkarte vom Flohmarkt am Cours Julien, mit den Stecknadeln und den Wollfäden. Er legte den Finger auf Athen. Auf die einzelne grüne Stecknadel, von der nur ein Faden ausging, nach Berlin, zu Anna.
+
+«Ein Knoten», sagte er. «Ein einziger. Für ein ganzes Land im Krieg.»
+
+«In Spanien hatten wir achtzehn», sagte Serafina.
+
+«In Spanien waren wir da.» Joaquim sah sie an. «Wir haben sie gebaut. Wir haben den Leuten gezeigt, wie man zuhört. Wie man weitergibt. Wie man nicht länger als vier Minuten sendet.» Er tippte auf die grüne Nadel. «Er weiß das alles nicht. Er ist Philologe. Er kann Homer auswendig. Aber er weiß nicht, wie man einen Peilwagen erkennt.»
+
+Paul nahm den Kopfhörer ab. «Die Italiener haben keine guten Peilwagen», sagte er. «Aber wenn die Deutschen kommen...»
+
+Er sprach nicht weiter. Niemand musste es aussprechen. Seit dem Frühjahr waren die Deutschen überall gekommen, wo die Italiener nicht weiterkamen.
+
+Serafina sah auf die Karte. Auf die Stecknadeln im Meer, die siebzehn, die Joaquim aus Spanien gezogen hatte. Auf die weiße Nadel mit dem Faden aus den Pyrenäen. Auf Lissabon, die Nadel ohne Faden, die immer noch steckte.
+
+Und auf Athen.
+
+«Wir gehen», sagte sie.
+
+Joaquim sah auf. Paul sah auf. Auf der Matratze unter den Taubenschlägen hatte Núria die Augen geöffnet.
+
+«Joaquim und ich», sagte Serafina. «Wir gehen nach Athen. Wir bauen ihm Knoten. So wie in Spanien.»
+
+Lange sagte niemand etwas.
+
+Dann, von der Tür her, eine Stimme.
+
+«Und ich?»
+
+Lucien stand im Türrahmen. Er war vom Hafen zurückgekommen, leise, wie er es immer tat, und hatte zugehört. Wie lange, wusste Serafina nicht. Lange genug.
+
+---
+
+Sie gingen zum Kai.
+
+Es war vier Uhr morgens. Der Vieux-Port lag still im Dunkeln, verdunkelt, wie seit dem Krieg alle Häfen. Nur über der Festung Saint-Jean hing ein schmaler Mond, und auf dem Wasser schaukelten die Fischerboote an ihren Leinen und warteten auf den Morgen.
+
+Sie setzten sich auf die oberste Stufe der Steintreppe. An der Stelle, an der ein alter Mann elf Tage lang gezählt hatte.
+
+Lucien sagte lange nichts.
+
+«Du kannst nicht mitkommen», sagte Serafina schließlich. Sie sagte es leise. «Das weißt du.»
+
+«Ich weiß.»
+
+«Die Leute, die du über die Berge bringst...»
+
+«Ich weiß», sagte er wieder.
+
+Seit August arbeitete Lucien für ein Komitee. Einen kleinen, chaotischen, mutigen Haufen von Menschen, die ein Amerikaner namens Fry in einem Hotelzimmer am Boulevard d'Athènes gegründet hatte und die versuchten, die Flüchtlinge aus Marseille herauszuholen, die auf den Listen der Gestapo standen. Schriftsteller. Maler. Gewerkschafter. Juden. Menschen, die Artikel 19 ausgeliefert hätte, wenn man sie fand. Das Komitee besorgte Visa, echte und falsche. Es besorgte Geld, Unterkünfte, Verstecke. Und es besorgte Wege. Über die Pyrenäen nach Spanien, durch Spanien nach Portugal, und von Portugal, von Lissabon, dem letzten offenen Hafen Europas, auf ein Schiff nach Amerika.
+
+Lucien kannte die Wege über die Pyrenäen nicht. Aber Núria kannte sie. Und Lucien kannte die Menschen am Hafen. Die Seeleute, die Docker, die Kapitäne, die bereit waren, für Geld oder für ein Gewissen jemanden an Bord zu nehmen.
+
+Er hatte in drei Monaten einundvierzig Menschen hinausgebracht.
+
+«Einundvierzig», sagte er jetzt, auf der Steintreppe am Kai. «Ich zähle sie. Jeden Einzelnen. Und jeden, der in Lissabon ankommt, zähle ich noch einmal.» Er sah auf das Wasser hinaus. «Wenn ich gehe, zählt niemand mehr.»
+
+«Ich weiß», sagte Serafina.
+
+Sie schwiegen. Unten im Wasser schwamm eine Möwe, den Kopf unter dem Flügel, und schlief.
+
+«Lissabon», sagte Lucien plötzlich.
+
+Serafina sah ihn an.
+
+«Sie gehen alle nach Lissabon», sagte er. «Alle, die ich hinausbringe. Sie warten dort auf ihre Schiffe. Wochen. Manchmal Monate. Sie wohnen in Pensionen in der Baixa. Sie sitzen in den Kaffeehäusern am Rossio.» Er drehte sich zu ihr. «Sie könnten einen Brief mitnehmen. In die Rua da Prata.»
+
+Serafina hielt den Atem an.
+
+«Und eine Antwort zurück», sagte Lucien. «Mit den Seeleuten. Mit Zé. Ich bringe sie dir. Nach Athen. Über das Netz.»
+
+Sie konnte nicht sprechen. Sie dachte an ihre Mutter. An die zweiundvierzig Uhren. An die Küche mit dem kleinen Radio. Zwei Jahre ohne ein Wort. Seit der Hinterkammer der Ginjinha, in der ihre Mutter im dunkelblauen Kleid auf einem Fass gesessen hatte.
+
+«Du würdest...»
+
+«Ich würde», sagte Lucien. «Ich bleibe hier. Ich zähle. Und ich schicke deine Briefe nach Hause.» Er nahm ihre Hand. «Und du gehst nach Athen. Und baust Knoten. Und wir treffen uns in derselben Straße. Wie immer.»
+
+Serafina sah ihn an. Dann nahm sie den grünen Schal von ihren Schultern. Den Schal ihrer Großmutter. Den sie in der Rua da Prata getragen hatte, und am Cais das Colunas, und in den Olivenhainen von Elvas, und in den Kellern von Madrid, und auf dem Pass im Schnee. Er war fadenscheinig geworden, an den Rändern ausgefranst, und er roch nach allem, was sie erlebt hatte.
+
+Sie legte ihn Lucien um den Hals.
+
+«Damit du mich nicht vergisst», sagte sie.
+
+«Als ob das möglich wäre.»
+
+«Damit du weißt, wie ich rieche», sagte sie. «Wenn du mich im Radio hörst und nicht weißt, ob ich es wirklich bin.»
+
+Lucien vergrub das Gesicht im grünen Schal. Er sagte nichts. Er atmete nur.
+
+Dann gingen die Fischer an ihnen vorbei, die Treppe hinunter, zu ihren Booten. Die Motoren knatterten. Die Wimpel flatterten. Eines nach dem anderen fuhren sie hinaus, an der Festung Saint-Jean vorbei, auf das offene Meer.
+
+Serafina und Lucien zählten.
+
+Elf.
+
+«Heute Abend», sagte Lucien, «zähle ich, wie viele zurückkommen. Allein.»
+
+«Nicht allein», sagte Serafina. «Ich zähle mit. Von dort, wo ich bin.»
+
+---
+
+Das Schiff hieß *Agia Eleni*, und es war älter als der Kapitän, und der Kapitän war über sechzig.
+
+Es war ein griechischer Frachter, ein rostiger, schwerfälliger Dampfer mit einem einzigen Schornstein und einem Rumpf, der so oft geflickt worden war, dass er aussah wie die Hose eines Bettlers. Er hatte in Marseille Olivenöl und Tabak gelöscht und sollte mit einer Ladung Maschinenteilen nach Piräus zurückfahren, über das Mittelmeer, durch Gewässer, in denen italienische U-Boote jagten. Der Kapitän hieß Andreou. Er war ein entfernter Cousin von Nikos, dem Lehrer. Er hatte einen grauen Bart, der ihm bis zur Brust reichte, und trank Ouzo zum Frühstück, und er nahm Serafina und Joaquim mit, ohne Geld zu verlangen.
+
+«Mein Cousin sagt, ihr seid Hörer», sagte er auf Französisch, mit einem so dicken Akzent, dass Serafina zweimal nachfragen musste. «Er sagt, ihr könnt Dinge hören, die andere nicht hören.»
+
+«Ich höre Uhren», sagte Serafina. «Und Menschen.»
+
+Kapitän Andreou sah sie lange an. Dann lachte er, ein dröhnendes, rollendes Lachen, das aus dem Bauch kam.
+
+«Dann hör auf mein Schiff», sagte er. «Wenn es anfängt zu sterben, sag mir Bescheid.»
+
+Sie liefen am 14. November aus. Joaquim stand an der Reling, den Lederkoffer zwischen den Füßen, und sah zu, wie Marseille kleiner wurde. Die Dächer. Die Basilika Notre-Dame-de-la-Garde auf ihrem Hügel, mit der goldenen Madonna auf dem Turm, die die Seeleute die *Bonne Mère* nannten, die gute Mutter. Die Festung Saint-Jean.
+
+Und am Ende des Quai du Port, auf der obersten Stufe einer Steintreppe, eine einzelne Gestalt mit einem grünen Schal um den Hals.
+
+Sie hob nicht die Hand. Sie winkte nicht. Sie stand nur da.
+
+Serafina drehte sich nicht um. Sie wusste jetzt, warum man sich nicht umdrehte.
+
+Aber sie zählte. Sie zählte die Sekunden, bis die Gestalt am Kai im Dunst verschwand. Es waren dreihundertzwölf.
+
+So viele, dachte sie, wie Anna Schornsteine gezählt hatte, bevor sie anfing, Geschichten zu zählen.
+
+---
+
+Die Überfahrt dauerte neun Tage.
+
+Neun Tage, in denen Joaquim fast ununterbrochen seekrank war und in der Koje unter Deck lag, grün im Gesicht, und schwor, nie wieder einen Fuß auf ein Schiff zu setzen. Neun Tage, in denen Serafina an Deck saß, im Wind, und den Seeleuten zuhörte.
+
+Es waren Griechen, die meisten, von den Inseln. Von Chios und Andros und Kefalonia. Und ein paar Malteser und ein Ägypter aus Alexandria, der Moustafa hieß und der in der Kombüse kochte und Serafina jeden Abend eine Schale Linsensuppe brachte, mit Kreuzkümmel und Zitrone.
+
+Sie erzählten ihr ihre Geschichten. Wie alle Menschen ihr ihre Geschichten erzählten, wenn sie nur lange genug still dasaß. Ein alter Matrose aus Chios erzählte von seiner Frau, die er seit vier Jahren nicht gesehen hatte, weil er immer auf See war, und die ihm in jedem Hafen einen Brief schickte, in dem nur stand, wie hoch der Mastixbaum vor ihrem Haus gewachsen war. Ein junger Heizer aus Kefalonia erzählte von seinem Bruder, der jetzt in den Bergen von Epirus gegen die Italiener kämpfte, im Schnee, in Sandalen, weil es nicht genug Stiefel gab. Moustafa erzählte von Alexandria, von der Corniche am Meer, von den Kaffeehäusern, in denen Griechen und Italiener und Juden und Armenier und Araber nebeneinander saßen und Backgammon spielten und sich in sieben Sprachen beschimpften, und von seiner Tochter, die Lehrerin werden wollte.
+
+In der fünften Nacht, südlich von Sardinien, hörte Serafina das Schiff.
+
+Sie lag an Deck, unter einer Decke, und konnte nicht schlafen. Und plötzlich hörte sie etwas, das nicht in das Stampfen der Maschine gehörte. Ein Rhythmus darunter. Ein zweiter Herzschlag. Schneller. Leiser. Kälter.
+
+Sie stand auf und ging zur Brücke.
+
+Kapitän Andreou stand am Ruder, eine Flasche Ouzo in der Hand. Er sah sie an.
+
+«Da ist noch etwas», sagte Serafina. «Unter uns. Oder neben uns. Ein anderes Herz.»
+
+Der Kapitän sah sie lange an. Dann stellte er die Flasche ab, riss das Ruder herum und brüllte einen Befehl in den Maschinenraum. Die *Agia Eleni* legte sich schwer auf die Seite, ächzend, stöhnend, wie eine alte Frau, die sich umdreht.
+
+Eine Minute später sah Serafina es. Im Mondlicht, keine fünfzig Meter backbord, eine Linie aus weißem Schaum, die durch das schwarze Wasser zog. Schnell. Gerade. Und dann an ihnen vorbei.
+
+Ein Torpedo.
+
+Es traf nichts. Es verschwand in der Dunkelheit.
+
+Kapitän Andreou stand am Ruder und atmete schwer. Dann griff er nach der Flasche Ouzo und reichte sie Serafina.
+
+«Mein Cousin hatte recht», sagte er heiser. «Du hörst Dinge.»
+
+Serafina trank. Es brannte wie die Ginja in São Domingos.
+
+---
+
+Athen im Dezember 1940 klang wie eine Glocke, die nicht aufhört zu läuten.
+
+Die Stadt feierte. Nicht wie Lissabon im Juli 1936, mit Fahnen für die Generäle und Angst unter der Musik. Athen feierte wirklich. Die griechische Armee hatte die Italiener nicht nur aufgehalten. Sie hatte sie zurückgeschlagen. Über die Grenze, nach Albanien hinein, durch die Berge, durch den Schnee. Jeden Tag kamen Nachrichten von eroberten Städten mit Namen, die Serafina nicht aussprechen konnte. Korça. Pogradec. Argyrokastro. Und jedes Mal läuteten die Glocken, und die Menschen strömten auf den Syntagma-Platz und sangen, und die Kinder liefen durch die Straßen und riefen das eine Wort, mit dem alles angefangen hatte.
+
+*Ochi!*
+
+Nikos wohnte in der Plaka, dem alten Viertel am Fuß der Akropolis, in einer kleinen Wohnung im obersten Stock eines Hauses, das sich an den Felsen schmiegte wie ein Schwalbennest. Er war ein kleiner, rundlicher Mann von fünfzig Jahren, mit einer Glatze und einem grauen Schnurrbart und einer Brille, die er auf der Stirn trug und ständig suchte. Er unterrichtete Altgriechisch an einem Gymnasium in Kolonaki. Er konnte Homer auswendig, alle vierundzwanzig Gesänge der Ilias, und er zitierte daraus, wenn er aufgeregt war, und er war fast immer aufgeregt.
+
+Als Serafina und Joaquim an seiner Tür standen, nach neun Tagen auf See und einer Nacht im Zug von Piräus, starrte er sie an, als wären sie Gespenster.
+
+Dann umarmte er sie. Beide gleichzeitig. Er war so klein, dass er dafür auf die Zehenspitzen gehen musste.
+
+«*Hōs d'hot' an aspasios gē nēchomenoisi phanēē*», sagte er mit Tränen in den Augen, und dann, als er ihre verständnislosen Gesichter sah, auf Deutsch: «Wie willkommen den Schwimmenden das Land erscheint. Odyssee. Dreiundzwanzigster Gesang.» Er wischte sich die Augen. «Kommt herein. Kommt. Der Sender ist auf dem Dach.»
+
+---
+
+Der Sender stand auf dem Dach, zwischen Wäscheleinen und Blumentöpfen mit Basilikum und einem Taubenschlag, aus dem die Tauben verschwunden waren, weil man sie im Herbst gegessen hatte. Von dort oben sah man die Akropolis. So nah, dass man glaubte, die Säulen des Parthenon berühren zu können, wenn man nur die Hand ausstreckte. Im Licht des Abends glühten sie wie die Glut eines Feuers, das nie ganz erlosch.
+
+Joaquim sah den Sender an und seufzte.
+
+Es war ein Gerät aus dem Physiklabor des Gymnasiums, eine Versuchsanordnung für den Unterricht, mit offenen Röhren und einer Spule, die so falsch gewickelt war, dass Joaquim sich fragte, wie Nikos damit je Berlin erreicht hatte. Die Antenne hing zwischen zwei Blumentöpfen. Der Strom kam aus einem Kabel, das Nikos aus dem Treppenhaus abgezweigt hatte.
+
+«Wie lange sendest du?», fragte Joaquim.
+
+«So lange, bis ich fertig bin», sagte Nikos stolz.
+
+Joaquim schloss die Augen.
+
+«Ab heute», sagte er, «nie länger als vier Minuten.»
+
+---
+
+Sie brauchten den ganzen Winter.
+
+Joaquim baute den Sender um. Er baute eine neue Spule, eine richtige, so wie er sie in der Mühle hinter Benfica gebaut hatte, Windung für Windung. Er spannte die Antenne neu, durch die Wäscheleine auf dem Dach, so wie Anna es in Berlin getan hatte und Paul vor ihr. Er versteckte den Sender hinter einer losen Wandverkleidung in Nikos' Wohnung, in einem Hohlraum, in dem früher, sagte Nikos, ein Großvater während der Türkenzeit die Ikonen der Familie versteckt hatte.
+
+Und er baute Knoten.
+
+Nikos hatte Schüler. Dutzende. Sechzehn-, siebzehnjährige Jungen und Mädchen aus Kolonaki und Exarchia und Pangrati, die Homer lasen und Platon und die jetzt, im Krieg, Flugblätter verteilten und Verbandsmaterial sammelten und Socken strickten für die Soldaten in den Bergen von Epirus. Joaquim brachte ihnen bei, was er Núria beigebracht hatte, und Anna und Paul, und vor ihnen Serafina. Wie man zuhört. Wie man weitergibt. Wie man einen Peilwagen erkennt. Wie man nicht länger als vier Minuten sendet.
+
+Im Februar waren es sieben Knoten. In Athen, in Piräus, in Eleusis. Auf Ägina. In einem Kloster in den Bergen über Theben. Und einer in einem Dorf in Epirus, nicht weit von der Front, bei einem Arzt, der einmal Nikos' Schüler gewesen war und der in seiner Praxis zwischen den Verwundeten saß und nachts die Namen der Gefallenen sendete.
+
+Serafina hörte die Farben wachsen. Das Grün aus Athen wurde dichter, vielfältiger, wie ein Wald, der im Frühling austreibt. Hellgrün. Dunkelgrün. Olivgrün. Das silbrige Grün der Ölbäume.
+
+---
+
+Und dann kamen die Stimmen aus der Welt.
+
+Es begann mit einem Zufall. Oder mit dem, was Joaquim einen Zufall nannte und Serafina nicht.
+
+An einem Abend im Januar, als sie auf dem Dach in der Plaka saßen und auf der Frequenz der Häuser lauschten, kam ein Signal, das Serafina noch nie gehört hatte. Es war schwach, so schwach, dass Joaquim zuerst glaubte, es sei nur ein Echo, eine Spiegelung, ein Geist im Äther. Es kam von sehr weit her. Von so weit, dass es die halbe Erde umrundet haben musste.
+
+Es war eine Morsehand. Langsam. Zitternd. Alt.
+
+Und Serafina erkannte die Farbe, bevor sie das erste Wort entziffert hatte.
+
+Sie hatte sie nie gehört. Und doch kannte sie sie. Aus Annas Erzählungen. Aus den Frachtbüchern. Aus einem Eintrag in Joaquims winziger Schrift.
+
+Es war die Farbe von altem Wachs. Dunkelrot. Wie ein Siegel.
+
+*Hier Shanghai*, morste die zitternde Hand. Auf Deutsch. *Hongkew. Ein Freund hat mir seinen Sender geliehen. Ein Funkamateur. Ein Flüchtling aus Wien. Ich habe seit zwei Jahren versucht, euch zu finden.*
+
+Pause.
+
+*Ich bin ein Eintrag in euren Büchern. Ich wollte euch sagen, dass ich noch da bin.*
+
+Pause.
+
+*L. H.*
+
+Joaquim saß wie erstarrt.
+
+Serafina legte die Hand auf seinen Arm. Sie sah den Lederkoffer an, in dem die Abschrift des siebten Frachtbuchs lag. *Schiff: Berlin. Ladung: Ein Mensch. Bestimmung: Shanghai. Bemerkungen: Er ist da.*
+
+«Antworte ihm», sagte sie leise.
+
+Joaquim legte die Finger auf die Taste. Antónios Taste aus Messing, die Dona Rosa aus der Mühle gerettet hatte. Er morste, langsam, sorgfältig, damit die alte, zitternde Hand am anderen Ende der Welt ihn verstand.
+
+*Wir hören Sie, Dr. Hirsch. Sie sind da. Wir haben es aufgeschrieben.*
+
+---
+
+Danach kamen die anderen.
+
+Wie Wasser, das einen Weg gefunden hat. Wie Wurzeln, die durch Stein brechen.
+
+Aus Buenos Aires kam eine Stimme, die Serafina sofort erkannte. Ein galicischer Akzent, ein ungeschicktes Morsen, eine Farbe wie nasses Gras nach Regen. Es war der Funker aus der Casa de Campo. Der Junge, der auf der anderen Seite der Front gesessen und nach dem Namen eines Kanarienvogels gefragt hatte. Er war nach dem Krieg zu einem Onkel nach Argentinien gegangen. Er arbeitete in einer Radiofabrik in Avellaneda. Und er hatte die Frequenz nie vergessen.
+
+*Meine Mutter ist mitgekommen*, morste er. *Mit Pepín. Der Vogel lebt noch. Er singt jeden Morgen. Wie geht es Pepito?*
+
+Serafina wusste es nicht. Sie wusste nicht, ob die alte Frau aus Argüelles noch lebte. Ob der Vogel noch lebte. Ob das Haus noch stand.
+
+Sie antwortete trotzdem.
+
+*Pepito singt auch. Jeden Morgen. Für alle, die zuhören.*
+
+Joaquim sah sie an. Sie zuckte mit den Schultern.
+
+«Es ist eine Geschichte», sagte sie. «Und er braucht sie.»
+
+Aus Alexandria kam eine Stimme, warm und tief und braun wie Kaffee mit Kardamom. Ein Grieche aus der großen griechischen Gemeinde in Ägypten, ein Apotheker an der Rue Fouad, der ein Cousin von Kapitän Andreou war und ein Neffe von Nikos und, wie es schien, mit der halben Stadt verwandt. Er sendete Nachrichten aus der Wüste, wo die Briten gegen die Italiener kämpften. Und er sendete Grüße von Moustafa, dem Koch der *Agia Eleni*, dessen Tochter jetzt tatsächlich Lehrerin geworden war.
+
+Aus Algier kam die Stimme, die Lucien schon in Marseille erkannt hatte, die Stimme mit dem Französisch der Docker aus der Joliette. Aus Istanbul eine. Aus Haifa eine. Aus Kalkutta, für eine einzige Nacht, ein indischer Student, der in Cambridge studiert hatte und der nur einen Satz morste, *We hear you too*, und dann nie wieder.
+
+Und eines Nachts im Februar, aus Rio de Janeiro, eine Stimme, bei der Joaquim die Taste losließ, als hätte sie ihn verbrannt.
+
+Es war eine Männerstimme. Nicht gemorst. Gesprochen. Auf Portugiesisch. Mit einem Akzent aus Porto, aus dem Norden, rau und kräftig. Und doch nicht kräftig genug. Es war eine Stimme, die einmal wie eine Kirchenglocke geklungen hatte und jetzt klang wie eine Glocke mit einem Sprung.
+
+*Hier spricht jemand aus Rio. Ich habe von einem Freund in Lissabon gehört, dass es eine Frequenz gibt, auf der niemand spricht. Ich suche einen Mann. Er hat in Coimbra Physik studiert. Er hat in einem Keller Flugblätter gedruckt. Er heißt Joaquim.*
+
+Pause.
+
+*Ich habe ihn verraten. Vor dreizehn Jahren. In der dritten Nacht. Als sie mir das Wasser gaben.*
+
+Pause.
+
+*Ich will ihm nur sagen, dass es mir leid tut.*
+
+Joaquim saß regungslos. Seine Hände lagen auf dem Tisch, neben der Messingtaste. Sie zitterten nicht. Sie lagen nur da, sehr still, wie die Hände eines Menschen, der sich nicht mehr bewegen kann.
+
+Serafina sagte nichts. Sie wartete.
+
+Er saß lange so da. Fünf Minuten. Zehn. Die Stimme aus Rio wiederholte ihre Botschaft. Dann noch einmal. Dann wurde sie leiser, als würde sie aufgeben.
+
+Joaquim griff nach dem Mikrofon. Nicht nach der Taste. Nach dem Mikrofon.
+
+«Fernando», sagte er.
+
+Seine Stimme war rau und fremd, und sie brach in der Mitte, wie damals in der Werkstatt in der Rua da Prata, als er zum ersten Mal seit zwei Jahren ein Wort gesprochen hatte.
+
+Die Stimme in Rio verstummte.
+
+«Hier spricht Joaquim», sagte Joaquim. «Ich habe dir nie einen Vorwurf gemacht. Nicht einmal in den schlimmsten Nächten. Ich habe gesehen, wie du danach aussahst. Auf dem Gang.» Er holte Luft. «Du hast mir das Sprechen beigebracht. In dem Keller. Mit deinen Flugblättern. Das hast du mir gegeben. Das andere haben sie mir genommen. Nicht du.»
+
+Er legte das Mikrofon hin.
+
+Lange kam nichts. Nur Rauschen. Dann, aus Rio, ein einziger Satz, so leise, dass Serafina ihn kaum verstand.
+
+*Obrigado, Quim.*
+
+Danke, Quim.
+
+Joaquim stand auf. Er ging an den Rand des Daches, an die niedrige Mauer, hinter der die Plaka lag und darüber die Akropolis, die in der Nacht nur ein dunkler Schatten gegen die Sterne war. Er stand lange dort.
+
+Serafina ließ ihn.
+
+---
+
+«Wir haben es geschafft», sagte Joaquim eines Abends im März, als sie die neuesten Signale aus den verschiedenen Kontinenten in die Frachtbücher eintrugen. Shanghai. Buenos Aires. Alexandria. Rio. Kalkutta, für eine einzige Nacht. «Wir haben ein weltweites Netz geschaffen.»
+
+Serafina sah ihn an. «Das war nie das Ziel. Nie.»
+
+«Nein», sagte er. «Aber es ist das Ergebnis. Und ich... ich bin stolz darauf.»
+
+Sie saßen lange zusammen, auf dem Dach in der Plaka, zwischen den Blumentöpfen mit Basilikum, und sprachen über die Reise, die sie unternommen hatten. Über die Mühle hinter Benfica und Dona Rosa auf ihrem Schemel. Über die Olivenhaine von Elvas. Über die Keller von Madrid und den Heuboden der Familie Puig und den Steinmann auf dem Pass im Schnee. Über den Dachboden im Panier und Enzos Brille.
+
+Und sie wussten: Sie waren Teil von etwas Größerem. Etwas, das die Grenzen von Ländern, Kontinenten und Kulturen überwand.
+
+Die Kraft des Netzes lag nicht in der Technik. Nicht in der Sendeleistung, nicht in der Reichweite. Sie lag in den Geschichten. In den Menschen. In der Verbindung, die zwischen den Sendenden und den Empfangenden entstand.
+
+«Jede Geschichte ist ein Brückenstein», sagte Serafina. «Jedes Wort ist ein Verbindungsstück. Und wenn wir sie zusammensetzen, entsteht etwas... etwas Neues. Etwas, das keiner von uns allein geschaffen hätte.»
+
+Joaquim nickte. «Ein Netz. Ein Geflecht. Ein Gewebe.»
+
+Serafina spürte, wie sich etwas in ihr löste. Die Last. Die Verantwortung. Das Gefühl, dass alles von ihr abhing. Sie war nicht mehr die alleinige Erbin dieses Netzes. Sie war nur noch ein Teil davon. Eine von vielen.
+
+Sie griff in die Schürzentasche. Darin lag ein Brief. Er war vor zwei Wochen gekommen, über Lucien, über Zé, über Kapitän Andreou, über ein halbes Dutzend Hände. Ein Brief aus der Rua da Prata, mit Bleistift geschrieben, in der großen, ungelenken Schrift einer Frau aus dem Alentejo, die erst als Erwachsene lesen und schreiben gelernt hatte.
+
+Serafina hatte ihn hundertmal gelesen.
+
+*Die Uhren gehen. Alle zweiundvierzig. Ich ziehe sie jeden Abend auf. Von deinem Vater weiß ich nichts. Aber ich zähle weiter. Eine Frau aus Wien, die hier auf ein Schiff wartet, hat mir deinen Brief gebracht. Sie hat bei mir in der Küche gesessen und geweint. Ich habe ihr Feigenkuchen gegeben. Sie hat gesagt, er schmeckt nach Hoffnung. Ich habe gesagt, nein, er schmeckt nach Feigen. Aber man kann das eine mit dem anderen verwechseln. Zieh die Uhr auf. Siebzehn Mal.*
+
+*Deine Mãe.*
+
+«Und jetzt?», fragte Serafina. «Was kommt jetzt?»
+
+Joaquim sah sie an, dann das Radio hinter der losen Wandverkleidung, das ein ständiges Summen von sich gab, aber in diesem Summen waren Stimmen, Geschichten, Leben. Grün und Bernstein und Türkis und Dunkelrot wie ein Siegel.
+
+«Jetzt», sagte er, «beginnt das Netz, sein eigenes Leben zu führen.»
+
+---
+
+Am 6. April 1941, kurz nach fünf Uhr morgens, weckte sie das Grün aus Epirus.
+
+Es war der Arzt in dem Dorf nahe der Front. Seine Hand auf der Taste war ruhig. Viel zu ruhig. Die Ruhe eines Menschen, der weiß, dass er keine Zeit mehr hat, sich zu fürchten.
+
+*Die Deutschen. Aus Bulgarien. Mit Panzern. An der ganzen Grenze. Sie kommen nicht nach Epirus. Sie kommen nach Saloniki. Sie kommen nach Athen.*
+
+Serafina stand auf dem Dach in der Plaka, im ersten grauen Licht, den Kopfhörer auf den Ohren. Neben ihr Joaquim. Hinter ihr Nikos, im Schlafanzug, mit der Brille auf der Stirn, die er nicht suchte.
+
+Über der Akropolis stieg die Sonne auf. Die Säulen des Parthenon glühten. Und unten in der Stadt begannen die Glocken zu läuten.
+
+Aber diesmal läuteten sie nicht für einen Sieg.
+
+Nikos sagte etwas auf Griechisch. Leise. Ein Vers. Serafina verstand ihn nicht. Sie fragte nicht, was er bedeutete.
+
+Sie zog die Taschenuhr ihres Großvaters aus der Schürze. Sie zog sie auf. Siebzehn Umdrehungen. Sie hielt sie ans Ohr.
+
+Sie tickte.
+
+Irgendwo, am anderen Ende der Straße aus Wasser, in einer Stadt am Mittelmeer, stand jetzt vielleicht ein junger Mann mit einem grünen Schal um den Hals auf der obersten Stufe einer Steintreppe und zählte die Boote, die hinausfuhren.
+
+*Ich zähle mit*, dachte Serafina. *Von dort, wo ich bin.*
 
 ---
 
