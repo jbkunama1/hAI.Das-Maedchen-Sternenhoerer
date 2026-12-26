@@ -765,6 +765,64 @@ Wo war der Kasten?
 
 ---
 
+Im Liceu merkte man es zuerst an den Stühlen.
+
+Serafina ging seit drei Jahren in das Mädchengymnasium oberhalb des Chiado, eine halbe Stunde zu Fuß von der Rua da Prata, den Hügel hinauf, an den Buchhandlungen vorbei, deren Schaufenster ihr Vater immer langsamer passiert hatte als jedes andere. Sie saß in der dritten Reihe am Fenster. Neben ihr hatte seit dem ersten Schultag Teresa Barros gesessen, die Tochter eines Notars aus der Lapa, die Zöpfe trug, nach Orangenblüten roch und in Mathematik bei Serafina abschrieb.
+
+Am Montag nach der Verhaftung saß Teresa in der fünften Reihe.
+
+Niemand hatte etwas gesagt. Niemand würde etwas sagen. Der Stuhl neben Serafina war einfach leer, und als die Lehrerin für Portugiesisch, Dona Graça, hereinkam, eine hagere Frau mit einem Kneifer an einer Silberkette, sah sie den leeren Stuhl an, dann Teresa in der fünften Reihe, dann Serafina, und sagte nichts. Sie schlug das Buch auf. Camões. *Os Lusíadas*, der dritte Gesang. Inês de Castro, die Königin, die erst nach ihrem Tod gekrönt wurde.
+
+Serafina hörte den ganzen Vormittag nichts von dem, was Dona Graça sagte. Sie hörte Teresa. Sie hörte, wie Teresa in der fünften Reihe saß und sich schämte, und wie sie sich zugleich dafür schämte, dass sie sich schämte, und wie unter beidem etwas lag, das noch tiefer war und kälter: Angst. Nicht vor Serafina. Vor dem Vater, dem Notar, der am Sonntagabend beim Essen gesagt hatte, man setze sich nicht neben die Tochter eines Mannes, den die Polizei geholt hat. Man wisse nie, wer zusieht.
+
+Serafina hatte das noch nie so deutlich gehört. Nicht die Worte, die Teresa dachte. Das, was darunter lag. Es war, als hätte sich in der Nacht der Verhaftung eine Tür in ihr geöffnet, die vorher nur einen Spalt weit offen gewesen war, und jetzt kam alles herein, ob sie wollte oder nicht.
+
+In der Pause stand sie allein am Brunnen im Hof. Die anderen Mädchen standen in Gruppen, wie immer, und sie sprachen nicht über sie, das hörte Serafina auch. Sie sprachen über einen Film mit Leitão de Barros, über ein Kleid, über einen Jungen aus dem Liceu Camões. Sie sprachen über alles, nur nicht über die Lücke am Brunnen.
+
+Das war schlimmer, dachte Serafina, als wenn sie geflüstert hätten.
+
+Nach der letzten Stunde rief Dona Graça sie zu sich.
+
+Das Klassenzimmer war leer. Durch die hohen Fenster fiel das Licht des Spätnachmittags, gelb und schräg, auf die Bänke, auf die Tafel, auf die Landkarte des portugiesischen Weltreichs, die an der Wand hing, mit Angola und Moçambique in Rosa, als gehörten sie ins Wohnzimmer. Dona Graça saß hinter dem Pult und putzte ihren Kneifer.
+
+«Setz dich, Varela.»
+
+Serafina setzte sich in die erste Reihe.
+
+«Ich kannte deinen Großvater», sagte Dona Graça, ohne aufzusehen. «Er hat die Uhr meines Vaters repariert. Neunzehnhundertzwölf. Eine Taschenuhr aus Genf, die niemand sonst in Lissabon aufmachen wollte, weil sie ein Federhaus hatte, das keiner kannte. Dein Großvater hat drei Wochen daran gearbeitet und nur das Material berechnet.» Sie setzte den Kneifer wieder auf. «Mein Vater hat gesagt, das sei der ehrlichste Mann in der Baixa.»
+
+Serafina wusste nicht, was sie sagen sollte.
+
+«Ich kann nichts für dich tun», sagte Dona Graça. «Das musst du wissen. Wenn ich etwas für dich tue, bin ich nächste Woche nicht mehr hier, und dann kann ich auch für die anderen nichts mehr tun.» Sie schob ein Buch über das Pult. Es war eine alte, abgegriffene Ausgabe der *Lusíadas*, mit einem Lesebändchen aus grüner Seide. «Aber ich kann dir ein Buch leihen. Das ist erlaubt. Bücher leihen ist noch erlaubt.»
+
+Serafina nahm es. Es war schwer und roch nach Staub und Lavendel.
+
+«Lies den neunten Gesang», sagte Dona Graça. «Die Insel der Liebe. Die Männer haben ihn immer für den unanständigsten gehalten. Ich halte ihn für den tröstlichsten. Es ist die Stelle, an der die Seeleute nach all dem Elend endlich an Land kommen und jemand auf sie wartet.» Sie stand auf. «Und Varela?»
+
+«Ja, Dona Graça?»
+
+«Setz dich morgen wieder ans Fenster. In die dritte Reihe. Genau dorthin, wo du immer gesessen hast.» Sie nahm ihre Tasche. «Wer seinen Platz aufgibt, bekommt ihn nicht zurück. Das ist die einzige Regel, die ich in vierzig Jahren gelernt habe.»
+
+Serafina setzte sich am nächsten Morgen in die dritte Reihe am Fenster. Der Stuhl neben ihr blieb leer, den ganzen November über.
+
+Im Dezember, an einem Regentag, an dem niemand in den Hof ging, setzte sich Teresa Barros für eine Stunde wieder neben sie. Sie sagte nichts. Sie schrieb nicht ab. Sie saß nur da, eine Stunde lang, Mathematik, Bruchrechnung, und als es klingelte, stand sie auf und ging zurück in die fünfte Reihe.
+
+Serafina hörte, was Teresa in dieser Stunde gedacht hatte. Es war nur ein Satz, immer wieder, wie eine Uhr, die tickt:
+
+*Es tut mir leid. Es tut mir leid. Es tut mir leid.*
+
+Am Abend, als ihre Mutter die zweiundvierzig Uhren aufzog, eine nach der anderen, wie jeden Abend seit der Nacht im Oktober, stand Serafina neben ihr und hielt die Lampe. Es war das erste Mal, dass sie dabei half. Die Mutter zeigte ihr, wie man den Schlüssel ansetzt, ohne das Zifferblatt zu verkratzen. Wie man spürt, wann die Feder genug hat. Wie man bei der Standuhr aus Porto das Gewicht hochzieht, langsam, damit die Kette nicht springt.
+
+«Dein Vater hat gesagt, die Standuhr geht langsam», sagte die Mutter. «Ich habe ihm nie geglaubt. Ich habe gedacht, alle anderen gehen zu schnell.»
+
+Serafina lachte, zum ersten Mal seit Wochen. Die Mutter sah sie überrascht an, und dann lachte sie auch, leise, mit der Hand vor dem Mund, als dürfe man in diesem Haus nicht mehr lachen.
+
+Später, im Bett, schlug Serafina Dona Graças Buch auf, beim grünen Lesebändchen, und las den neunten Gesang. Sie verstand nicht alles. Aber sie verstand die Stelle, an der die Seeleute an Land kommen, nach all dem Elend, und jemand auf sie wartet.
+
+Sie las sie dreimal. Dann legte sie das Buch unter das Kopfkissen, neben die Taschenuhr des Großvaters, und schlief ein.
+
+---
+
 Die Antwort kam im Dezember, und sie kam von einer Uhr.
 
 Es war eine kalte Nacht, kurz vor Weihnachten. Die Stadt war geschmückt, so gut es ging in einem Jahr, in dem es wenig zu feiern gab. In den Fenstern der Baixa standen Krippen mit kleinen Tonfiguren, und auf der Praça do Comércio verkauften Händler geröstete Kastanien aus rußigen Blechöfen, deren Rauch süß und bitter in den Gassen hing.
@@ -1681,6 +1739,78 @@ Joaquim sah auf, und für einen Moment wich die Müdigkeit aus seinem Gesicht, a
 
 ---
 
+Die Röhren fanden sie auf der Feira da Ladra.
+
+Der Diebesmarkt lag hinter São Vicente de Fora, auf dem Campo de Santa Clara, und er fand dienstags und samstags statt, seit Menschengedenken, sagten die Leute in der Alfama, seit dem Erdbeben, als die Lissabonner die Trümmer ihrer Häuser auf die Straße gelegt und verkauft hatten, was das Feuer übrig gelassen hatte. Jetzt lagen dort auf Decken und Zeitungspapier ausgebreitet alte Schuhe, verbogene Löffel, Heiligenbilder, Grammophontrichter, Uniformknöpfe aus dem Krieg in Flandern, Zähne von Pferden, Puppenköpfe ohne Körper, Körper ohne Köpfe. Und, wenn man wusste, wo man suchen musste, Radioteile.
+
+Joaquim wusste es.
+
+Er ging mit Serafina an einem Samstag im Februar hin, früh, als die Händler noch ihre Decken ausbreiteten. Er trug den abgetragenen Mantel und einen Hut, den Serafina noch nie an ihm gesehen hatte, und er ging leicht gebückt, wie ein alter Mann. Sie trug den Korb ihrer Mutter, als ginge sie zum Markt.
+
+«Wir sind Vater und Tochter», sagte er auf dem Weg den Hügel hinauf. «Ich bin pensionierter Telegrafist. Du hilfst mir beim Einkaufen. Ich sammle alte Röhren, weil ich ein Narr bin, der nichts anderes mehr hat.»
+
+«Bist du das?», fragte Serafina.
+
+«Was?»
+
+«Ein Narr, der nichts anderes mehr hat.»
+
+Joaquim sah sie von der Seite an, unter der Krempe des fremden Hutes, und sagte nichts. Aber Serafina hörte die Antwort trotzdem, und sie war nicht so traurig, wie sie gedacht hatte.
+
+Der Händler, den Joaquim suchte, hatte seinen Stand ganz hinten, an der Mauer des Klosters, unter einer Plane, die einmal ein Segel gewesen war. Er war ein kleiner, krummer Mann mit einem Auge, das immer zur Seite sah, und er hieß Senhor Abílio, und vor ihm auf einer Militärdecke lagen in ordentlichen Reihen Spulen, Drähte, Kondensatoren, Widerstände, Lautsprechermembranen und, ganz am Rand, in einer Zigarrenkiste in Holzwolle gebettet, sechs Röhren.
+
+Joaquim beugte sich über die Kiste, nahm eine Röhre heraus und hielt sie gegen das Licht. Serafina sah, wie seine Hände ruhig wurden. Es war dieselbe Ruhe, die die Hände ihres Vaters gehabt hatten, wenn er ein Uhrwerk öffnete.
+
+«Telefunken», sagte er leise. «RE 134. Woher haben Sie die?»
+
+Senhor Abílio zuckte die Schultern. «Ein Schiff. Ein Deutscher. Er brauchte Geld für eine Frau in der Rua do Norte.» Sein schiefes Auge wanderte über Serafina. «Ist das Ihre Tochter?»
+
+«Ja», sagte Joaquim.
+
+«Sie sieht Ihnen nicht ähnlich.»
+
+«Sie sieht ihrer Mutter ähnlich», sagte Joaquim. «Gott hab sie selig.»
+
+Senhor Abílio bekreuzigte sich mechanisch. Dann nannte er einen Preis, der zu hoch war, und Joaquim nannte einen, der zu niedrig war, und sie handelten, eine Viertelstunde lang, mit großer Ernsthaftigkeit, wie zwei Männer, die beide wussten, dass das Handeln wichtiger war als der Preis. Serafina stand daneben und hörte zu. Nicht den Worten. Senhor Abílio.
+
+Er war kein schlechter Mann. Er war ein Mann, der in Afrika gewesen war, in Angola, im Krieg, als junger Soldat, und dort sein Auge verloren hatte und den Glauben an fast alles. Er lebte allein in einem Zimmer in der Rua dos Remédios mit einer Katze. Er verkaufte an jeden. Er verkaufte auch an Männer in Gabardinemänteln, wenn sie nach etwas fragten. Und er erzählte ihnen, wenn sie fragten, wer bei ihm gekauft hatte.
+
+Serafina zupfte Joaquim am Ärmel.
+
+«Pai», sagte sie, und das Wort fühlte sich fremd an in ihrem Mund, falsch und richtig zugleich. «Die Mãe hat gesagt, wir sollen Kohl mitbringen. Und wir sind spät.»
+
+Joaquim sah sie an. Er verstand sofort. Er kaufte zwei Röhren, nicht sechs, zum zweithöchsten Preis, den Senhor Abílio genannt hatte, und ein Bündel Draht, das er nicht brauchte, und dann gingen sie, langsam, wie ein alter Mann und seine Tochter, zwischen den Decken hindurch zum Ausgang.
+
+«Was war?», fragte er, als sie die Treppen zur Alfama hinuntergingen.
+
+«Er redet», sagte Serafina. «Mit allen. Auch mit denen, die fragen.»
+
+Joaquim blieb stehen. Er sah zurück, hinauf zur Mauer des Klosters, wo die Segelplane im Wind flatterte.
+
+«Woher weißt du das?»
+
+«Ich weiß es nicht», sagte sie. «Ich höre es.»
+
+Er sah sie lange an. Dann nahm er den fremden Hut ab und fuhr sich mit der Hand durch das Haar.
+
+«Die anderen vier Röhren», sagte er, «hätten wir gebraucht.»
+
+«Wir finden andere», sagte Serafina. «Bei jemandem, der nicht redet.»
+
+Sie fanden sie drei Wochen später, bei einem Schiffsfunker auf einem Frachter aus Hamburg, der im Hafen von Alcântara lag, über einen Mann, den Joaquim aus Coimbra kannte. Der Schiffsfunker redete nicht. Er sprach kein Wort Portugiesisch, und er verlangte nichts als eine Flasche Medronho und das Versprechen, dass die Röhren nie für die Deutschen arbeiten würden. Joaquim gab ihm beides.
+
+Am Abend schob Serafina den Kinderwagen mit den Röhren den Feldweg hinauf zur Mühle, unter alten Kartoffelsäcken, und Dona Rosa saß vor ihrem Haus mit dem Hund ohne Zähne und sah ihnen nach, mit ihren trüben Augen, die mehr sahen, als sie zugab.
+
+«Was mahlt ihr heute?», rief sie.
+
+«Glas», rief Serafina zurück.
+
+Dona Rosa lachte, ein trockenes, knarrendes Lachen wie eine Tür, die man lange nicht geöffnet hat.
+
+«Glas», sagte sie zu ihrem Hund. «Sie mahlen Glas. Und der Wind ist nicht einmal da.»
+
+---
+
 In der Woche darauf war der Sender fertig.
 
 Er stand in der kleinen Kammer unter dem Dach, auf einer Kiste, die einmal Mehlsäcke enthalten hatte. Er sah nicht aus wie ein Sender. Er sah aus wie ein Haufen Kram, den jemand auf eine Kiste gestellt und vergessen hatte. Drei Röhren, die in einem offenen Holzrahmen steckten. Zwei große Spulen aus glänzendem Kupfer, eine davon so dick wie Serafinas Handgelenk. Ein Gewirr von Drähten, das zu den beiden Akkumulatoren auf dem Boden führte und durch ein Loch in der Wand hinaus zur Welle der Flügel. Ein Mikrofon, das Joaquim aus dem Hörer eines alten Telefons gebaut hatte. Und eine Morsetaste aus Messing, dieselbe, die Serafina unter dem Deckel des Radios in der Werkstatt ihres Vaters gesehen hatte, in jener Nacht im Oktober.
@@ -1880,6 +2010,64 @@ Maria Varela nickte, langsam, als hätte sie genau diese Antwort erwartet. Sie z
 Sie ging zur Tür. Dort blieb sie stehen.
 
 «Und grüß Dona Amélia von mir», sagte sie. «Oder Dona Luísa. Oder wie auch immer der junge Mann heißt, der so schön mit Namen umgehen kann.»
+
+---
+
+In der Nacht des heiligen Antonius, vom 12. auf den 13. Juni, ging Serafina mit ihrer Mutter in die Alfama.
+
+Es war das erste Mal seit dem Oktober, dass Maria Varela abends das Haus verließ. Sie hatte es nicht gewollt. Sie hatte den ganzen Nachmittag gesagt, sie habe zu tun, die Uhr des Senhor Mendonça müsse bis Freitag fertig sein, die Feder in der Wanduhr aus Braga klemme, und überhaupt, was solle sie auf einem Fest. Aber Serafina hatte nicht nachgegeben. Sie hatte ihr das gute Kleid hingelegt, das dunkelblaue mit dem weißen Kragen, das die Mutter seit dem Sommer 1934 nicht mehr angezogen hatte, und dann hatte sie sich an die Tür gestellt und gewartet.
+
+«Du bist genau wie er», hatte die Mutter gesagt. «Er hat auch immer an der Tür gewartet, bis ich nachgab.»
+
+Die Alfama brannte. Nicht wirklich, aber es sah so aus: In jeder Gasse hingen Girlanden aus buntem Papier zwischen den Häusern, in jedem Fenster standen Töpfe mit Basilikum, *manjericos*, mit kleinen Papiernelken und Zetteln, auf denen Liebesverse standen. An jeder Ecke stand ein Grill aus einem halben Ölfass, und darauf lagen Sardinen, Hunderte, Tausende, und der Rauch stieg zwischen den Girlanden auf und mischte sich mit dem Duft von Basilikum und Wein und dem Geruch des Flusses, der von unten heraufkam. Aus jeder Taberna kam Musik. Fado, ein Akkordeon, ein Lied über den Heiligen, der die Mädchen verheiratet.
+
+Und überall waren Menschen. Mehr Menschen, als Serafina je in einer Gasse gesehen hatte. Sie drängten sich die Treppen hinauf und hinunter, sie tanzten auf den kleinen Plätzen, sie saßen auf den Stufen der Kirchen und aßen Sardinen auf Brotscheiben, mit den Fingern, das Fett lief ihnen über das Kinn. Und ihre Geschichten.
+
+Serafina blieb auf der Treppe zum Largo de São Miguel stehen und hielt sich am Geländer fest.
+
+Es war zu viel. Sie hörte sie alle. Die alte Frau, die zum fünfzigsten Mal zum Fest ging und an ihren ersten Tanz dachte, mit einem Matrosen, der nie zurückgekommen war. Der junge Mann, der einem Mädchen ein Basilikumtöpfchen schenken wollte und sich nicht traute. Der Fischer, der an das Boot dachte, das er im Winter verloren hatte. Das Kind, das zu viel gegessen hatte. Der Polizist am Rand des Platzes, in Uniform, der eigentlich hier war, um aufzupassen, und der an seine Frau dachte, die schwanger war, und an das Geld, das nicht reichte. Der Mann im Gabardinemantel neben ihm, der nicht an seine Frau dachte.
+
+Es waren Hunderte. Es waren Tausende. Sie kamen alle auf einmal, wie eine Welle, und Serafina hatte keinen Damm dagegen.
+
+Die Mutter merkte es. Sie nahm sie am Arm und zog sie aus dem Gedränge, in eine schmale Gasse hinter der Kirche, wo nur eine einzige Laterne brannte und eine Katze auf einer Mauer saß.
+
+«Was ist?», fragte sie. «Ist dir schlecht?»
+
+Serafina schüttelte den Kopf. Sie wusste nicht, wie sie es erklären sollte. Sie hatte es noch nie jemandem erklärt, nicht einmal Joaquim, nicht richtig.
+
+«Es ist laut», sagte sie schließlich.
+
+Die Mutter sah sie an, lange, im Licht der einen Laterne. Dann setzte sie sich auf eine Stufe und zog Serafina neben sich.
+
+«Dein Vater», sagte sie, «hat das auch gesagt. Auf diesem Fest. Neunzehnhundertsechzehn. Da waren wir noch nicht verheiratet. Er stand mitten auf dem Largo do Chafariz de Dentro, und auf einmal wurde er ganz weiß und sagte: Maria, es ist so laut. Und ich habe gelacht, weil ich dachte, er meint die Musik.» Sie strich sich eine Haarsträhne aus der Stirn. «Er meinte nicht die Musik.»
+
+Serafina starrte sie an.
+
+«Er hat nie darüber gesprochen», sagte die Mutter. «Nicht richtig. Er hat nur gesagt, er höre manchmal mehr, als gut für ihn sei. Und dass er deshalb Uhrmacher geworden sei. Weil eine Uhr nur eine einzige Geschichte erzählt, und immer dieselbe.» Sie lächelte, und es war ein trauriges Lächeln. «Ich habe nie gefragt, was er damit meinte. Ich hatte Angst vor der Antwort. Und jetzt kann ich nicht mehr fragen.»
+
+Serafina sagte nichts. In ihrem Kopf drehte sich etwas, langsam, wie die Zahnräder einer Uhr, die sich nach langer Zeit wieder bewegen.
+
+«Du hörst es auch», sagte die Mutter. Es war keine Frage.
+
+«Ja», flüsterte Serafina.
+
+Die Mutter nickte. Sie nahm Serafinas Hand und hielt sie, und so saßen sie auf der Stufe in der dunklen Gasse, während einen Steinwurf entfernt die ganze Alfama sang und tanzte und Sardinen aß.
+
+«Weißt du, was er dann gemacht hat?», sagte die Mutter nach einer Weile. «Auf dem Fest, 1916? Er hat mich in eine Gasse gezogen, so wie diese. Und er hat gesagt: Wenn es zu laut wird, Maria, dann hör nur auf eine Stimme. Nur auf eine. Und alle anderen werden leiser.»
+
+«Auf welche?»
+
+Die Mutter lachte leise. «Auf meine. Er hat gesagt, auf meine.» Sie stand auf und zog Serafina mit hoch. «Komm. Ich habe Hunger. Und es ist das Fest des Heiligen, und meine Tochter hat noch keine Sardine gegessen.»
+
+Sie gingen zurück auf den Platz. Es war immer noch laut. Aber Serafina hielt die Hand ihrer Mutter fest, und sie hörte nur auf ihre Stimme, die mit einem Sardinenverkäufer um den Preis stritt, und die anderen Stimmen wurden leiser. Nicht still. Nur leiser. Wie das Rauschen in einem Empfänger, wenn man die richtige Frequenz gefunden hat.
+
+Sie aßen Sardinen auf Brot, mit den Fingern, auf den Stufen von São Miguel, und das Fett lief ihnen über das Kinn, und die Mutter lachte, zum ersten Mal seit Oktober, laut und ohne die Hand vor dem Mund.
+
+Auf dem Heimweg, als sie durch die Rua dos Remédios gingen, hinunter zum Fluss, kaufte die Mutter an einem Stand ein kleines Basilikumtöpfchen mit einer roten Papiernelke. Auf dem Zettel stand ein Vers, den Serafina im Schein einer Laterne las:
+
+*Ich habe dir mein Herz geschickt / in einem Topf mit Basilikum. / Wenn du es nicht zurückschickst, / weiß ich, dass du es behalten hast.*
+
+Die Mutter stellte den Topf in der Rua da Prata auf die Werkbank des Vaters, neben das offene Uhrwerk des Senhor Mendonça, und goss ihn jeden Morgen. Das Basilikum hielt bis in den Oktober.
 
 ---
 
@@ -2296,6 +2484,80 @@ Doch es kam nichts. Nur die Straßenbahn. Das Grammophon. Die Männer im Biergar
 Anna saß bis zum Morgengrauen auf dem Dachboden. Dann ging sie hinunter in die Wohnung, wusch sich das Gesicht, zog ihr graues Kostüm an und fuhr mit der S-Bahn nach Dahlem, ins Archiv, wo sie pünktlich um acht Uhr ihre Stempelkarte in die Uhr am Eingang steckte.
 
 Sie kam nie zu spät. Nicht einmal an diesem Tag.
+
+---
+
+Die Großmutter war taub. Das wusste jeder im Haus in der Kastanienallee.
+
+Sie war taub seit dem Winter 1918, seit dem Tag, an dem der Brief vom Regiment gekommen war, mit der Nachricht, dass ihr Sohn, Annas Vater, bei Cambrai gefallen sei. So erzählte man es sich im Treppenhaus. Die alte Frau Brenner habe den Brief gelesen, sich hingesetzt und von diesem Tag an nichts mehr gehört. Man müsse laut mit ihr sprechen, sehr laut, und selbst dann verstehe sie nur die Hälfte.
+
+Anna wusste es besser. Aber Anna sagte es niemandem.
+
+Am Sonntag nach der Nacht, in der sie zum ersten Mal die Stimme aus Lissabon gehört hatte, saßen sie mittags in der Küche, die Großmutter und sie, wie jeden Sonntag. Es gab Kartoffeln mit Quark und Leinöl, weil Fleisch zu teuer war, und die Großmutter aß langsam, mit der Gabel in der linken Hand, weil die rechte seit Jahren zitterte. Das Radio auf dem Küchenbuffet, ein Volksempfänger, den Paul im Frühjahr 1934 von seinem ersten Lohn gekauft hatte, bevor er gehen musste, lief leise. Ein Sprecher verlas etwas über den Reichsparteitag, der im September in Nürnberg stattfinden sollte, über die Fahnen, über den Jubel.
+
+«Mach das aus», sagte die Großmutter.
+
+Sie sagte es leise. Ganz leise, so leise, dass niemand, der taub war, es hätte hören können.
+
+Anna stand auf und drehte den Knopf. Der Sprecher verstummte.
+
+«Du warst wieder oben», sagte die Großmutter, ohne aufzusehen. «Heute Nacht.»
+
+Anna setzte sich wieder. «Ja.»
+
+«Ich habe dich auf der Treppe gehört. Die vierte Stufe knarrt. Du musst die vierte Stufe auslassen. Paul hat sie immer ausgelassen.»
+
+«Ich weiß, Oma.»
+
+Die Großmutter legte die Gabel hin. Sie sah Anna an, mit diesen hellen, wässrigen Augen, die so viel sahen, und Anna dachte, nicht zum ersten Mal, dass es ein Fehler war, die Großmutter für alt zu halten. Sie war nicht alt. Sie war nur müde. Das war etwas anderes.
+
+«Hast du ihn gehört?», fragte die Großmutter. «Paul?»
+
+«Nein. Jemand anderen.»
+
+«Wen?»
+
+Anna zögerte. Dann erzählte sie es. Von der Stimme aus Lissabon. Von dem Mädchen, das von seinem Vater erzählt hatte, von seinen Händen, von den Sardinen, vom Summen. Von dem Satz, den sie selbst in den Äther zurückgeschickt hatte, ohne genau zu wissen, warum: Ich sehe das Licht am Horizont.
+
+Die Großmutter hörte zu, ohne zu unterbrechen. Als Anna fertig war, nahm sie die Gabel wieder in die Hand und aß weiter.
+
+«Du weißt, warum ich taub bin», sagte sie dann. Wieder ganz leise.
+
+«Wegen Papa. Wegen des Briefs.»
+
+Die Großmutter schüttelte den Kopf. «Das erzählen die Leute. Weil es eine schöne Geschichte ist. Eine Mutter, die vor Kummer taub wird.» Sie lächelte dünn. «Nein, Kind. Ich bin taub geworden, weil ich gemerkt habe, was die Leute sagen, wenn sie denken, man hört sie nicht. Im Treppenhaus. Beim Kaufmann. Bei der Fürsorge, als ich die Witwenrente beantragt habe. Sie sagen alles, Anna. Alles. Man muss nur taub sein.»
+
+Anna starrte sie an.
+
+«Frau Krause», sagte die Großmutter, «hat vorgestern im Treppenhaus zu dem Herrn vom Blockdienst gesagt, dass die Brenners ihr nicht geheuer sind. Dass der Junge weg ist, und keiner weiß, wohin. Dass das Mädchen nachts auf den Dachboden geht. Sie hat es direkt vor mir gesagt. Ich stand mit dem Einkaufsnetz zwei Stufen über ihr.» Sie schob sich ein Stück Kartoffel in den Mund und kaute. «Sie hat mich angelächelt dabei. Und laut gefragt, ob es mir gut geht. Ganz laut. Und ich habe gesagt: Wie bitte?»
+
+Anna spürte, wie ihr das Blut aus dem Gesicht wich.
+
+«Was hat der Mann gesagt?»
+
+«Er hat gesagt, er werde ein Auge darauf haben.» Die Großmutter wischte sich mit der Serviette über den Mund. «Er hat nicht gesagt, wann.»
+
+Sie saßen lange schweigend am Küchentisch. Draußen auf dem Hof schlug jemand Teppiche aus, und das Geräusch hallte zwischen den Hinterhäusern wie Schüsse. Anna dachte an den Empfänger unter den Dachbalken, an die Mappe in Pauls Werkzeugkoffer, an die Stimme aus Lissabon.
+
+«Ich sollte aufhören», sagte sie.
+
+«Ja», sagte die Großmutter. «Das solltest du.»
+
+«Wirst du mir sagen, dass ich aufhören muss?»
+
+Die Großmutter sah sie an. Dann stand sie auf, nahm die beiden Teller, trug sie zum Spülstein und ließ Wasser einlaufen. Mit dem Rücken zu Anna, ganz leise, sagte sie:
+
+«Dein Großvater war Setzer bei der *Vorwärts*-Druckerei. Neunzehnhundertacht haben sie ihn verhaftet, weil er ein Flugblatt gesetzt hatte, das er nicht hätte setzen sollen. Sechs Monate Moabit. Als er herauskam, habe ich ihm gesagt, dass er aufhören muss. Er hat aufgehört.» Sie drehte das Wasser ab. «Er war ein guter Mann. Er war ein glücklicher Mann. Und er hat bis zu seinem Tod jeden Abend am Fenster gestanden und auf die Straße gesehen, als warte er auf etwas, das nicht kam.»
+
+Sie trocknete sich die Hände an der Schürze ab und drehte sich um.
+
+«Ich sage dir nicht, dass du aufhören musst, Anna. Ich sage dir, dass du die vierte Stufe auslassen sollst.»
+
+Von diesem Sonntag an ging Anna nur noch donnerstags und sonntags auf den Dachboden, nie zweimal hintereinander zur selben Zeit, und sie ließ die vierte Stufe aus. Und an den Abenden, an denen sie oben war, saß die Großmutter unten in der Küche am offenen Fenster zum Treppenhaus, mit einer Strickarbeit auf dem Schoß und dem Radio auf voller Lautstärke, wie es eine alte, taube Frau tut, und hörte jeden Schritt auf der Treppe.
+
+Wenn jemand kam, ließ sie eine Stricknadel fallen. Auf den Steinboden. Es klang hell und scharf bis unter das Dach.
+
+In den Jahren danach fiel die Nadel elf Mal.
 
 ---
 
@@ -4031,6 +4293,60 @@ Er sah auf das Meer hinaus, auf die Hafeneinfahrt, auf die Stelle, an der das Bl
 
 ---
 
+Am Sonntag darauf nahm Lucien sie mit nach Aubagne.
+
+Sie fuhren mit der kleinen Bahn, die vom Bahnhof Noailles aus durch das Tal der Huveaune nach Osten kroch, an Fabriken vorbei, an Gemüsegärten, an weißen Kalkhängen, die in der Novembersonne so hell waren, dass Serafina die Augen zusammenkneifen musste. Lucien saß ihr gegenüber, die Mütze auf den Knien, und sah aus dem Fenster. Er war still, stiller als sonst, und Serafina hörte, dass er sich fürchtete. Nicht vor etwas Großem. Vor etwas Kleinem, Altem, das er seit Jahren mit sich herumtrug.
+
+«Sie wird dich ausfragen», sagte er, als der Zug in Aubagne hielt. «Über alles. Woher du kommst, was dein Vater macht, ob du kochen kannst. Du musst nicht antworten.»
+
+«Ich kann nicht kochen», sagte Serafina.
+
+Lucien lachte. «Dann sag ihr das gleich. Dann hat sie etwas, das sie dir beibringen kann. Das mag sie.»
+
+Die Mutter wohnte in einem schmalen Haus am Rand der Altstadt, unter dem Uhrturm, mit grünen Fensterläden und einem Feigenbaum im Hof, dessen Blätter schon gelb wurden. Sie war klein, kleiner als Serafina, mit weißem Haar, das sie zu einem festen Knoten gebunden trug, und Händen, die rot und rissig waren vom Wasser. Sie hatte dreißig Jahre lang Fischernetze geflickt, im Alten Hafen, bevor sie zu ihrer Schwester nach Aubagne gezogen war. Jetzt formte sie Santons, die kleinen Krippenfiguren aus Ton, für die Weihnachtsmärkte, und überall im Haus standen sie, auf den Fensterbänken, auf dem Kaminsims, in Reihen auf dem Küchentisch zum Trocknen: Hirten, Fischer, Bäckerinnen, Engel, ein Scherenschleifer, eine Frau mit einem Korb voller Fische.
+
+Sie fragte Serafina nicht aus. Sie sah sie nur an, sehr lange, an der Tür, und dann nahm sie ihr Gesicht in beide Hände, die nach Ton und Lavendel rochen, und sagte etwas auf Provenzalisch, das Serafina nicht verstand.
+
+«Was hat sie gesagt?», fragte Serafina später, als sie in der Küche saßen und die Mutter am Herd stand.
+
+Lucien wurde rot. «Sie hat gesagt, du hast Augen, die zuhören.»
+
+Es gab Fischsuppe, eine echte, mit Drachenkopf und Knurrhahn und Safran, und Brot mit Knoblauchmayonnaise, und die Mutter zeigte Serafina, wie man die Suppe über das Brot gießt, nicht das Brot in die Suppe tunkt, und schalt Lucien, weil er es falsch machte, seit dreißig Jahren falsch machte. Und dann, beim Kaffee, als Lucien in den Hof gegangen war, um den Feigenbaum zu beschneiden, weil die Mutter es nicht mehr konnte, setzte sie sich zu Serafina an den Tisch, zwischen die Santons, und begann zu erzählen.
+
+Sie erzählte von den Booten.
+
+Serafina kannte die Geschichte. Lucien hatte sie ihr erzählt, in ihrer ersten Woche, auf dem Kai, bei Sonnenuntergang: der Sturm, die Fischerflotte, die nicht zurückkam, der Großvater, der elf Tage lang auf der Mole stand und die Boote zählte. *Solange einer zählt, ist niemand verloren.*
+
+Aber die Mutter erzählte sie anders.
+
+«Er hat nicht gezählt, weil er gehofft hat», sagte sie. «Er hat gezählt, damit einer es weiß.» Ihr Französisch war langsam und deutlich, als spreche sie mit einem Kind, und Serafina war ihr dankbar dafür. «Das erzählt Lucien so, weil es schöner ist. Er hat gezählt, weil er Angst hatte. Weil er wusste, dass er der Einzige war, der genau wusste, wie viele Boote hinausgefahren waren. Der Hafenmeister hatte keine Liste. Niemand hatte eine Liste. Wenn er aufhörte zu zählen, dann würde niemand wissen, wer fehlte.»
+
+Sie nahm einen Santon vom Tisch, einen kleinen Fischer mit einer roten Mütze, und drehte ihn in den Fingern.
+
+«Elf Tage. Er hat nicht geschlafen, auf seinem Holzbein, bei Wind und Regen. Ich habe ihm Essen gebracht, und er hat es nicht angerührt. Am vierten Tag kamen die ersten Boote. Am siebten die meisten. Und am elften Tag hat er aufgehört zu zählen, weil er wusste, dass das letzte nicht mehr kommen würde.» Sie stellte den Fischer zurück auf den Tisch, sehr vorsichtig. «Es war das Boot meines Mannes. Seines Sohnes. Lucien war noch ein Kind. Er hat neben ihm auf der Mole gestanden, an manchen Abenden. Er denkt, ich weiß das nicht.»
+
+Serafina sah durch das Fenster in den Hof. Lucien stand auf einer Leiter unter dem Feigenbaum, mit einer Säge in der Hand, und er sägte nicht. Er sah über die Mauer, nach Westen, wo hinter den Hügeln das Meer lag, wo Marseille lag, wo der Dachboden im Panier lag, die Karte mit den Stecknadeln, die roten Wollfäden, Berlin.
+
+«Er zählt immer noch», sagte die Mutter leise. «Ihr Leute mit euren Radios. Er zählt euch. Jede Nacht. Ich höre es, wenn er hier ist, im Schlaf. Er zählt.»
+
+«Ich weiß», sagte Serafina.
+
+Die Mutter sah sie an. «Dann pass auf ihn auf. Einer, der zählt, vergisst, dass er selbst auch eines von den Booten ist.»
+
+Sie stand auf, ging zum Regal und kam mit einem Santon zurück, den sie Serafina in die Hand drückte. Er war noch nicht bemalt, nur grauer, getrockneter Ton. Ein Mädchen mit einem Tuch um die Schultern und einem Kasten in den Armen, so groß wie ein Brotlaib.
+
+«Den habe ich gestern gemacht», sagte die Mutter. «Lucien hat mir von dir geschrieben. Ich wusste nicht, welche Farbe das Tuch haben soll.»
+
+Serafina hielt die kleine Figur in der Hand. Sie war leicht und kühl.
+
+«Grün», sagte sie. «Glaube ich.»
+
+Auf der Rückfahrt im Zug, im Licht der untergehenden Sonne, schlief Lucien ein, den Kopf gegen die Scheibe gelehnt. Serafina saß ihm gegenüber und sah ihn an, und sie hörte, dass er im Schlaf zählte, ganz leise, mit den Lippen, ohne Ton. Sie zählte mit. Bis elf. Dann hörte er auf und lächelte im Schlaf.
+
+Den Santon stellte sie auf dem Dachboden im Panier neben Enzos Brille. Er stand dort, unbemalt, bis zu dem Tag im November 1940, an dem sie Lucien den grünen Schal um den Hals legte.
+
+---
+
 Am 10. November 1938 riss ein Faden.
 
 Es war kurz nach Mitternacht. Sie saßen zu dritt auf dem Dachboden, unter der Glühbirne, neben Enzos Brille, und warteten auf Anna. Sie meldete sich jeden Donnerstag, pünktlich, um halb eins, nach ihrem Kalender. Seit drei Jahren hatte sie nicht ein einziges Mal gefehlt.
@@ -4412,6 +4728,64 @@ Die Antworten kamen nacheinander. Wie Glocken in einem Tal. Bernstein aus Berlin
 Joaquim stand auf und trat an die Karte. Er nahm die Stecknadel, die er für die Cerdanya gesteckt hatte, ganz oben an der Grenze in den Bergen. Er zog sie nicht heraus. Er nahm ein Stück weißen Faden, den er von Luciens Mutter aus Aubagne hatte, und band ihn um die Nadel. Dann zog er den Faden über die Karte, über die Pyrenäen, über das Roussillon, bis nach Marseille, und knotete ihn dort fest.
 
 «Sie ist nicht verschwunden», sagte er. «Sie ist nur umgezogen.»
+
+---
+
+Núria sprach in den ersten drei Wochen in Marseille fast nichts.
+
+Sie schlief in der kleinen Kammer neben dem Dachboden, auf einer Matratze, die Lucien von einem Nachbarn besorgt hatte, unter zwei Decken, obwohl es März war und mild. Sie aß, was man ihr hinstellte, langsam und gründlich, und sie ließ nie einen Krümel auf dem Teller. Sie wusch sich dreimal am Tag am Wasserhahn im Treppenhaus, mit kaltem Wasser, bis ihre Haut rot war, und Serafina hörte, dass sie damit etwas abwaschen wollte, das nicht abging. Den Sand von Argelès. Den Stacheldraht. Die Nächte am Strand, ohne Dach, ohne Decke, mit dem Wind von den Bergen, mit den senegalesischen Wachsoldaten und den Gendarmen, die Befehle brüllten, mit den Kindern, die husteten, und dann irgendwann nicht mehr.
+
+Sie sprach nicht darüber. Sie sprach über gar nichts. Nur nachts, am Sender, morste sie, mit der Holztaste, die Joaquim auf dem Heuboden geschnitzt hatte, und dann war sie jemand anderes: ruhig, sicher, präzise. Hier Cerdanya. Hier Núria. Ich bin noch da.
+
+Serafina versuchte es mit Fragen. Es ging nicht. Jede Frage war eine Tür, und hinter jeder Tür lag Argelès.
+
+Joaquim versuchte es mit Arbeit. Er gab ihr Frequenztabellen, die sie abschreiben sollte, Spulen, die sie wickeln sollte. Sie tat es, schnell und fehlerfrei, und dann saß sie wieder still in ihrer Kammer.
+
+Es war Lucien, der es schaffte. Und er schaffte es mit Kühen.
+
+Er kam an einem Vormittag Ende März auf den Dachboden, mit einem Buch unter dem Arm, das er in einem Antiquariat in der Rue de Rome gefunden hatte. Es war ein altes Lehrbuch für Tierärzte, mit Kupferstichen, aus dem Jahr 1880, und es hieß *Traité des maladies des bêtes à cornes*. Er legte es Núria hin, auf die Decke, ohne ein Wort, und ging wieder.
+
+Núria sah das Buch lange an. Dann schlug sie es auf.
+
+Eine Stunde später kam sie aus der Kammer, das Buch in der Hand, aufgeschlagen bei einem Kupferstich, der eine Kuh im Querschnitt zeigte, mit allen vier Mägen, nummeriert und beschriftet.
+
+«Das ist falsch», sagte sie. Es war der erste vollständige Satz seit drei Wochen. «Der Labmagen ist viel größer. Und der Pansen liegt weiter links. Wer das gezeichnet hat, hat nie eine Kuh aufgemacht.»
+
+Lucien, der am Fenster saß und Netze flickte, sah auf. «Hast du?»
+
+«Natürlich.» Núria setzte sich auf den Sessel mit dem Loch in der Polsterung, das Buch auf den Knien. «Mit zwölf. Die Blanca. Sie hatte Gras gefressen, das nass war, und ist aufgebläht. Mein Vater war in Puigcerdà auf dem Markt. Meine Mutter hat geschrien. Und ich habe das Messer genommen, das große, und genau hier hineingestochen.» Sie zeigte auf den Kupferstich, links, hinter den Rippen. «Wo die Luft ist. Es hat gezischt wie eine Lokomotive. Und die Blanca hat gelebt, noch acht Jahre.»
+
+Lucien legte das Netz weg. «Erzähl mir von der Blanca.»
+
+Und Núria erzählte.
+
+Sie erzählte den ganzen Nachmittag. Von der Blanca und der Negra und der Rossa, von dem Stier, der Pau hieß, wie der Heilige, und der nur auf ihre Stimme hörte. Von den Sommerweiden oben am Puigmal, wo die Kühe den ganzen Juli und August blieben und sie mit ihrem Großvater in einer Steinhütte schlief und jede Kuh an ihrer Glocke erkannte, im Nebel, in der Nacht. Von den Glocken. Jede hatte einen eigenen Ton, sagte sie, wie eine Stimme. Die Blanca klang hell und ein bisschen schief. Die Negra tief und ruhig. Ihr Großvater hatte gesagt, ein guter Hirte hört nicht die Herde. Er hört jede einzelne Kuh.
+
+Serafina saß in der Ecke und hörte zu, und sie hörte die Farbe, die Núria hatte, wenn sie von den Bergen sprach. Weiß. Nicht das Weiß des Sandes von Argelès. Das Weiß von Schnee auf einem Gipfel im Juni, wenn die Sonne darauf liegt und er so hell ist, dass man nicht hinsehen kann.
+
+«Du bist wie ich», sagte Serafina, als Núria eine Pause machte.
+
+Núria sah sie an. «Wie meinst du das?»
+
+«Du hörst jede einzelne Stimme. Nicht die Herde.»
+
+Núria schwieg. Dann sah sie zum Sender hinüber, zu der Holztaste, zu Enzos Brille, zur Karte mit den Stecknadeln und den roten Fäden.
+
+«Deshalb kann ich morsen», sagte sie langsam, als begreife sie es erst in diesem Moment. «Deshalb hat es Joaquim mir so schnell beibringen können. Auf dem Heuboden. In vier Tagen. Er hat gesagt, er hat noch nie jemanden gesehen, der so schnell lernt.» Sie lachte, zum ersten Mal, kurz und überrascht. «Das sind nur Glocken. Kurz und lang. Hell und tief. Das sind nur Kühe im Nebel.»
+
+Lucien grinste. «Dann ist das Netz eine Herde.»
+
+«Nein», sagte Núria, und sie war plötzlich ernst. «Eine Herde hat einen Hirten. Das Netz hat keinen. Das Netz hat nur Glocken. Und jeder, der zuhört, ist der Hirte.»
+
+Joaquim, der hinter ihnen im Türrahmen stand und seit einer Weile zugehört hatte, sagte nichts. Aber er nahm sein Notizbuch aus der Tasche und schrieb etwas hinein, und Serafina sah später, was es war, als er das Buch auf dem Tisch liegen ließ:
+
+*Jeder, der zuhört, ist der Hirte. – N. P., März 1939.*
+
+Von da an sprach Núria wieder. Nicht viel. Nicht über Argelès, nie über Argelès, in all den Jahren nicht. Aber über die Berge, über die Kühe, über das Dorf, über ihre Mutter, die irgendwo auf der anderen Seite der Grenze war und von der sie nicht wusste, ob sie lebte. Und wenn sie nachts am Sender saß und morste, mit der Holztaste, dann summte sie dabei manchmal eine Melodie, ganz leise, die Serafina nicht kannte.
+
+«Was ist das?», fragte Serafina eines Nachts.
+
+«Das Lied, das wir im Herbst singen», sagte Núria. «Wenn wir die Kühe von den Bergen holen. Damit sie wissen, dass es nach Hause geht.»
 
 ---
 
