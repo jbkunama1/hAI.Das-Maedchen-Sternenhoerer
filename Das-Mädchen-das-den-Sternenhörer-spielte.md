@@ -5733,6 +5733,42 @@ Lambrou sah ihn überrascht an. «Sie kennen ihn?»
 
 ---
 
+Moustafa fand ihn, nicht umgekehrt.
+
+Es war an einem Freitagabend Ende Mai, am Hafen von Anfushi, wo die Fischer ihre Boote auf den Strand zogen und die Netze zum Trocknen über die Ruderbänke legten. Joaquim war dorthin gegangen, weil er das Meer sehen wollte, ohne Soldaten davor, und weil der Geruch nach Teer und Salz ihn an Marseille erinnerte und an Lucien. Er saß auf einem umgedrehten Korb und sah zu, wie die Sonne hinter dem Fort Qaitbay versank, als ihm jemand von hinten eine Hand auf die Schulter legte, eine große, schwere Hand, die nach Zwiebeln roch.
+
+«Der Portugiese», sagte eine Stimme auf Französisch. «Der Portugiese mit dem Mädchen, das Torpedos hört.»
+
+Joaquim drehte sich um. Vor ihm stand ein Mann mit einem Bauch wie ein Fass, einem weißen Kittel, der einmal weiß gewesen war, und einem Lächeln, in dem zwei Goldzähne blitzten. Moustafa. Der Koch der *Agia Eleni*. Der Mann, der im Dezember 1940 südlich von Sardinien mit einem Kochlöffel in der Hand an Deck gestanden und laut gebetet hatte, während der Torpedo unter dem Schiff vorbeizog.
+
+«Du lebst», sagte Joaquim.
+
+«Natürlich lebe ich», sagte Moustafa. «Wer soll sonst für Andreou kochen? Der Mann isst nur, was ich mache. Alles andere spuckt er ins Meer.» Er setzte sich auf einen zweiten Korb, der unter ihm ächzte. «Aber Andreou ist in Piräus, und ich bin hier, und die *Agia Eleni* fährt nicht mehr. Also koche ich für meine Mutter. Sie spuckt auch alles aus. Aber sie ist meine Mutter, da darf sie das.»
+
+Er nahm Joaquim mit nach Hause. Es war ein schmales Haus in einer Gasse hinter der Moschee Abu al-Abbas, drei Stockwerke, voller Kinder, Neffen, Nichten, Schwägerinnen, deren Namen Joaquim nicht behalten konnte. Auf dem Dach stand ein Taubenschlag. Moustafas Mutter, eine winzige Frau mit tätowiertem Kinn, saß in einer Ecke auf einem Teppich und betrachtete den Fremden mit dem kühlen Blick einer Frau, die schon viele Fremde gesehen hatte und keinen davon besonders beeindruckend fand.
+
+Es gab Fisch. Gegrillte Meerbarben, Reis mit Zwiebeln, Tahina, Brot, frisches, weißes Brot, so viel Brot, dass Joaquim beim ersten Bissen die Augen schließen musste. Er dachte an Serafina, die in diesem Moment in der Schlange vor der Bäckerei in der Adrianou stand. Er dachte an den Buchhalter vor dem Markt in Monastiraki. Er legte das Brot hin.
+
+Moustafas Mutter sah es. Sie sagte etwas auf Arabisch, scharf, und Moustafa übersetzte.
+
+«Sie fragt, warum du nicht isst.»
+
+«Sag ihr, ich habe Freunde in Athen, die kein Brot haben.»
+
+Moustafa übersetzte. Die alte Frau sah Joaquim lange an. Dann stand sie auf, sehr langsam, ging in die Küche und kam mit einem Tuch zurück. Sie wickelte zwei Laibe Brot darin ein, verknotete das Tuch und legte es vor Joaquim auf den Teppich. Dann setzte sie sich wieder in ihre Ecke und sagte etwas, das Moustafa erst nicht übersetzen wollte.
+
+«Was hat sie gesagt?»
+
+Moustafa kratzte sich am Bauch. «Sie sagt, du bist dumm. Brot hält nicht bis Athen. Aber du sollst es trotzdem mitnehmen, damit du weißt, dass jemand an deine Freunde gedacht hat. Sie sagt, das hält länger als Brot.»
+
+Joaquim nahm das Tuch. Er trug es an diesem Abend durch die halbe Stadt zurück in die Rue Fouad, und das Brot war nach vier Tagen hart wie Stein, und er warf es nicht weg. Er legte es in Lambrous Hinterzimmer auf das Regal, neben das Gefäß mit der Baldrianwurzel, und es lag dort, bis er im Oktober ging.
+
+Moustafa kam von da an jeden Freitag vorbei. Er brachte Fisch, Klatsch aus dem Hafen und, eines Abends, eine Nachricht, die er von einem griechischen Schiffsheizer hatte, der von einem Matrosen aus Haifa wusste, der einen Funker auf einem britischen Zerstörer kannte. Ein Knoten in Kreta, sagte er, in den Bergen über Chania. Er höre Niemand. Er sende nicht, weil er keinen Sender habe. Aber er höre.
+
+«Neunzehn», sagte Lambrou, als Joaquim es ihm erzählte. «Dann sammle ich einen neunzehnten Quarz.»
+
+---
+
 Im Juni wurde Alexandria zur Front.
 
 Tobruk fiel am 21. Juni. Die Nachricht kam über die Radios in den Cafés, über die Zeitungen, über die Gesichter der Soldaten, die plötzlich nicht mehr sangen. Rommel, sagten die Leute, Rommel kommt. Die Italiener in der Stadt, die nicht interniert waren, begannen ihre Fahnen aus den Schränken zu holen. Die Juden in der Stadt begannen ihre Koffer zu packen. Die Briten begannen ihre Akten zu verbrennen.
@@ -5813,11 +5849,69 @@ Und Joaquim wusste, dass er zurückmusste.
 
 ---
 
+In der ersten Septemberwoche, als er wieder laufen konnte, fuhr Joaquim mit einem Lastwagen der griechischen Brigade nach Amiriya, in das Lager südwestlich der Stadt, wo die Griechen zwischen Sand und Stacheldraht auf ihren Einsatz an der Front warteten.
+
+Er suchte Michalis.
+
+Es dauerte einen halben Tag. Die Brigade war groß, die Zelte sahen alle gleich aus, und die Unteroffiziere waren misstrauisch gegenüber einem Zivilisten mit portugiesischem Akzent, der nach einem Leutnant fragte. Am Ende fand er ihn hinter einem Wassertank, im Schatten, mit nacktem Oberkörper und einem Buch auf den Knien. Michalis war braun geworden in der Sonne und hatte einen Schnurrbart wachsen lassen, der ihn älter machen sollte und ihn jünger machte.
+
+Er sprang auf, als er Joaquim sah.
+
+«Der Funker», sagte er. «Dem die Teile ausgegangen sind.»
+
+«Ich habe neue», sagte Joaquim.
+
+Sie saßen im Schatten des Tanks und tranken lauwarmes Wasser aus Blechbechern, und Michalis erzählte. Er war im Mai angekommen, über Haifa, wie Joaquim. Er war seiner Einheit zugeteilt worden. Er hatte im Juli bei Alamein gelegen, im Sand, unter den Granaten, und war nicht verwundet worden, obwohl zwei Männer neben ihm gestorben waren. Er schrieb seiner Mutter jede Woche einen Brief, den er nicht abschicken konnte, weil es keine Post nach dem besetzten Peloponnes gab. Er hatte inzwischen neunzehn.
+
+«Du gehst zurück», sagte er. Es war keine Frage. Er hatte es gehört, wie Serafina es gehört hätte, nur ohne Gabe, einfach an der Art, wie Joaquim saß.
+
+«Im Oktober.»
+
+Michalis schwieg lange. Dann griff er in den Brotbeutel neben sich und holte die Dose heraus, die er auf der *Evangelistria* an die Brust gepresst hatte. Eine kleine, verbeulte Tabaksdose, in der Erde aus seinem Dorf war, aus einem Dorf bei Tripoli, das Joaquim nicht kannte.
+
+«Nimm sie mit», sagte er.
+
+«Michalis, das ist deine Erde.»
+
+«Eben.» Er drückte sie Joaquim in die Hand. «Ich habe sie mitgenommen, damit ich nicht vergesse, wofür ich kämpfe. Aber ich vergesse es nicht. Jeden Tag in diesem Sand denke ich daran. Ich brauche die Dose nicht mehr. Aber meine Mutter weiß nicht, ob ich lebe.» Er zog die Briefe aus dem Beutel, neunzehn, mit einer Schnur zusammengebunden. «Kannst du das über dein Netz schicken? Nicht die Briefe. Nur, dass ich lebe. Dass ich an sie denke. Dass ich zurückkomme, mit dieser Dose, wenn alles vorbei ist.»
+
+Joaquim sah auf die Dose. Er dachte an die drei Sätze, die er noch nicht aufgeschrieben hatte und die er im Dezember in die Ecke seines Wachstuchhefts schreiben würde. Wir nennen keine Namen von Lebenden.
+
+«Ich kann keinen Namen senden», sagte er. «Wenn die Deutschen hören, dass ein Leutnant aus diesem Dorf in Ägypten kämpft, holen sie deine Mutter.»
+
+Michalis wurde blass.
+
+«Aber ich kann etwas anderes senden», sagte Joaquim. «Wie heißt der Brunnen in deinem Dorf?»
+
+Michalis starrte ihn an. «Der Brunnen? Er heißt … wir nennen ihn den Brunnen der Platane. Weil eine Platane danebensteht. Seit dreihundert Jahren.»
+
+«Und deine Mutter geht jeden Morgen dorthin, um Wasser zu holen?»
+
+«Jeden Morgen.»
+
+«Dann», sagte Joaquim, «sende ich jeden Freitag eine Frachtliste. *Ladung Nr. 9: eine Dose Erde. Bestimmt für den Brunnen der Platane. Wird zurückgebracht.* Irgendwann wird das jemand im Dorf hören. Und jemand wird es deiner Mutter erzählen. Und sie wird wissen, was es heißt. Und kein Deutscher der Welt wird verstehen, warum eine alte Frau am Brunnen weint.»
+
+Michalis weinte. Nicht lange, nicht laut. Dann wischte er sich mit dem Handrücken über das Gesicht und lachte.
+
+«Du bist ein seltsamer Mensch, Portugiese.»
+
+«Das hat man mir schon öfter gesagt», sagte Joaquim. Er steckte die Dose in die Innentasche seiner Jacke, links, über dem Herzen, wo früher, in Coimbra, die Gedichtbände gesteckt hatten. «Ich bringe sie zurück. Wenn alles vorbei ist, kommst du nach Athen, in die Plaka, und holst sie ab.»
+
+«Und wenn ich nicht komme?»
+
+«Dann bringe ich sie selbst zum Brunnen.»
+
+Er sendete die Frachtliste zum ersten Mal am Freitag darauf, vom Dach der Apotheke, und dann jeden Freitag, bis er ging. Später, in Athen, sendete Serafina sie weiter. Im Frühjahr 1943, über den Knoten bei Tripoli, der sich im Winter gemeldet hatte, kam eine Antwort, die Joaquim in die Spalte *Unbekannt* schrieb und dann wieder durchstrich, weil sie nicht unbekannt war:
+
+*Die Platane hat gehört. Die Erde wird erwartet.*
+
+---
+
 Der Weg zurück war kürzer und schlimmer.
 
 Macrae hatte ein Unterseeboot angeboten. Joaquim lehnte ab. Ein britisches U-Boot, das vor Euböa auftauchte, war ein britisches Unternehmen, und er wollte kein britisches Unternehmen sein. Stattdessen fuhr er mit einem Frachter nach Zypern, und von Zypern mit einem Kaiki, das Lambrou über einen Vetter in Limassol gefunden hatte, die türkische Küste hinauf bis nach Çeşme. Und von Çeşme, in einer Neumondnacht Mitte Oktober, auf einem Boot, das noch kleiner war als die *Evangelistria*, hinüber nach Euböa.
 
-Er hatte zwei Koffer. Einen mit Hemden, Seife und drei Dosen Corned Beef, die Lambrou ihm aufgedrängt hatte, für Serafina, für Nikos, für Kyria Despina. Einen mit dem Sender, den Quarzen, den Röhren und dem Frequenzheft, das ein Frachtbuch war.
+Er hatte zwei Koffer und, in der linken Innentasche seiner Jacke, eine verbeulte Tabaksdose mit Erde. Einen Koffer mit Hemden, Seife und drei Dosen Corned Beef, die Lambrou ihm aufgedrängt hatte, für Serafina, für Nikos, für Kyria Despina. Einen mit dem Sender, den Quarzen, den Röhren und dem Frequenzheft, das ein Frachtbuch war.
 
 Sie wurden bei Kap Kafireas entdeckt.
 
