@@ -6364,6 +6364,38 @@ Er hatte eine achtzehnte Linie dazugemacht. Für Joaquim. Weil sie es ihm gemors
 
 ---
 
+Der Winter 1943/44 im Vercors war der kälteste, den Lucien je erlebt hatte, und er war in Marseille aufgewachsen, wo man den Mistral für Kälte hielt.
+
+Sie hausten in einer Schäferhütte oberhalb von Vassieux, zu siebt, mit einem Ofen, der mehr rauchte als heizte, und einem Sender, den Lucien jeden Abend in eine Ziegenhaut wickelte, damit die Feuchtigkeit nicht in die Röhren kroch. Núria war mitgekommen, nach langem Streit, und sie war besser im Schnee als alle anderen, weil sie aus der Cerdanya stammte, wo die Winter so waren. Sie lachte ihn aus, wenn er auf dem Eis ausrutschte. Sie nannte ihn *el pescador perdido*, den verlorenen Fischer.
+
+Die anderen fünf waren junge Männer, die sich dem Arbeitsdienst in Deutschland entzogen hatten, Söhne von Bauern und Lehrern und Eisenbahnern, die nie eine Waffe in der Hand gehabt hatten, bevor sie in die Berge gekommen waren. Sie wollten von Lucien wissen, wie man funkt. Er brachte es ihnen bei, abends, beim Licht einer Talgkerze, mit Antónios Methode, die Serafina ihm 1938 auf dem Dachboden im Panier gezeigt hatte: erst die Laute, dann die Zeichen, nie umgekehrt. Kurz-lang ist A, wie *Ah*. Lang-kurz-kurz-kurz ist B, wie *Baaa-ba-ba-ba*.
+
+«Wer hat dir das beigebracht?», fragte einer von ihnen, ein Junge aus Grenoble namens Pierrot, siebzehn Jahre alt, der so schnell lernte, dass es Lucien unheimlich war.
+
+«Ein Mädchen», sagte Lucien. «Und ihr hat es ihr Vater beigebracht. Und dem hat es vielleicht jemand anderes beigebracht. Das geht so weiter, bis an den Anfang.»
+
+«Und wo ist das Mädchen jetzt?»
+
+«In Athen.»
+
+Pierrot sah ihn mit großen Augen an. «Athen. Das ist so weit weg.»
+
+«Nicht auf dieser Frequenz», sagte Lucien.
+
+Die Engländer warfen Container ab, in Neumondnächten, mit Fallschirmen, auf eine Hochebene, wo die Männer mit Taschenlampen ein Kreuz in den Schnee legten. Waffen, Sprengstoff, Zigaretten, einmal Schokolade. Und Funkgeräte, britische, mit Codebüchern, mit Befehlen. Lucien benutzte sie, weil man sie benutzen musste, um die Abwürfe zu bestellen. Aber jeden Abend, wenn die anderen schliefen, wickelte er den alten Sender aus der Ziegenhaut, den Sender vom Dachboden im Panier, und gab in den Äther, was die Codebücher nicht kannten. Die Boote, die er nicht mehr zählen konnte. Die Namen der Bauern, die ihnen Brot gaben, ohne die Namen zu nennen. *Ladung Nr. 11: Brot aus dem Tal. Unbezahlt.*
+
+In einer Nacht im Februar antwortete Athen. Grün. Serafina. Es war das erste Mal seit sechs Wochen, dass die Verbindung stand, und sie hatten nur zwei Minuten, bevor das Signal im Rauschen versank.
+
+Sie fragte nicht, wie es ihm ging. Sie gab nur: TRAGE DEN SCHAL. ES WIRD KALT IN DEN BERGEN.
+
+Lucien saß lange vor dem Gerät. Dann riss er einen Streifen von seinem Hemd, einem alten Fischerhemd aus blauem Leinen, und wickelte ihn sich um den Hals, weil er nichts anderes hatte. Núria sah es am nächsten Morgen und lachte nicht.
+
+Im Juli 1944, als die Deutschen mit Lastenseglern auf der Hochebene von Vassieux landeten und das Vercors in drei Tagen zerschlugen, war Lucien nicht mehr dort. Er war mit Núria und Pierrot nach Süden gegangen, in die Alpilles, eine Woche vorher, mit dem Sender in der Ziegenhaut. Von den anderen vier sah er nur einen wieder.
+
+Er schrieb ihre Namen nicht auf. Er zählte sie. Und er hörte nicht auf zu zählen, als die Zahl erreicht war.
+
+---
+
 ## II. Anna – Berlin, Februar bis November 1943
 
 Am 27. Februar 1943 stand Anna Brenner in der Rosenstraße und hörte zu, wie Frauen schrien.
@@ -6422,6 +6454,34 @@ Frau Krause begann zu weinen. Anna legte ihr den Arm um die Schultern, und so st
 
 ---
 
+Am Abend des 20. Juli 1944 saß Anna im Lesesaal des Archivs in Dahlem, als der Rundfunk die Nachricht brachte, dass auf den Führer ein Anschlag verübt worden sei und dass er lebe.
+
+Der Lesesaal war fast leer. Die meisten Bestände waren seit dem Winter ausgelagert, in Salzbergwerke im Harz, in Schlösser in Schlesien, in Kirchenkeller in der Mark. Anna hatte die Kisten selbst gepackt, Akte für Akte, Urkunde für Urkunde, und sie hatte in jede siebte Kiste, ganz unten, unter die Klosterurkunden aus dem fünfzehnten Jahrhundert, ein Bündel aus ihrem eigenen Bestand gelegt. *Bestand: Stimmen.* Nicht alles. Abschriften. Verstreut über sieben Orte, die nichts voneinander wussten.
+
+So hatte es Dr. Hirsch ihr beigebracht, 1934, bevor er nach Shanghai ging. Ein Archiv, das an einem einzigen Ort liegt, ist ein Archiv, das an einem einzigen Tag verbrennen kann.
+
+Der Archivdirektor, ein vorsichtiger Mann mit Parteiabzeichen und einem Faible für mittelalterliche Siegel, kam in den Lesesaal und stellte das Radio lauter. Er sah blass aus. Er sagte: «Gott sei Dank.» Dann sah er Anna an, und Anna sah ihn an, und keiner von beiden sagte, wofür genau er Gott dankte.
+
+In den Wochen danach wurden Menschen verhaftet, deren Namen Anna aus den Zeitungen kannte, Offiziere, Diplomaten, Grafen, und Menschen, deren Namen niemand kannte. Ein Kollege aus der Abteilung für Preußische Staatsakten kam an einem Montag nicht zur Arbeit und an keinem Tag danach. Sein Schreibtisch wurde geräumt, von zwei Männern in Zivil, die jede Schublade öffneten.
+
+Anna öffnete die Siegelschublade nicht mehr. Sie ließ den Sender darin liegen, unter *Klöster der Mark. Säkularisiert.*, und ging sechs Wochen lang nicht nach Pankow zu Fräulein Tietz. Sie hörte nur. Mit einem Empfänger, so klein, dass er in eine Kaffeedose passte, den Paul ihr vor Jahren über Zé hatte schicken lassen. Nachts, im Bett, unter der Decke, mit einem einzigen Ohrhörer.
+
+Sie hörte Athen. Sie hörte Marseille, das jetzt schwieg, weil Lucien in den Bergen war, und dann wieder sprach, schwach, aus dem Süden. Sie hörte Shanghai, dunkelrot, Dr. Hirsch, der jeden Sonntag einen einzigen Satz gab, immer denselben: *Ich lebe. Hongkew. Wer lebt bei euch?*
+
+Sie konnte nicht antworten. Sechs Wochen lang konnte sie nicht antworten.
+
+In der siebten Woche nahm sie die Kaffeedose, die Aktentasche und das Gerät aus der Siegelschublade und fuhr mit der S-Bahn nach Pankow. Fräulein Tietz öffnete die Gartentür, sah sie an und sagte nichts. Sie stellte nur eine Gießkanne neben den Eingang der Hütte, wie immer, als Zeichen für die Nachbarn, dass sie im Garten arbeitete.
+
+Anna gab drei Minuten. Nur einen Satz, nach Shanghai, über Athen, über alle Knoten, die ihn weitergeben wollten:
+
+*HIER BERLIN. ICH LEBE. BESTAND STIMMEN LEBT. SIEBEN ORTE.*
+
+Die Antwort kam nach zwei Tagen, über Serafina, grün, die sie aus Athen weitergab:
+
+*SHANGHAI AN BERLIN. SIEBEN IST EINE GUTE ZAHL. H.*
+
+---
+
 ## III. Joaquim – Athen, Sommer 1943 bis Sommer 1944
 
 Im Sommer 1943 war das Netz in Griechenland so groß geworden, dass Joaquim es nicht mehr überblicken konnte, und das war, sagte er sich, der Beweis, dass es funktionierte.
@@ -6450,11 +6510,30 @@ Ares ging. Aber zwei Wochen später kam eine Frau aus derselben Gegend, eine Leh
 
 «Das können wir», sagte Serafina, bevor Joaquim antworten konnte.
 
-Von da an hatte das Netz eine neue Aufgabe. Jede Nacht, in den drei Minuten, die sie wagten, sendeten sie Namen. Nicht mehr nur von Toten. Von Gesuchten. *Eleni, sieben Jahre, aus Distomo, sucht ihre Mutter.* Und manchmal, nicht oft, aber manchmal, kam nach Tagen oder Wochen eine Antwort aus einem anderen Knoten: *Mutter lebt. In Livadia. Bei der Schwester.*
+Von da an hatte das Netz eine neue Aufgabe. Jede Nacht, in den drei Minuten, die sie wagten, sendeten sie Namen. Nicht mehr nur von Toten. Von Gesuchten. *Eleni, sieben Jahre, aus Kommeno, sucht ihre Mutter.* Und manchmal, nicht oft, aber manchmal, kam nach Tagen oder Wochen eine Antwort aus einem anderen Knoten: *Mutter lebt. In Arta. Bei der Schwester.*
 
 Joaquim führte darüber Buch, in seiner engen Coimbra-Schrift, getarnt als Frachtbuch. *Ladung zugestellt.* Bis zum Sommer 1944 waren es hundertsechsundvierzig.
 
 Er hatte, dachte er manchmal nachts, nie etwas Wichtigeres getan.
+
+Im Herbst 1943 kam die Antwort aus dem Dorf bei Tripoli.
+
+Serafina hatte die Frachtliste weitergesendet, jeden Freitag, seit Joaquim im Oktober 1942 mit der verbeulten Tabaksdose in der Innentasche zurückgekommen war. *Ladung Nr. 9: eine Dose Erde. Bestimmt für den Brunnen der Platane. Wird zurückgebracht.* Fast ein Jahr lang. Niemand hatte geantwortet. Dann, im Frühjahr, der eine Satz: *Die Platane hat gehört. Die Erde wird erwartet.* Und jetzt, im November, ein zweiter, über den Knoten in Kalamata, in einer zittrigen, ungeübten Faust, als hätte jemand sehr lange gebraucht, um ihn zu lernen:
+
+*DIE MUTTER GEHT JEDEN MORGEN ZUM BRUNNEN. SIE WARTET.*
+
+Joaquim stellte die Dose auf das Regal neben die Homer-Ausgaben, neben die drei leeren Corned-Beef-Dosen, die Kyria Despina nicht wegwerfen wollte, und sah sie lange an.
+
+«Er ist in Italien jetzt», sagte er. «Die Brigade. Das hat Macrae gemorst.»
+
+«Er kommt zurück», sagte Serafina.
+
+«Woher weißt du das?»
+
+Sie zuckte die Schultern. «Weil eine Frau jeden Morgen zum Brunnen geht.»
+
+Joaquim lachte. Aber er nahm die Dose an diesem Abend vom Regal und legte sie neben den Sender, neben Enzos Brille, und von da an lag sie dort, jede Nacht, wenn sie sendeten.
+
 
 ---
 
